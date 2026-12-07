@@ -1,0 +1,3850 @@
+{
+  "id": "2026-12-06",
+  "sessionDate": "2026-12-06",
+  "weekend": true,
+  "generatedAt": "2026-12-07T04:03:47.304Z",
+  "verdict": "Điểm nổi bật nhất của phiên là mức tăng mạnh của chỉ số biến động VIX và áp lực rủi ro khiến các chỉ số chính giảm mạnh.",
+  "chains": [
+    {
+      "signal": "VIX tăng mạnh và cấu trúc ngắn hạn căng thẳng",
+      "hidden": "Mức tăng 17% VIX và chênh lệch ngắn hạn cho thấy nhà đầu tư đang mua bảo hiểm rủi ro.",
+      "steps": [
+        "Bước 1: VIX tăng 17.39% lên 21.67, cấu trúc ngắn hạn tăng +0.88",
+        "Bước 2: Nhà đầu tư chuyển sang tài sản an toàn, giảm vị thế rủi ro",
+        "Bước 3: Các chỉ số S&P 500, Nasdaq, Dow giảm lần lượt -1.47%, -2.37%, -0.77%"
+      ],
+      "evidence": [
+        "VIX 21.67 (+17.39%)",
+        "VIX 9 ngày 22.55 – VIX 21.67 = +0.88",
+        "S&P 500 7297.07 (-1.47%)",
+        "Nasdaq 24186.779 (-2.37%)"
+      ],
+      "invalidate": "Nếu VIX giảm trở lại dưới 15 và cấu trúc ngắn hạn không còn căng, chuỗi này sẽ không còn đúng."
+    },
+    {
+      "signal": "Kỳ vọng tăng lãi suất Fed kéo dài",
+      "hidden": "Lợi suất trái phiếu tăng nhẹ và đồng USD lên, cho thấy thị trường dự đoán Fed sẽ tiếp tục tăng lãi.",
+      "steps": [
+        "Bước 1: Lợi suất 10 năm lên 5.036% (+1bp) và 2 năm lên 4.817% (+1bp)",
+        "Bước 2: Đồng USD tăng lên 104.989 (+0.09%) phản ánh nhu cầu tài sản an toàn",
+        "Bước 3: Các cổ phiếu giảm do chi phí vay tăng và kỳ vọng lãi suất cao hơn"
+      ],
+      "evidence": [
+        "Lợi suất 10 năm 5.036% (+1bp)",
+        "Lợi suất 2 năm 4.817% (+1bp)",
+        "Chỉ số USD 104.989 (+0.09%)",
+        "S&P 500 7297.07 (-1.47%)"
+      ],
+      "invalidate": "Nếu lợi suất giảm hoặc USD giảm mạnh, kỳ vọng tăng lãi suất sẽ bị suy giảm."
+    }
+  ],
+  "overlooked": [
+    {
+      "title": "Đường cong 2–10 năm phẳng",
+      "text": "Sự chênh lệch chỉ +22 điểm cơ bản cho thấy thị trường kỳ vọng tăng trưởng chậm lại, có thể làm giảm sức mua cổ phiếu trong dài hạn."
+    }
+  ],
+  "links": [
+    {
+      "id": "us-monetary-policy",
+      "title": "Chính sách tiền tệ Mỹ cuối năm",
+      "thesis": "Các tin về quyết định lãi suất của Fed, BoC và ECB cùng với lời kêu gọi cắt giảm lãi suất của Trump cho thấy áp lực tăng lãi suất mạnh vào cuối năm, phản ánh lo ngại lạm phát và xung đột giữa các lực lượng chính trị và ngân hàng trung ương.",
+      "storyLinks": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0t1LWJ5S2ZFbG9fY1paVUNmVnNTbk9rcXNCSWk3TnE2WXhGS25aTDhwNS1oR1dqMGJYSlptQWx4aGpoRGFJMDNFeGdrd1ByT1JiYTZwRkU2Z0JReWozVWZMYklnOGphcTBYZEw2UFJMSDNFbGZsT0UwRXRtM0QwSDA4a1FOR2lqVGh2c1hZZHZwNFl0cXo2X3VVeVBhOEpSMnU1WHFQb1RyeU9tMVktcVVJclNzM3JNT3ZUSzhnQl9yTWdVS29YdlVB?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS213eVRrcWp6Vk95QVI2VU5FUEh5bFVyMjdEc251TURLMGtMdVMtQk1VOEktTjlOSXpLUUdzTm5oSXlrdFlodGYtci1GYVpkRFpHdThfX01TTTJtbDAwODlfc2pfZ0tNTkstVlN2czJRR3RsaW84VDhjRWh2MW9tcjQtMkRPQVRRTHk4bmNIU2hWSk1BZ2g0TzQ4NFBZV19pWU9EVzZsVV9EZFNZTU9rdEFhc2szQzFmMjNF?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1R6d1hXZ2tUc0xvNVpGT1AxbVNjT0Fjb3pneWV5MURMTDdCY3JacVZtUnEtd0pnemRqSlNUNmlZU2JZaTdQelBpcEc4U09XUFpWdnhaSF84cjFlNnpJMFQ4SUpyUnFncWtncl82TEx1MTA2Q3A4eWZoY2J5VHVGalNBTlFiRUpYRTh5Sk5NN1FfV3ZPbmJPSU1aRGkxaGd4LVhZa1RscmlQZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXR5MTBCM0V1R01QT3NrVFlySWczUmlUT1JNRV9BWG95UmFSMWVjM3dfTnV6WGNsQ1pheDR5SkdIZU5ZYVJXT3kySVp1T3FLWWxiRVB4cGFhSUltaDUyUnpoVkw2ekxqV21tZ2M4TXowVDRDZTdKdWJjaVZsQ25odm10RE5jS1AxeXRkalBsWldNV2VLenhBc1BUT1pDNzY4YXREaTBDXzBQLUlMTmRhSGVnd3plZU9faWc?oc=5"
+      ],
+      "tickers": [
+        "SPY",
+        "VIX",
+        "USD",
+        "GLD",
+        "WTI"
+      ]
+    },
+    {
+      "id": "nvidia-ai-controversy",
+      "title": "Tranh cãi Nvidia và AI",
+      "thesis": "Các báo cáo về vụ scandal Nvidia, lời khai của CEO trước Thượng viện và các cuộc điều tra của DOJ và Quốc hội cho thấy rủi ro pháp lý đang gia tăng cho các công ty AI, ảnh hưởng đến tâm lý nhà đầu tư.",
+      "storyLinks": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5"
+      ],
+      "tickers": [
+        "NVDA",
+        "GOOGL",
+        "SPY"
+      ]
+    },
+    {
+      "id": "asia-23h-trading",
+      "title": "Thị trường châu Á và giao dịch 23h",
+      "thesis": "Việc Wall Street mở rộng giao dịch 23 giờ và phản ứng hỗn hợp của các chỉ số châu Á cho thấy thời gian giao dịch toàn cầu đang thay đổi, tạo cơ hội và rủi ro mới cho nhà đầu tư khu vực.",
+      "storyLinks": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRU9BUzJTc1pjbW5BT0NLRDU5V0otOEMtS2VoR2lPTVJkMEdfUXQ3RmVydlowSnZDc05qZF9DbVRBbVZJN0wweEFGZ0VYajU2SjFRdU9hNHB2bXM0N1F3dWZfdXh6cEY5NGJfS2dNVVhjUDQ3MGVnSnBCTTJtSENOdzA3RWFXTmRlbjFQd2NXaTA2WDJsVnVRNVFOMDNHdmhnMGhsRg?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
+        "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories"
+      ],
+      "tickers": [
+        "N225",
+        "HSI",
+        "KOSPI",
+        "FTSE",
+        "DAX"
+      ]
+    }
+  ],
+  "feature": {
+    "linkId": "us-monetary-policy",
+    "title": "Áp lực tăng lãi suất cuối năm và tác động tới thị trường",
+    "context": "Fed, Bank of Canada và ECB công bố sẽ bắt đầu vòng tăng lãi suất cuối năm; Oxford Economics dự báo Fed tăng 0,25%; Trump yêu cầu Fed cắt giảm lãi suất lớn; đồng thời vàng giảm khi nhà đầu tư đánh giá khả năng tăng lãi suất; VIX tăng 17,39% và lợi suất 10 năm lên 5,036%.",
+    "whySurface": "Các ngân hàng trung ương đưa ra tín hiệu tăng lãi suất để kiềm chế lạm phát, khiến thị trường phản ứng bằng việc đẩy lợi suất lên, giảm chỉ số chứng khoán và tăng chỉ số biến động.",
+    "whyRoot": "Giả thuyết: Fed muốn duy trì uy tín kiểm soát lạm phát sau dữ liệu giá tiêu dùng mạnh, nên tiếp tục tăng lãi suất; BoC và ECB theo xu hướng toàn cầu để tránh chênh lệch lãi suất và dòng vốn; Trump yêu cầu cắt giảm lãi suất nhằm tạo lợi thế cho các doanh nghiệp và người tiêu dùng, đồng thời tạo áp lực chính trị lên Fed. Những người hưởng lợi là các ngân hàng và nhà đầu tư lợi suất cố định; người thua là doanh nghiệp vay nợ và người tiêu dùng. Độ tin cậy của giả thuyết này là 3/5 vì các động cơ chính sách tiền tệ thường ưu tiên kiểm soát lạm phát hơn là yếu tố chính trị ngắn hạn.",
+    "whyNow": "Thời điểm cuối năm là chu kỳ quyết định lãi suất cuối năm của Fed, đồng thời có các cuộc họp định kỳ của BoC và ECB; lạm phát vẫn còn cao và dữ liệu việc làm mạnh, tạo điều kiện cho việc tăng lãi suất; đồng thời có áp lực chính trị từ Trump ngay trước kỳ bầu cử trung hạn sắp tới, khiến Fed phải cân nhắc phản ứng.",
+    "evidenceFor": [
+      "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes (tin 5)",
+      "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike (tin 6)",
+      "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’ (tin 8)",
+      "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes (tin 3)",
+      "Gold Falls as Investors Assess Outlook for U.S. Monetary Policy (tin 7)"
+    ],
+    "evidenceAgainst": [
+      "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike (tin 4) – cho thấy áp lực chính trị có thể làm Fed cân nhắc dừng tăng",
+      "Gold chỉ giảm nhẹ (+0,16%) và dầu tăng (+1,43%) – có thể phản ánh kỳ vọng thị trường về giảm tốc tăng lãi suất"
+    ],
+    "scenarios": [
+      {
+        "name": "Nếu Fed thực hiện tăng lãi suất 0,25% vào tháng 12",
+        "effect": "Lợi suất 10 năm có thể lên trên 5,10%, VIX tiếp tục tăng, S&P 500 và Nasdaq giảm thêm, USD mạnh lên, vàng và Bitcoin có xu hướng giảm.",
+        "why": "Tăng lãi suất làm chi phí vay tăng, giảm sức mua và lợi nhuận doanh nghiệp, đồng thời tăng nhu cầu tài sản an toàn như USD."
+      },
+      {
+        "name": "Nếu Fed tạm dừng hoặc cắt giảm lãi suất sau áp lực chính trị",
+        "effect": "Lợi suất 10 năm ổn định hoặc giảm nhẹ, VIX giảm, S&P 500 và Nasdaq có thể phục hồi, USD yếu đi, vàng và Bitcoin tăng.",
+        "why": "Thị trường sẽ xem đây là tín hiệu giảm áp lực lạm phát, tăng kỳ vọng tăng trưởng và nhu cầu tài sản rủi ro."
+      }
+    ],
+    "indicators": [
+      "Lợi suất 10 năm",
+      "VIX",
+      "S&P 500 futures",
+      "Giá vàng (GLD)"
+    ],
+    "confidence": 3,
+    "invalidate": "Nếu dữ liệu lạm phát giảm mạnh hơn dự báo hoặc Fed công bố thay đổi chiến lược tiền tệ bất ngờ, toàn bộ kịch bản về tăng lãi suất sẽ không còn phù hợp."
+  },
+  "ahead": "Hợp đồng tương lai S&P 500 đang giảm -0.23%, Nasdaq -0.49% và Dow -0.23% trong khi VIX futures tăng +0.74%, cho thấy xu hướng mở cửa giảm và biến động tăng. Thị trường châu Á mở cửa giảm nhẹ, Nikkei -0.07%, Hang Seng -0.02%, Taiwan -3.80% mạnh, trong khi KOSPI +0.77% và FTSE +0.46% hỗ trợ một phần. Vì Fed dự kiến sẽ tiếp tục tăng lãi suất và VIX đang ở mức cao, áp lực bán áp dụng cho các cổ phiếu rủi ro, do đó khả năng mở cửa Mỹ sẽ tiếp tục giảm. Crypto Bitcoin hiện đang giao dịch ở 47195.65 (+1.05%) và Ether 1466.85 (+1.04%); nếu áp lực bán cổ phiếu lan rộng, chúng có thể mất đà, nhưng nếu nhà đầu tư tìm kiếm tài sản phi truyền thống, chúng có thể duy trì mức tăng nhẹ. Các nhà đầu tư nên chú ý tới dữ liệu việc làm Mỹ và bất kỳ tin tức nào về Fed trong buổi sáng để xác định liệu áp lực rủi ro sẽ tăng hay giảm.",
+  "watchGroups": [
+    {
+      "id": "semi",
+      "label": "Bán dẫn & hạ tầng AI",
+      "state": "Nhóm các công ty dẫn đầu AI và hạ tầng chip chịu áp lực giảm do lo ngại pháp lý quanh Nvidia, đồng thời thị trường rộng lớn giảm mạnh (S&P 500 -1.47%, Nasdaq -2.37%) và SoftBank giảm 9.51% hôm nay.",
+      "whyObjective": "Tin ngành cho thấy DOJ không tìm thấy bằng chứng tội phạm nhưng các nhà lập pháp Mỹ vẫn đang thẩm vấn CEO Nvidia và các vụ điều tra đang gia tăng rủi ro pháp lý cho toàn bộ chuỗi cung ứng AI, kéo theo áp lực bán trên toàn nhóm.",
+      "duration": "Động lực này chủ yếu ngắn hạn, phản ánh phản ứng thị trường trước các tin tức pháp lý; tuy nhiên nếu các quy định mới được áp dụng, áp lực có thể trở thành cấu trúc.",
+      "winnersLosers": "Các công ty không phụ thuộc vào AI như các nhà cung cấp hạ tầng truyền thống và các quỹ an toàn có thể thu lợi, trong khi các công ty AI‑centric, SoftBank và các ETF đòn bẩy chịu tổn thất.",
+      "risk": "Rủi ro chính là việc các cơ quan quản lý Mỹ tăng cường điều tra và có thể áp đặt các biện pháp hạn chế đối với công nghệ AI; nếu có quyết định phạt hoặc lệnh cấm, sẽ kích hoạt đợt bán tháo mạnh.",
+      "outlook": "Nếu các cuộc điều tra dừng lại và không có quy định mới, nhóm có thể phục hồi nhanh; ngược lại, nếu quy định chặt chẽ hoặc phạt nặng, áp lực giảm sẽ kéo dài và ảnh hưởng sâu rộng."
+    },
+    {
+      "id": "bigtech",
+      "label": "Big Tech & phần mềm",
+      "state": "Nhóm Big Tech & phần mềm có sự pha trộn: GOOGL tăng 0.71% trong khi các chỉ số toàn thị trường giảm, phản ánh sự ảnh hưởng của tranh cãi AI và các cuộc điều tra pháp lý.",
+      "whyObjective": "Khủng hoảng pháp lý xung quanh Nvidia và các công ty AI, cùng với cuộc điều tra DOJ, đã tạo áp lực tiêu cực lên toàn ngành; đồng thời, nhu cầu AI và đám mây vẫn duy trì, dẫn đến sự hỗn độn.",
+      "duration": "Động lực này chủ yếu ngắn hạn, phụ thuộc vào kết quả điều tra và phản ứng của nhà đầu tư.",
+      "winnersLosers": "Nvidia và các công ty liên quan có thể chịu tổn thất, trong khi Alphabet và các công ty có vị thế ổn định có thể được hỗ trợ.",
+      "risk": "Rủi ro chính là các cuộc điều tra pháp lý và khả năng áp dụng quy định mới; điều kiện kích hoạt là bất kỳ quyết định pháp lý nào từ DOJ hoặc Quốc hội.",
+      "outlook": "Nếu điều tra kết thúc mà không có hậu quả nghiêm trọng, thị trường có thể phục hồi; ngược lại, nếu có biện pháp kiểm soát mạnh, ngành có thể bị áp lực lâu dài."
+    },
+    {
+      "id": "finance",
+      "label": "Tài chính",
+      "state": "Nhóm tài chính không có dữ liệu giá cụ thể, nhưng dựa trên xu hướng giảm của các chỉ số chính (S&P 500 -1.47%, Nasdaq -2.37%, Dow Jones -0.77%) và tăng VIX (+17.39%), có thể suy ra nhóm chịu áp lực giảm trong phiên cuối tuần.",
+      "whyObjective": "Động lực KHÁCH QUAN xuất phát từ các tin ngành cho thấy Fed và Ngân hàng Trung ương Canada dự kiến tiếp tục tăng lãi suất (Bloomberg: Fed, BoC sẽ khởi động vòng tăng lãi suất cuối năm; Oxford Economics dự báo tăng 0.25 điểm), khiến lợi suất trái phiếu 10 năm tăng (+0.28%) và tạo môi trường risk-off, làm giảm nhu cầu vay và áp lực lên các ngân hàng phụ thuộc vào hoạt động thị trường vốn.",
+      "duration": "Động lực này chủ yếu ngắn hạn, liên quan đến kỳ vọng tăng lãi suất trong vài tuần tới, nhưng cũng có yếu tố cấu trúc khi mức lãi suất cao có thể kéo dài và ảnh hưởng đến lợi nhuận ròng lãi suất của ngân hàng trong dài hạn.",
+      "winnersLosers": "Trong bối cảnh này, các ngân hàng có cơ cấu lợi nhuận chủ yếu từ chênh lệch lãi suất (ví dụ: Bank of America, JPMorgan) có thể hưởng lợi nhẹ từ biên lãi tăng, trong khi các ngân hàng đầu tư và môi giới phụ thuộc vào hoạt động giao dịch cổ phiếu (Goldman Sachs, Morgan Stanley) có thể chịu áp lực do thị trường chứng khoán giảm.",
+      "risk": "Rủi ro chính là việc Fed tiếp tục tăng lãi suất mạnh hơn dự kiến hoặc xuất hiện tín hiệu cắt giảm, làm tăng chi phí vay và gây lo ngại về khả năng trả nợ, đồng thời biến động VIX cao (+17.39%) có thể làm giảm thanh khoản cho các hoạt động giao dịch; điều kiện kích hoạt là công bố tăng lãi suất vượt mức dự báo hoặc dữ liệu kinh tế yếu hơn dự kiến.",
+      "outlook": "Nếu Fed duy trì hoặc tăng tốc độ tăng lãi suất, lợi nhuận từ chênh lệch lãi suất có thể cải thiện nhưng áp lực lên thị trường vốn sẽ kéo dài, khiến các ngân hàng đầu tư tiếp tục chịu áp lực. Ngược lại, nếu Fed ngừng tăng hoặc cắt giảm lãi suất, môi trường risk-on sẽ hồi phục, hỗ trợ hoạt động giao dịch và cải thiện lợi nhuận cho toàn bộ nhóm."
+    },
+    {
+      "id": "defense",
+      "label": "Quốc phòng & vũ trụ",
+      "state": "Nhóm Quốc phòng & vũ trụ không có dữ liệu giá đóng cửa trong input, vì vậy không thể xác định biến động hôm nay của các mã.",
+      "whyObjective": "Các tin ngành cho thấy căng thẳng ở Trung Đông gia tăng (U.S. F-16 sự cố, \"Wartime Middle East\"), đồng thời giá dầu ổn định sau hai ngày giảm, khiến nhà đầu tư có xu hướng tăng kỳ vọng chi tiêu quốc phòng dù toàn thị trường đang giảm. Do đó, xu hướng chung của nhóm bị kéo lên bởi yếu tố địa chính trị và nhu cầu an ninh.",
+      "duration": "Động lực này mang tính ngắn hạn vì nó phản ánh phản ứng ngay lập tức với xung đột hiện tại, nhưng nhu cầu quốc phòng vẫn có cấu trúc dài hạn nhờ chu kỳ chi tiêu quốc phòng và các chương trình không gian.",
+      "winnersLosers": "Trong bối cảnh này, các công ty quốc phòng (GD, RTX, LMT) và các nhà cung cấp không gian (SPCX) có khả năng hưởng lợi từ tăng kỳ vọng chi tiêu, trong khi các tài sản rủi ro khác và thị trường chung chịu áp lực giảm. ETF ITA sẽ hưởng lợi nếu toàn ngành tăng, nhưng sẽ chịu tổn thất nếu căng thẳng giảm sút.",
+      "risk": "Rủi ro chính là sự giảm căng thẳng ở Trung Đông hoặc thay đổi chính sách tài chính của Washington làm giảm ngân sách quốc phòng; điều kiện kích hoạt là thông báo dừng hostilities hoặc cắt giảm ngân sách quốc phòng trong các dự báo ngân sách năm tới.",
+      "outlook": "Nếu xung đột kéo dài, nhu cầu mua sắm thiết bị và dịch vụ quốc phòng có thể tăng, đẩy giá cổ phiếu lên. Ngược lại, nếu xung đột giảm và ngân sách bị siết chặt, nhóm có thể chịu áp lực giảm kéo dài."
+    },
+    {
+      "id": "consumer",
+      "label": "Tiêu dùng & xe điện",
+      "state": "Nhóm tiêu dùng & xe điện hôm nay chịu áp lực giảm khi các chỉ số chính giảm mạnh (S&P 500 -1.47%, Nasdaq -2.37%, Dow Jones -0.77%) và VIX tăng (+17.39%).",
+      "whyObjective": "Tin ngành cho thấy ECB có thể tăng lãi suất (Bloomberg) và Fed cần kiên định với lạm phát (Financial Times), làm tăng rủi ro lãi suất và đẩy các cổ phiếu tiêu dùng sang phía bán; đồng thời thuế EV tăng ở Thái Lan (Bloomberg) kích thích mua trước khi giá lên, tạo áp lực ngắn hạn lên các công ty xe điện; thành công của \"Hunger Games\" (Barron's) hỗ trợ ngành giải trí nhưng không đủ bù đắp áp lực chung.",
+      "duration": "Động lực hiện tại chủ yếu ngắn hạn, do kỳ vọng lãi suất và phản ứng trước thuế EV; cấu trúc tăng trưởng dài hạn của EV vẫn còn tiềm năng.",
+      "winnersLosers": "Trong bối cảnh này, các công ty xe điện có thể hưởng lợi từ kỳ vọng mua trước thuế tăng, trong khi các công ty tiêu dùng rộng hơn và giải trí có thể chịu áp lực do chi phí vay tăng và tiêu dùng giảm.",
+      "risk": "Rủi ro chính là việc ECB và Fed thực hiện tăng lãi suất mạnh hơn dự kiến, kéo theo chi phí vốn cao và giảm nhu cầu tiêu dùng; kích hoạt khi dữ liệu lạm phát tiếp tục duy trì mức cao và các ngân hàng trung ương quyết định tăng lãi.",
+      "outlook": "Nếu lạm phát giảm và lãi suất được giữ ổn định, nhóm có thể phục hồi và tiếp tục hưởng lợi từ xu hướng tiêu dùng xanh; nếu áp lực lãi suất kéo dài, áp lực bán sẽ tiếp tục và nhóm có thể tiếp tục suy giảm."
+    },
+    {
+      "id": "index",
+      "label": "Chỉ số & năng lượng",
+      "state": "SPY và QQQ giảm mạnh trong khi USO tăng do dầu WTI tăng 1.43%, phản ánh xu hướng ngược chiều giữa thị trường cổ phiếu và năng lượng vào cuối tuần.",
+      "whyObjective": "Khách quan: áp lực lãi suất tăng của Fed, BoC và ECB (tin từ Bloomberg và WSJ) làm lợi suất 10 năm tăng 0.28% và VIX tăng 17.39%, khiến rủi ro thị trường tăng và các chỉ số cổ phiếu giảm; đồng thời, giá dầu tăng do lo ngại cung cấp và nhu cầu năng lượng, kéo dầu ETF lên.",
+      "duration": "Động lực hiện tại là ngắn hạn, gắn liền với quyết định lãi suất cuối năm và các tin tức chính sách tiền tệ trong tuần tới; nếu xu hướng lãi suất tiếp tục, áp lực sẽ kéo dài hơn.",
+      "winnersLosers": "Trong bối cảnh này, các nhà đầu tư năng lượng và các công ty liên quan đến dầu (USO) được lợi, trong khi các nhà đầu tư vào chỉ số rộng (SPY, QQQ) và các cổ phiếu công nghệ chịu thiệt hại; crypto như Bitcoin cũng nhận lợi nhuận nhẹ nhưng không đủ bù đắp cho cổ phiếu.",
+      "risk": "Rủi ro chính là việc Fed tiếp tục tăng lãi suất hoặc không giảm lãi suất như yêu cầu của Trump, khiến lợi suất trái phiếu tăng và VIX duy trì mức cao; điều kiện kích hoạt là công bố dữ liệu lạm phát hoặc quyết định lãi suất vào đầu tuần tới.",
+      "outlook": "Nếu Fed tạm dừng hoặc cắt giảm lãi suất, áp lực lên cổ phiếu có thể giảm và SPY, QQQ có khả năng phục hồi; ngược lại, nếu lãi suất tiếp tục tăng và VIX duy trì mức cao, xu hướng giảm có thể kéo dài và dầu có thể bị áp lực giảm nếu nhu cầu yếu đi."
+    }
+  ],
+  "watchGroupDefs": [
+    {
+      "id": "semi",
+      "label": "Bán dẫn & hạ tầng AI"
+    },
+    {
+      "id": "bigtech",
+      "label": "Big Tech & phần mềm"
+    },
+    {
+      "id": "finance",
+      "label": "Tài chính"
+    },
+    {
+      "id": "defense",
+      "label": "Quốc phòng & vũ trụ"
+    },
+    {
+      "id": "consumer",
+      "label": "Tiêu dùng & xe điện"
+    },
+    {
+      "id": "index",
+      "label": "Chỉ số & năng lượng"
+    }
+  ],
+  "groupNews": {
+    "semi": [
+      {
+        "title": "Watch DOJ Says No Evidence Huang, Nvidia Committed Crime",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T00:00:00.000Z"
+      },
+      {
+        "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-07T02:05:01.000Z"
+      },
+      {
+        "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-07T03:19:51.000Z"
+      },
+      {
+        "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-06T18:41:11.000Z"
+      },
+      {
+        "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+        "source": "CNBC",
+        "date": "2026-12-06T10:24:14.000Z"
+      },
+      {
+        "title": "Lutnick’s Nvidia Briefing Plan Draws Fire | What’s News for Dec. 2",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmVwSFRDZ3BydjMxcFRaUm1aRDk4ai1iWnh5Nk5Kd3RRdUVtT2tJdjV1YlF5T1d1dng1cndoU21qTU5OeEhjeGZkRGJhVk9oQWVWQ2dDUG0zWGRyVlQ0N3dLUXZCUjdCUjhvUF9RY0VQUDZ5QkpPN0dzeHg5MmFJTmdmYnAzOWhucTRxZnBR?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-06T16:50:27.000Z"
+      }
+    ],
+    "bigtech": [
+      {
+        "title": "Watch DOJ Says No Evidence Huang, Nvidia Committed Crime",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T00:00:00.000Z"
+      },
+      {
+        "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-07T03:19:51.000Z"
+      },
+      {
+        "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+        "source": "CNBC",
+        "date": "2026-12-06T10:24:14.000Z"
+      },
+      {
+        "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T01:50:00.000Z"
+      },
+      {
+        "title": "EXCLUSIVE: Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-07T02:21:11.000Z"
+      },
+      {
+        "title": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5",
+        "source": "Barron's",
+        "date": "2026-12-06T17:18:00.000Z"
+      }
+    ],
+    "finance": [
+      {
+        "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T02:15:00.000Z"
+      },
+      {
+        "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-06T16:14:51.000Z"
+      },
+      {
+        "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-06T21:46:25.000Z"
+      },
+      {
+        "title": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0t1LWJ5S2ZFbG9fY1paVUNmVnNTbk9rcXNCSWk3TnE2WXhGS25aTDhwNS1oR1dqMGJYSlptQWx4aGpoRGFJMDNFeGdrd1ByT1JiYTZwRkU2Z0JReWozVWZMYklnOGphcTBYZEw2UFJMSDNFbGZsT0UwRXRtM0QwSDA4a1FOR2lqVGh2c1hZZHZwNFl0cXo2X3VVeVBhOEpSMnU1WHFQb1RyeU9tMVktcVVJclNzM3JNT3ZUSzhnQl9yTWdVS29YdlVB?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T00:42:01.000Z"
+      },
+      {
+        "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’ as Inflation Persists",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1R6d1hXZ2tUc0xvNVpGT1AxbVNjT0Fjb3pneWV5MURMTDdCY3JacVZtUnEtd0pnemRqSlNUNmlZU2JZaTdQelBpcEc4U09XUFpWdnhaSF84cjFlNnpJMFQ4SUpyUnFncWtncl82TEx1MTA2Q3A4eWZoY2J5VHVGalNBTlFiRUpYRTh5Sk5NN1FfV3ZPbmJPSU1aRGkxaGd4LVhZa1RscmlQZw?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-06T19:09:48.000Z"
+      },
+      {
+        "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T01:50:00.000Z"
+      }
+    ],
+    "defense": [
+      {
+        "title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRU9BUzJTc1pjbW5BT0NLRDU5V0otOEMtS2VoR2lPTVJkMEdfUXQ3RmVydlowSnZDc05qZF9DbVRBbVZJN0wweEFGZ0VYajU2SjFRdU9hNHB2bXM0N1F3dWZfdXh6cEY5NGJfS2dNVVhjUDQ3MGVnSnBCTTJtSENOdzA3RWFXTmRlbjFQd2NXaTA2WDJsVnVRNVFOMDNHdmhnMGhsRg?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-07T03:53:00.000Z"
+      },
+      {
+        "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+        "link": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
+        "source": "CNBC",
+        "date": "2026-12-06T21:12:27.000Z"
+      },
+      {
+        "title": "A Wartime Middle East Is Learning the Limits of American Power",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlNYVFNmTlFQd0lGeUpNdU1wQmRPRjF0YUNmbkNaNzhHcTFxMkE3VEZNQkJrSE4wOXRYZHdpc2JnbGo3ZHpqbXIyTEhJdFlKZmVSdmVib0NzcEtrNzhTUTlyMk43MHUxOEZqQXFjeXVZNVdHU2p5UHdqSFBWQ2xONjZBV3JfZEFoa3lNY3ZqbjBTQ0lxY3ZXUWtvZXAzdGxLYzNHVlRLMzhlb3RERUE?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-07T00:00:00.000Z"
+      },
+      {
+        "title": "Oil Steady After Two-Day Drop as Middle East Hostilities Persist",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVd2R1l3SWs3ejNaMXlpcFBRdjNWZktGb3V2TFFhem5xd1ZmRkhxckhQTm1Ya2JITzRuRTdWMG5jWFpZc2pSTFJ3STJHbnhjeUVOcmVpUXNIcVliSS1CS0c3RUdZZnFBX0hwQ0VseVFyRVZFS0RVTHlLbUNUSTlJV0l6ZmtLTXg4TlA0WkhXWmtWNTVCcV94YUV3Sk4?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T03:08:00.000Z"
+      },
+      {
+        "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+        "source": "Barron's",
+        "date": "2026-12-06T23:27:00.000Z"
+      },
+      {
+        "title": "Revenue at China military firms turns the corner after graft crackdown",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoSkJnQ1N6SUU4d3BfS3c4NzItZ09xMWhvNjNiWk41VXRyRHBZVC1IQUQxVUFmMlBKODZ0Vk5rUmJBek1rZXpiU2FEWUE5MkVVRXVyMTNTQkJMYTBJbDdPckwwOWlBLW9TNHlRUHU5QWNYUXB2ZHQ3RTNCZG5RVE12dk41OVJiSHBYdnJoNUh5Mm9JcXdyc0FaUG1GTTV3VDNhRHBDX3psYnB0b21CNmdIOA?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-07T02:41:44.000Z"
+      }
+    ],
+    "consumer": [
+      {
+        "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’ as Inflation Persists",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1R6d1hXZ2tUc0xvNVpGT1AxbVNjT0Fjb3pneWV5MURMTDdCY3JacVZtUnEtd0pnemRqSlNUNmlZU2JZaTdQelBpcEc4U09XUFpWdnhaSF84cjFlNnpJMFQ4SUpyUnFncWtncl82TEx1MTA2Q3A4eWZoY2J5VHVGalNBTlFiRUpYRTh5Sk5NN1FfV3ZPbmJPSU1aRGkxaGd4LVhZa1RscmlQZw?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-06T19:09:48.000Z"
+      },
+      {
+        "title": "The US Fed should hold its nerve on inflation",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmpUQnEtS25YTU1ZM25qVVdOUURoM3FqSDJqYjZOOUtsbFAxcE5TNFA3WXpld3BFY28wQTdWcm9GUEQ4ZlVWaHJkR3Bnb3NlcXJ5MGE1NFpCanJjQ2ZIbXlBOE9HX3dmd191emRkczBwcnpiZjVvbTJ4NElSWG9XRm9xZ0s?oc=5",
+        "source": "Financial Times",
+        "date": "2026-12-06T12:00:07.000Z"
+      },
+      {
+        "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0RiTHF3ZDc3NXU0cXQ1YkhtOEJfVUlfLXczYlBRUWlRLUEweEQ1clRDSGRTVkluRWVpeXFoUVZraTUyc1R6SUJWTTR1Q3BMRTBIRTVnNm9xOTBjYTRTSnJ4X0JCVEU5dzFEbjFjd2NkLXZmUU95cnFZYnRfdEFZYkh2TmowR3g0ZWhXZDNDS2hSUjZPenJ4aFk3aTVESW1TSTM2VGxqU292b3BXaVhPZA?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-06T23:07:48.000Z"
+      },
+      {
+        "title": "‘Hunger Games’ Tops the Box Office Again as Hollywood Closes In on $10 Billion Record",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWnRlUGh6WkptcjNJVFZaZTZFRlFvNHJVZXU5dkhwRjRZWVo1Wk4wdHJhb09sUU1Ub0V0am5Zd3c1bk1YZE5rc21uU1B1UUtLNjJwTUhialltX2lyVVZURWlUXzd4Uy10Ukt3b2JibTlHYTkzOTFGLWRlak44czlpbFU4ODh1LVB3T09PQi1FMEdoSnpt?oc=5",
+        "source": "Barron's",
+        "date": "2026-12-06T23:39:00.000Z"
+      },
+      {
+        "title": "China’s EV triumph hammers Germany’s once-mighty unions",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlh6LUl5cmxkNk05N3hTQkpDaWwycWY4NlFta3RRb3JueV9qZ3B1NGVBcGVnUHpsRmZmWjM3anFWdkJ1QXFBWmJYeFZaUXZWN0dhV1p0RWpUY01jTGt4MlJVZ3JEZUFDVWJQb3lXX1NacWpLVVM1b3hLbXJ3TFR6SHQ1aDU?oc=5",
+        "source": "Financial Times",
+        "date": "2026-12-06T05:02:49.000Z"
+      },
+      {
+        "title": "David Ellison’s prized Warner Bros is having a bad year at the box office",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1BhNDBSNEFOODM2dnItVjNhYUhvaVBWLUhHRWRCTXZidzJUTWotVkE2VDVIMmpBNEctUERCaW8tcGdsVzRtSU53UGxmUHZKR0NsanpEYmlRUTRwRzNLQzRtUUtZcXJEN2NZcnlxaDkwYUlTbzBhbklrVXVFSVlaNGh5WWc?oc=5",
+        "source": "Financial Times",
+        "date": "2026-12-06T11:00:07.000Z"
+      }
+    ],
+    "index": [
+      {
+        "title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRU9BUzJTc1pjbW5BT0NLRDU5V0otOEMtS2VoR2lPTVJkMEdfUXQ3RmVydlowSnZDc05qZF9DbVRBbVZJN0wweEFGZ0VYajU2SjFRdU9hNHB2bXM0N1F3dWZfdXh6cEY5NGJfS2dNVVhjUDQ3MGVnSnBCTTJtSENOdzA3RWFXTmRlbjFQd2NXaTA2WDJsVnVRNVFOMDNHdmhnMGhsRg?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-07T03:53:00.000Z"
+      },
+      {
+        "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T02:15:00.000Z"
+      },
+      {
+        "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-06T16:14:51.000Z"
+      },
+      {
+        "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-06T21:46:25.000Z"
+      },
+      {
+        "title": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0t1LWJ5S2ZFbG9fY1paVUNmVnNTbk9rcXNCSWk3TnE2WXhGS25aTDhwNS1oR1dqMGJYSlptQWx4aGpoRGFJMDNFeGdrd1ByT1JiYTZwRkU2Z0JReWozVWZMYklnOGphcTBYZEw2UFJMSDNFbGZsT0UwRXRtM0QwSDA4a1FOR2lqVGh2c1hZZHZwNFl0cXo2X3VVeVBhOEpSMnU1WHFQb1RyeU9tMVktcVVJclNzM3JNT3ZUSzhnQl9yTWdVS29YdlVB?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-07T00:42:01.000Z"
+      },
+      {
+        "title": "Asian Currencies Mixed as Traders Digest U.S. Jobs Report",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-07T03:22:00.000Z"
+      }
+    ]
+  },
+  "calendar": {
+    "date": "2026-12-07",
+    "economic": [],
+    "earnings": [
+      {
+        "symbol": "TOL",
+        "name": "Toll Brothers",
+        "when": "sau giờ đóng",
+        "epsForecast": "$4.88",
+        "marketCap": 13265481700
+      }
+    ]
+  },
+  "market": [
+    {
+      "g": "core",
+      "label": "S&P 500",
+      "kind": "index",
+      "symbol": ".SPX",
+      "price": 7297.07,
+      "prev": 7405.98,
+      "change": -108.90999999999985,
+      "changePct": -1.4705683785265402,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 7844.52,
+        "yrHiDate": "10/06/26",
+        "yrLo": 6316.91,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -6.978757145115325,
+        "fromLoPct": 15.516447123672805
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Nasdaq",
+      "kind": "index",
+      "symbol": ".IXIC",
+      "price": 24186.779,
+      "prev": 24773.019,
+      "change": -586.2400000000016,
+      "changePct": -2.3664455268855265,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 27722.75,
+        "yrHiDate": "10/06/26",
+        "yrLo": 20690.25,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -12.754762785077242,
+        "fromLoPct": 16.899404308792782
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Dow Jones",
+      "kind": "index",
+      "symbol": ".DJI",
+      "price": 50760.79,
+      "prev": 51156.87,
+      "change": -396.08000000000175,
+      "changePct": -0.7742459614906106,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 54744.33,
+        "yrHiDate": "08/05/26",
+        "yrLo": 45057.28,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -7.276625725440426,
+        "fromLoPct": 12.658353988523057
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Russell 2000",
+      "kind": "index",
+      "symbol": ".RUT",
+      "price": 2772.905,
+      "prev": 2778.697,
+      "change": -5.791999999999916,
+      "changePct": -0.20844302203514511,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 3069.71,
+        "yrHiDate": "08/14/26",
+        "yrLo": 2404.99,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -9.668828651566429,
+        "fromLoPct": 15.297984607004622
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "VIX",
+      "kind": "level",
+      "symbol": ".VIX",
+      "price": 21.67,
+      "prev": 18.46,
+      "change": 3.210000000000001,
+      "changePct": 17.388949079089926,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 40.03,
+        "yrHiDate": "11/20/2026",
+        "yrLo": 13.38,
+        "yrLoDate": "12/24/25",
+        "fromHiPct": -45.86560079940045,
+        "fromLoPct": 61.95814648729447
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Lợi suất 10 năm",
+      "kind": "yield",
+      "symbol": "US10Y",
+      "price": 5.036,
+      "prev": 5.022,
+      "change": 0.013999999999999346,
+      "changePct": 0.2787733970529539,
+      "asOf": "2026-12-06T23:03:45.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5.37,
+        "yrHiDate": "10/07/26",
+        "yrLo": 3.93,
+        "yrLoDate": "03/02/26",
+        "fromHiPct": -6.219739292365,
+        "fromLoPct": 28.14249363867683
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Chỉ số USD",
+      "kind": "level",
+      "symbol": ".DXY",
+      "price": 104.989,
+      "prev": 104.898,
+      "change": 0.09100000000000819,
+      "changePct": 0.08675093900742455,
+      "asOf": "2026-12-06T23:03:47.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 105.31,
+        "yrHiDate": "12/04/26",
+        "yrLo": 95.55,
+        "yrLoDate": "01/27/26",
+        "fromHiPct": -0.30481435761086123,
+        "fromLoPct": 9.878597592883315
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Dầu WTI",
+      "kind": "usd",
+      "symbol": "@CL.1",
+      "price": 84.34,
+      "prev": 83.15,
+      "change": 1.1899999999999977,
+      "changePct": 1.4311485267588666,
+      "asOf": "2026-12-06T22:53:42.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 119.48,
+        "yrHiDate": "03/09/26",
+        "yrLo": 54.98,
+        "yrLoDate": "12/16/25",
+        "fromHiPct": -29.410780046869768,
+        "fromLoPct": 53.401236813386696
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Vàng",
+      "kind": "usd",
+      "symbol": "@GC.1",
+      "price": 3789.5,
+      "prev": 3783.3,
+      "change": 6.199999999999818,
+      "changePct": 0.1638780958422493,
+      "asOf": "2026-12-06T22:53:40.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5586.2,
+        "yrHiDate": "01/29/26",
+        "yrLo": 3425.2,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -32.16318785578747,
+        "fromLoPct": 10.635875277356073
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Bitcoin",
+      "kind": "usd",
+      "symbol": "BTC.CM=",
+      "price": 47195.65,
+      "prev": 46704.8,
+      "change": 490.84999999999854,
+      "changePct": 1.0509626419554277,
+      "asOf": "2026-12-06T23:03:46.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 97915.9,
+        "yrHiDate": "01/14/26",
+        "yrLo": 45565.81,
+        "yrLoDate": "12/06/26",
+        "fromHiPct": -51.79980983680893,
+        "fromLoPct": 3.576892411217981
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "S&P 500 tương lai",
+      "kind": "index",
+      "symbol": "@SP.1",
+      "price": 7288.5,
+      "prev": 7305,
+      "change": -16.5,
+      "changePct": -0.22587268993839835,
+      "asOf": "2026-12-06T22:53:45.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 7897.5,
+        "yrHiDate": "10/06/26",
+        "yrLo": 6353.25,
+        "yrLoDate": "03/31/26",
+        "fromHiPct": -7.711301044634378,
+        "fromLoPct": 14.720812182741117
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "Nasdaq 100 tương lai",
+      "kind": "index",
+      "symbol": "@ND.1",
+      "price": 26805.5,
+      "prev": 26937.75,
+      "change": -132.25,
+      "changePct": -0.4909467197520208,
+      "asOf": "2026-12-06T22:53:42.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 31616.5,
+        "yrHiDate": "10/06/26",
+        "yrLo": 22961.5,
+        "yrLoDate": "03/31/26",
+        "fromHiPct": -15.216738095614632,
+        "fromLoPct": 16.7410665679507
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "Dow tương lai",
+      "kind": "index",
+      "symbol": "@DJ.1",
+      "price": 50692,
+      "prev": 50809,
+      "change": -117,
+      "changePct": -0.23027416402605838,
+      "asOf": "2026-12-06T22:53:14.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 54884,
+        "yrHiDate": "08/05/26",
+        "yrLo": 45052,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -7.63792726477662,
+        "fromLoPct": 12.518867086921778
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "VIX tương lai",
+      "kind": "level",
+      "symbol": "@VX.1",
+      "price": 20.84,
+      "prev": 20.6876,
+      "change": 0.1524000000000001,
+      "changePct": 0.7366731762021699,
+      "asOf": "2026-12-06T22:53:12.268-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 21.25,
+        "yrHiDate": "12/06/26",
+        "yrLo": 0,
+        "yrLoDate": null,
+        "fromHiPct": -1.929411764705883,
+        "fromLoPct": null
+      },
+      "ok": true
+    },
+    {
+      "g": "rates",
+      "label": "Lợi suất 2 năm",
+      "kind": "yield",
+      "symbol": "US2Y",
+      "price": 4.817,
+      "prev": 4.806,
+      "change": 0.01100000000000012,
+      "changePct": 0.22888056595922018,
+      "asOf": "2026-12-06T23:03:27.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5.03,
+        "yrHiDate": "11/03/26",
+        "yrLo": 3.37,
+        "yrLoDate": "03/02/26",
+        "fromHiPct": -4.234592445328033,
+        "fromLoPct": 42.93768545994065
+      },
+      "ok": true
+    },
+    {
+      "g": "rates",
+      "label": "Lợi suất 30 năm",
+      "kind": "yield",
+      "symbol": "US30Y",
+      "price": 5.395,
+      "prev": 5.378,
+      "change": 0.01699999999999946,
+      "changePct": 0.31610264038675084,
+      "asOf": "2026-12-06T23:02:40.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5.73,
+        "yrHiDate": "10/08/26",
+        "yrLo": 4.6,
+        "yrLoDate": "03/02/26",
+        "fromHiPct": -5.846422338568949,
+        "fromLoPct": 17.282608695652176
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Nvidia",
+      "kind": "usd",
+      "symbol": "NVDA",
+      "ok": false
+    },
+    {
+      "g": "mega",
+      "label": "Apple",
+      "kind": "usd",
+      "symbol": "AAPL",
+      "ok": false
+    },
+    {
+      "g": "mega",
+      "label": "Microsoft",
+      "kind": "usd",
+      "symbol": "MSFT",
+      "ok": false
+    },
+    {
+      "g": "mega",
+      "label": "Alphabet",
+      "kind": "usd",
+      "symbol": "GOOGL",
+      "price": 285.39,
+      "prev": 283.39,
+      "change": 2,
+      "changePct": 0.7057412047002365,
+      "asOf": "2026-12-04T00:00:00.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": 14.9,
+        "fpe": 20.79,
+        "eps": 19.15,
+        "feps": 13.73,
+        "revenueTtm": 471098000000,
+        "marketCap": 3424000000000,
+        "divYield": 0.31,
+        "beta": 1.21,
+        "volRatio": 0.0051,
+        "yrHi": 408.61,
+        "yrHiDate": "05/18/26",
+        "yrLo": 262.73,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -30.155894373608096,
+        "fromLoPct": 8.624823963765069
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Amazon",
+      "kind": "usd",
+      "symbol": "AMZN",
+      "ok": false
+    },
+    {
+      "g": "mega",
+      "label": "Meta",
+      "kind": "usd",
+      "symbol": "META",
+      "ok": false
+    },
+    {
+      "g": "mega",
+      "label": "Tesla",
+      "kind": "usd",
+      "symbol": "TSLA",
+      "ok": false
+    },
+    {
+      "g": "mega",
+      "label": "Broadcom",
+      "kind": "usd",
+      "symbol": "AVGO",
+      "ok": false
+    },
+    {
+      "g": "sector",
+      "label": "Công nghệ",
+      "kind": "usd",
+      "symbol": "XLK",
+      "ok": false
+    },
+    {
+      "g": "sector",
+      "label": "Tài chính",
+      "kind": "usd",
+      "symbol": "XLF",
+      "ok": false
+    },
+    {
+      "g": "sector",
+      "label": "Năng lượng",
+      "kind": "usd",
+      "symbol": "XLE",
+      "ok": false
+    },
+    {
+      "g": "sector",
+      "label": "Y tế",
+      "kind": "usd",
+      "symbol": "XLV",
+      "ok": false
+    },
+    {
+      "g": "sector",
+      "label": "Tiêu dùng",
+      "kind": "usd",
+      "symbol": "XLY",
+      "ok": false
+    },
+    {
+      "g": "sector",
+      "label": "Công nghiệp",
+      "kind": "usd",
+      "symbol": "XLI",
+      "ok": false
+    },
+    {
+      "g": "world",
+      "label": "Nikkei 225",
+      "kind": "index",
+      "symbol": ".N225",
+      "price": 59903.03,
+      "prev": 59944.73,
+      "change": -41.700000000004366,
+      "changePct": -0.0695640801118036,
+      "asOf": "2026-12-07T12:48:45.000+0900",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 72831.73,
+        "yrHiDate": "06/22/26",
+        "yrLo": 48643.78,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -17.751466290859764,
+        "fromLoPct": 23.146330322191243
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "Hang Seng",
+      "kind": "index",
+      "symbol": ".HSI",
+      "price": 22267.96,
+      "prev": 22272.52,
+      "change": -4.56000000000131,
+      "changePct": -0.02047365991814716,
+      "asOf": "2026-12-07T11:48:46.000+0800",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 28056.1,
+        "yrHiDate": "01/29/26",
+        "yrLo": 21915.88,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -20.630593703330113,
+        "fromLoPct": 1.6065063323945836
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "Đài Loan",
+      "kind": "index",
+      "symbol": ".TWII",
+      "price": 39407.87,
+      "prev": 40963.46,
+      "change": -1555.5899999999965,
+      "changePct": -3.797506362987884,
+      "asOf": "2026-12-07T11:43:45.000+0800",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 49968.92,
+        "yrHiDate": "10/06/26",
+        "yrLo": 27342.53,
+        "yrLoDate": "12/01/25",
+        "fromHiPct": -21.13523766373177,
+        "fromLoPct": 44.1266408046366
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "KOSPI",
+      "kind": "index",
+      "symbol": ".KS11",
+      "price": 5281.97,
+      "prev": 5241.55,
+      "change": 40.42000000000007,
+      "changePct": 0.771145939655256,
+      "asOf": "2026-12-07T12:43:40.000+0900",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 9385.59,
+        "yrHiDate": "06/19/26",
+        "yrLo": 3975.5,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -43.72255766552768,
+        "fromLoPct": 32.86303609608855
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "DAX",
+      "kind": "index",
+      "symbol": ".GDAXI",
+      "price": 25917.05,
+      "prev": 25917.05,
+      "change": 0,
+      "changePct": 0,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 27001.67,
+        "yrHiDate": "11/12/26",
+        "yrLo": 21863.81,
+        "yrLoDate": "03/23/26",
+        "fromHiPct": -4.016862660716908,
+        "fromLoPct": 18.538580421253194
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "FTSE 100",
+      "kind": "index",
+      "symbol": ".FTSE",
+      "price": 10976.26,
+      "prev": 10926.52,
+      "change": 49.73999999999978,
+      "changePct": 0.4552227058569405,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 11021.58,
+        "yrHiDate": "12/04/26",
+        "yrLo": 9622.74,
+        "yrLoDate": "12/10/25",
+        "fromHiPct": -0.41119331348136756,
+        "fromLoPct": 14.065848188769522
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Trái phiếu lợi suất cao",
+      "kind": "usd",
+      "symbol": "HYG",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "Trái phiếu hạng đầu tư",
+      "kind": "usd",
+      "symbol": "LQD",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "Kho bạc dài hạn",
+      "kind": "usd",
+      "symbol": "TLT",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "Bán dẫn",
+      "kind": "usd",
+      "symbol": "SOXX",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "Điện nước",
+      "kind": "usd",
+      "symbol": "XLU",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "Tiêu dùng thiết yếu",
+      "kind": "usd",
+      "symbol": "XLP",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "Cổ phiếu nhỏ",
+      "kind": "usd",
+      "symbol": "IWM",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "Trung Quốc",
+      "kind": "usd",
+      "symbol": "FXI",
+      "ok": false
+    },
+    {
+      "g": "signal",
+      "label": "VIX 9 ngày",
+      "kind": "level",
+      "symbol": ".VIX9D",
+      "price": 22.55,
+      "prev": 17.99,
+      "change": 4.560000000000002,
+      "changePct": 25.34741523068373,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 46.21,
+        "yrHiDate": "11/20/26",
+        "yrLo": 8.99,
+        "yrLoDate": "12/24/25",
+        "fromHiPct": -51.20103873620428,
+        "fromLoPct": 150.83426028921022
+      },
+      "ok": true
+    },
+    {
+      "g": "commod",
+      "label": "Ether",
+      "kind": "usd",
+      "symbol": "ETH.CM=",
+      "price": 1466.85,
+      "prev": 1451.78,
+      "change": 15.069999999999936,
+      "changePct": 1.0380360660706123,
+      "asOf": "2026-12-06T23:03:46.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 3449.75,
+        "yrHiDate": "12/10/25",
+        "yrLo": 1415.88,
+        "yrLoDate": "12/06/26",
+        "fromHiPct": -57.4795275019929,
+        "fromLoPct": 3.599881345876755
+      },
+      "ok": true
+    },
+    {
+      "g": "commod",
+      "label": "Khí đốt",
+      "kind": "usd",
+      "symbol": "@NG.1",
+      "price": 3.527,
+      "prev": 3.584,
+      "change": -0.05699999999999994,
+      "changePct": -1.5904017857142838,
+      "asOf": "2026-12-06T22:53:38.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 7.83,
+        "yrHiDate": "01/28/26",
+        "yrLo": 0,
+        "yrLoDate": "04/28/26",
+        "fromHiPct": -54.955300127713926,
+        "fromLoPct": null
+      },
+      "ok": true
+    },
+    {
+      "g": "commod",
+      "label": "Đồng",
+      "kind": "usd",
+      "symbol": "@HG.1",
+      "price": 5.594,
+      "prev": 5.6555,
+      "change": -0.061499999999999666,
+      "changePct": -1.0874370082220788,
+      "asOf": "2026-12-06T22:53:37.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 6.93,
+        "yrHiDate": "09/22/26",
+        "yrLo": 5.22,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -19.278499278499268,
+        "fromLoPct": 7.164750957854417
+      },
+      "ok": true
+    }
+  ],
+  "signals": [
+    {
+      "id": "curve",
+      "label": "Đường cong 2–10 năm",
+      "value": "+22 bp",
+      "delta": "+0 bp",
+      "dir": "flat",
+      "state": "phẳng",
+      "tone": "watch",
+      "note": "Chênh lệch 22bp, gần như không đổi so với phiên trước.",
+      "inputs": "10 năm 5.036% − 2 năm 4.817%"
+    },
+    {
+      "id": "vixterm",
+      "label": "Cấu trúc biến động",
+      "value": "+0.88",
+      "delta": null,
+      "dir": "up",
+      "state": "căng ngắn hạn",
+      "tone": "alert",
+      "note": "Biến động kỳ hạn ngắn đắt hơn kỳ hạn dài — thị trường đang phòng hộ cho một sự kiện gần.",
+      "inputs": "VIX 9 ngày 22.55 − VIX 21.67"
+    }
+  ],
+  "tickerGroups": [
+    {
+      "id": "fut",
+      "label": "Hợp đồng tương lai",
+      "sortByChange": false
+    },
+    {
+      "id": "mega",
+      "label": "Cổ phiếu vốn hoá lớn",
+      "sortByChange": true
+    },
+    {
+      "id": "sector",
+      "label": "Nhóm ngành",
+      "sortByChange": true
+    },
+    {
+      "id": "world",
+      "label": "Thị trường thế giới",
+      "sortByChange": false
+    },
+    {
+      "id": "rates",
+      "label": "Lợi suất & hàng hoá khác",
+      "sortByChange": false,
+      "merge": [
+        "commod"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "fed",
+      "label": "Fed & Vĩ mô"
+    },
+    {
+      "id": "policy",
+      "label": "Chính sách & Địa chính trị"
+    },
+    {
+      "id": "earnings",
+      "label": "Doanh nghiệp & Earnings"
+    },
+    {
+      "id": "tech",
+      "label": "Big Tech & AI"
+    },
+    {
+      "id": "commod",
+      "label": "Hàng hoá & Tiền tệ"
+    },
+    {
+      "id": "markets",
+      "label": "Thị trường chung"
+    }
+  ],
+  "stories": [
+    {
+      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+      "summary": "",
+      "date": "2026-12-07T03:19:51.000Z",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "category": "earnings",
+      "keywords": [
+        "nvidia",
+        "stocks"
+      ],
+      "score": 17,
+      "impact": "high",
+      "titleVi": "Cổ phiếu Mỹ giảm do doanh thu OpenAI và tranh cãi Nvidia",
+      "summaryVi": "Thị trường chứng khoán Mỹ giảm mạnh khi doanh thu của OpenAI không đạt kỳ vọng và Nvidia gặp tranh cãi liên quan tới hoạt động kinh doanh.",
+      "implicationVi": "Sự giảm sút doanh thu của OpenAI và tranh cãi quanh Nvidia làm giảm niềm tin vào các công ty AI, kéo theo áp lực bán trên các cổ phiếu công nghệ và làm tăng chỉ số VIX, qua đó ảnh hưởng tới toàn bộ chỉ số S&P 500 và Nasdaq.",
+      "deep": {
+        "whySubjective": "OpenAI và Nvidia đang đối mặt áp lực doanh thu và tranh cãi, vì họ muốn bảo vệ lợi nhuận và uy tín trước các nhà đầu tư.",
+        "whyObjective": "Trong bối cảnh S&P 500 giảm -1.47%, Nasdaq -2.37% và VIX tăng +17.39%, thị trường đang chuyển sang chế độ rủi ro cao, khiến các tin tiêu cực dễ gây sụt giảm.",
+        "duration": "Ảnh hưởng có thể kéo dài trong vài phiên giao dịch khi nhà đầu tư tiếp tục điều chỉnh vị thế.",
+        "winners": "Các nhà giao dịch ngắn hạn và tài sản trú ẩn an toàn như vàng có khả năng thu lợi.",
+        "losers": "Cổ phiếu công nghệ tăng trưởng, đặc biệt là Nvidia và các đối tác của OpenAI, sẽ chịu áp lực giảm giá.",
+        "next": "Nếu các công ty giải thích rõ ràng và doanh thu phục hồi, thị trường có thể bật lại; nếu tin tiêu cực kéo dài và các câu hỏi không được trả lời, xu hướng giảm sẽ tiếp tục.",
+        "watch": "Biến động VIX (đang +17.39%) sẽ cho biết mức độ rủi ro đang chiếm ưu thế."
+      },
+      "afterClose": false
+    },
+    {
+      "title": "Nvidia’s Huang to Confront More Questions as Scandal Deepens",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEdqbGdZT2gwZE50QWxOS3JJaWh4MXFuODZpWkstWFQ3aVVxSnRLMmRIb1ZfN1FmTW50ZnhINFE5YWNTRUEwQnJscXZzMFpoazhVMWNEcjNwZnJIcFBwUExLMnVnZFdQUTNZc2wtSEZxMTVWTlhuamUzMlNVSUxqS1pRQ3F1c0Y1cW5EblJkRnpYc2FJQ1U0WXhrdXpOcGFSZ1A2eFlMSWhGVkpWR3YtTw?oc=5",
+      "summary": "",
+      "date": "2026-12-06T23:52:29.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 14,
+      "impact": "high",
+      "titleVi": "Nvidia: CEO Jensen Huang đối mặt câu hỏi khi vụ bê bối sâu hơn",
+      "summaryVi": "Huang trả lời các nhà lập pháp Mỹ khi vụ bê bối liên quan tới Nvidia tiếp tục leo thang.",
+      "implicationVi": "Tiêu đề không nêu ra áp lực pháp lý; nếu các câu hỏi dẫn tới điều tra sâu hơn, có thể làm giảm niềm tin nhà đầu tư công nghệ, ảnh hưởng tới cổ phiếu Nvidia và các quỹ công nghệ (cơ chế: giám sát pháp lý → giảm niềm tin → áp lực giá).",
+      "deep": {
+        "whySubjective": "Jensen Huang phải trả lời các câu hỏi của cơ quan quản lý vì muốn bảo vệ hình ảnh và duy trì niềm tin của nhà đầu tư vào Nvidia.",
+        "whyObjective": "Thị trường đang chịu áp lực giảm với Dow Jones -0.77% và cấu trúc biến động ngắn hạn tăng +0.88, tạo môi trường khó khăn cho các công ty công nghệ cao.",
+        "duration": "Tác động có thể lan tỏa trong vài tuần khi các cuộc điều tra và báo cáo tài chính tiếp diễn.",
+        "winners": "Các nhà đầu tư đặt cược vào việc giảm giá Nvidia và các đối thủ cạnh tranh trong lĩnh vực chip AI sẽ được lợi.",
+        "losers": "Cổ đông Nvidia và các doanh nghiệp phụ thuộc vào chuỗi cung ứng AI sẽ chịu thiệt hại.",
+        "next": "Nếu Huang đưa ra lời giải thuyết phục, niềm tin có thể hồi phục và giá cổ phiếu tăng; nếu câu trả lời không thỏa đáng, áp lực bán sẽ kéo dài.",
+        "watch": "Biến động giá cổ phiếu Nvidia trong các phiên tới sẽ phản ánh mức độ chấp nhận của thị trường."
+      },
+      "afterClose": false
+    },
+    {
+      "title": "Treasury, Eurozone Bond Yields Rise",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5",
+      "summary": "",
+      "date": "2026-12-06T13:55:07.000Z",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "category": "markets",
+      "keywords": [
+        "bond yield",
+        "yields"
+      ],
+      "score": 13,
+      "impact": "high",
+      "titleVi": "Lợi suất trái phiếu Kho bạc Mỹ và Eurozone tăng",
+      "summaryVi": "Lợi suất 10 năm Mỹ tăng 0.28%, trong khi lợi suất trái phiếu khu vực Eurozone cũng tăng.",
+      "implicationVi": "Tiêu đề không chỉ ra nguyên nhân; lãi suất tăng có thể làm tăng chi phí vay cho doanh nghiệp Mỹ, gây áp lực lên lợi nhuận và giảm sức hấp dẫn của cổ phiếu (cơ chế: lãi suất ↑ → chi phí vay ↑ → lợi nhuận doanh nghiệp ↓).",
+      "deep": {
+        "whySubjective": "Bộ Tài chính Mỹ và các cơ quan châu Âu tăng cung trái phiếu để tài trợ chi tiêu và kiểm soát lạm phát, do đó làm tăng lợi suất.",
+        "whyObjective": "Lợi suất 10 năm tăng +0.28% lên 5.036% và đường cong 2–10 năm phẳng (+22 bp) cho thấy áp lực lãi suất và môi trường rủi ro tăng lên, phù hợp với xu hướng VIX tăng.",
+        "duration": "Xu hướng lợi suất cao có thể duy trì trong nhiều quý nếu lạm phát và chính sách tiền tệ không thay đổi.",
+        "winners": "Các nhà phát hành trái phiếu mới và nhà đầu tư tiền mặt sẽ được lợi từ lãi suất cao hơn.",
+        "losers": "Những người nắm giữ trái phiếu hiện có sẽ chịu lỗ do giá trái phiếu giảm.",
+        "next": "Nếu lạm phát giảm và ngân hàng trung ương cắt giảm lãi suất, lợi suất có thể hạ xuống; nếu áp lực lạm phát kéo dài, lợi suất sẽ tiếp tục tăng.",
+        "watch": "Mức lợi suất 10 năm (5.036%) và độ dốc đường cong sẽ là chỉ báo chính cho xu hướng tiếp theo."
+      },
+      "afterClose": false
+    },
+    {
+      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+      "summary": "",
+      "date": "2026-12-06T11:57:04.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "category": "earnings",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 12,
+      "impact": "high",
+      "titleVi": "Jensen Huang chưa trả lời hết các câu hỏi của nghị sĩ Mỹ",
+      "summaryVi": "Trong buổi hỏi đáp, CEO Nvidia không cung cấp đầy đủ thông tin cho các nhà lập pháp, để lại nhiều thắc mắc.",
+      "implicationVi": "Tiêu đề không nêu ra khả năng điều tra sâu hơn; nếu các câu hỏi dẫn tới kiểm tra pháp lý, có thể làm giảm niềm tin và gây áp lực lên cổ phiếu công nghệ, đặc biệt Nvidia (cơ chế: giám sát pháp lý ↑ → niềm tin nhà đầu tư ↓ → áp lực giá).",
+      "deep": {
+        "whySubjective": "Jensen Huang trả lời các câu hỏi của nghị sĩ để bảo vệ lợi ích công ty và tránh các biện pháp pháp lý tiềm năng.",
+        "whyObjective": "Trong khi chỉ số Russell 2000 giảm -0.21% và cấu trúc biến động ngắn hạn tăng, môi trường chung đang đẩy các cổ phiếu công nghệ vào áp lực bán.",
+        "duration": "Ảnh hưởng có thể kéo dài trong một vài phiên đến một tháng tùy thuộc vào kết quả của các cuộc điều trần.",
+        "winners": "Các nhà giao dịch ngắn hạn và các công ty đối thủ trong lĩnh vực AI sẽ thu lợi từ sự bất ổn của Nvidia.",
+        "losers": "Cổ đông Nvidia và các doanh nghiệp phụ thuộc vào công nghệ của Nvidia sẽ chịu thiệt hại.",
+        "next": "Nếu nghị sĩ đưa ra quyết định nghiêm khắc, áp lực bán sẽ tiếp tục; nếu Nvidia nhận được sự thông cảm hoặc không có hành động pháp lý, giá có thể phục hồi.",
+        "watch": "Phản ứng giá cổ phiếu Nvidia ngay sau buổi hỏi đáp sẽ cho biết hướng đi nào đang thắng."
+      },
+      "afterClose": false
+    },
+    {
+      "title": "Watch DOJ Says No Evidence Huang, Nvidia Committed Crime",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
+      "summary": "",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "CNBC",
+        "CNBC Tech",
+        "CNBC Politics",
+        "Bloomberg"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 29,
+      "impact": "medium",
+      "titleVi": "DOJ khẳng định không có bằng chứng tội danh đối với Jensen Huang và Nvidia",
+      "summaryVi": "Bộ Tư pháp Mỹ cho biết không tìm thấy bằng chứng nào cho thấy Jensen Huang và Nvidia vi phạm pháp luật.",
+      "implicationVi": "Việc này giảm áp lực pháp lý lên Nvidia, có thể làm giảm lo ngại nhà đầu tư công nghệ và hỗ trợ giá cổ phiếu trong bối cảnh Nasdaq giảm.",
+      "afterClose": false
+    },
+    {
+      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+      "summary": "",
+      "date": "2026-12-07T02:15:00.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "category": "fed",
+      "keywords": [
+        "rate hike",
+        "fed"
+      ],
+      "score": 24,
+      "impact": "medium",
+      "titleVi": "Giá vàng giảm khi nhà giao dịch đánh giá khả năng tăng lãi suất của Fed",
+      "summaryVi": "Vàng giảm do nhà giao dịch xem xét khả năng Fed tiếp tục tăng lãi suất.",
+      "implicationVi": "Kỳ vọng lãi suất cao làm giảm sức hấp dẫn của tài sản không sinh lời, có thể làm giảm áp lực hỗ trợ cho các chỉ số chứng khoán Mỹ.",
+      "afterClose": false
+    },
+    {
+      "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+      "summary": "",
+      "date": "2026-12-06T16:14:51.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "category": "fed",
+      "keywords": [
+        "rate cut",
+        "fed"
+      ],
+      "score": 24,
+      "impact": "medium",
+      "titleVi": "Trump yêu cầu Fed cắt giảm lãi suất ‘khổng lồ’ trước đợt tăng dự kiến",
+      "summaryVi": "Cựu Tổng thống Trump kêu gọi Fed thực hiện cắt giảm lãi suất mạnh mẽ, trái ngược với dự báo tăng lãi suất.",
+      "implicationVi": "Lời kêu gọi này có thể tạo ra bất ổn trong kỳ vọng lãi suất, khiến nhà đầu tư điều chỉnh vị thế trên thị trường Mỹ.",
+      "afterClose": false
+    },
+    {
+      "title": "Asian Currencies Mixed as Traders Digest U.S. Jobs Report",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
+      "summary": "",
+      "date": "2026-12-07T03:22:00.000Z",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "category": "fed",
+      "keywords": [
+        "jobs report"
+      ],
+      "score": 18,
+      "impact": "medium",
+      "titleVi": "Tiền tệ châu Á dao động khi nhà giao dịch tiêu hoá báo cáo việc làm Mỹ",
+      "summaryVi": "Các đồng tiền châu Á ghi nhận mức biến động hỗn hợp sau khi thị trường hấp thu dữ liệu việc làm của Mỹ.",
+      "implicationVi": "Kết quả việc làm ảnh hưởng đến kỳ vọng lãi suất Fed, khiến đồng USD tăng nhẹ và tạo áp lực lên các công ty xuất khẩu Mỹ; cơ chế này có thể làm tăng chi phí nhập khẩu và ảnh hưởng đến lợi nhuận của các doanh nghiệp phụ thuộc vào thương mại quốc tế.",
+      "afterClose": false
+    },
+    {
+      "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
+      "summary": "",
+      "date": "2026-12-06T18:41:11.000Z",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "category": "earnings",
+      "keywords": [
+        "nvidia",
+        "stocks"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "titleVi": "Cổ phiếu Mỹ hỗn hợp sau lời khai của CEO Nvidia tại Thượng viện",
+      "summaryVi": "Sau lời khai của CEO Nvidia trước Thượng viện, thị trường Mỹ ghi nhận mức biến động hỗn hợp.",
+      "implicationVi": "Lời khai có thể gợi ý về quy định hoặc rủi ro pháp lý đối với AI, khiến nhà đầu tư cân nhắc lại vị thế trong ngành bán dẫn; cơ chế này tạo ra áp lực bán lên các cổ phiếu liên quan và đồng thời hỗ trợ một số cổ phiếu phòng thủ.",
+      "afterClose": false
+    },
+    {
+      "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXR5MTBCM0V1R01QT3NrVFlySWczUmlUT1JNRV9BWG95UmFSMWVjM3dfTnV6WGNsQ1pheDR5SkdIZU5ZYVJXT3kySVp1T3FLWWxiRVB4cGFhSUltaDUyUnpoVkw2ekxqV21tZ2M4TXowVDRDZTdKdWJjaVZsQ25odm10RE5jS1AxeXRkalBsWldNV2VLenhBc1BUT1pDNzY4YXREaTBDXzBQLUlMTmRhSGVnd3plZU9faWc?oc=5",
+      "summary": "",
+      "date": "2026-12-06T19:00:00.000Z",
+      "source": "Barron's",
+      "sources": [
+        "Barron's"
+      ],
+      "category": "fed",
+      "keywords": [
+        "broadcom",
+        "fed"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "titleVi": "Lãi suất Fed, doanh số nhà ở và các công ty lớn cần theo dõi tuần này",
+      "summaryVi": "Bản tin liệt kê các yếu tố như lãi suất Fed, doanh số bán nhà và các công ty như Broadcom, Costco, Toll Brothers, Lululemon cần chú ý trong tuần tới.",
+      "implicationVi": "Thông tin về lãi suất và thị trường nhà ở quyết định xu hướng lãi suất dài hạn, ảnh hưởng đến chi phí vay và tiêu dùng Mỹ; các công ty được đề cập sẽ phản ánh mức độ nhạy cảm của các ngành khác nhau đối với biến động này.",
+      "afterClose": false
+    },
+    {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "date": "2026-12-06T10:24:14.000Z",
+      "source": "CNBC",
+      "sources": [
+        "CNBC",
+        "CNBC Tech"
+      ],
+      "category": "tech",
+      "keywords": [
+        "openai"
+      ],
+      "score": 16,
+      "impact": "medium",
+      "titleVi": "OpenAI và Anthropic tăng tốc ngăn chặn tấn công mật mã",
+      "summaryVi": "Hai công ty AI công bố đang tăng tốc nỗ lực phòng ngừa các lỗ hổng mật mã trong các mô hình chưa ra mắt.",
+      "implicationVi": "Mối lo ngại về bảo mật AI có thể làm tăng chi phí phát triển và kéo dài thời gian đưa sản phẩm ra thị trường, làm giảm tốc độ tăng trưởng doanh thu của các công ty AI và tạo áp lực lên các quỹ đầu tư công nghệ tại Mỹ.",
+      "afterClose": false
+    },
+    {
+      "title": "A Wartime Middle East Is Learning the Limits of American Power",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlNYVFNmTlFQd0lGeUpNdU1wQmRPRjF0YUNmbkNaNzhHcTFxMkE3VEZNQkJrSE4wOXRYZHdpc2JnbGo3ZHpqbXIyTEhJdFlKZmVSdmVib0NzcEtrNzhTUTlyMk43MHUxOEZqQXFjeXVZNVdHU2p5UHdqSFBWQ2xONjZBV3JfZEFoa3lNY3ZqbjBTQ0lxY3ZXUWtvZXAzdGxLYzNHVlRLMzhlb3RERUE?oc=5",
+      "summary": "",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "category": "policy",
+      "keywords": [
+        "middle east"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "titleVi": "Trung Đông trong thời chiến khám phá giới hạn quyền lực Mỹ",
+      "summaryVi": "Bài viết phân tích cách khu vực Trung Đông trong bối cảnh chiến tranh đang nhận ra những giới hạn của sức mạnh Mỹ.",
+      "implicationVi": "Xung đột kéo dài có thể làm tăng giá dầu WTI (đã tăng 1.43% trong phiên), từ đó đẩy lạm phát lên và ảnh hưởng đến quyết định lãi suất của Fed, tạo áp lực lên thị trường chứng khoán Mỹ.",
+      "afterClose": false
+    },
+    {
+      "title": "Lutnick’s Nvidia Briefing Plan Draws Fire | What’s News for Dec. 2",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmVwSFRDZ3BydjMxcFRaUm1aRDk4ai1iWnh5Nk5Kd3RRdUVtT2tJdjV1YlF5T1d1dng1cndoU21qTU5OeEhjeGZkRGJhVk9oQWVWQ2dDUG0zWGRyVlQ0N3dLUXZCUjdCUjhvUF9RY0VQUDZ5QkpPN0dzeHg5MmFJTmdmYnAzOWhucTRxZnBR?oc=5",
+      "summary": "",
+      "date": "2026-12-06T16:50:27.000Z",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "titleVi": "Kế hoạch briefing của Lutnick tại Nvidia gặp phản đối",
+      "summaryVi": "Kế hoạch briefing nội bộ của Nvidia do CEO Jensen Lutnick đề xuất đã gặp phản đối từ một số nhà đầu tư và phân tích.",
+      "implicationVi": "Sự phản đối cho thấy lo ngại về minh bạch và quản trị trong một công ty AI chủ chốt, có thể làm giảm niềm tin nhà đầu tư và gây áp lực bán lên cổ phiếu Nvidia, đồng thời ảnh hưởng tới các quỹ tập trung vào AI tại Mỹ.",
+      "afterClose": false
+    },
+    {
+      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
+      "summary": "",
+      "date": "2026-12-07T01:50:00.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "category": "tech",
+      "keywords": [
+        "openai"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "titleVi": "Rủi ro tín dụng SoftBank cao nhất từ 2009 do lo ngại OpenAI",
+      "summaryVi": "Rủi ro tín dụng của SoftBank đạt mức cao nhất kể từ năm 2009 do lo ngại liên quan đến OpenAI.",
+      "implicationVi": "Mức rủi ro tăng lên của SoftBank, một nhà tài trợ lớn cho các công ty công nghệ, có thể làm giảm khả năng cung cấp vốn cho các startup AI Mỹ, tạo áp lực lên dòng tiền và làm tăng chi phí vay cho các công ty công nghệ trong thị trường Mỹ.",
+      "afterClose": false
+    },
+    {
+      "title": "Oil Steady After Two-Day Drop as Middle East Hostilities Persist",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVd2R1l3SWs3ejNaMXlpcFBRdjNWZktGb3V2TFFhem5xd1ZmRkhxckhQTm1Ya2JITzRuRTdWMG5jWFpZc2pSTFJ3STJHbnhjeUVOcmVpUXNIcVliSS1CS0c3RUdZZnFBX0hwQ0VseVFyRVZFS0RVTHlLbUNUSTlJV0l6ZmtLTXg4TlA0WkhXWmtWNTVCcV94YUV3Sk4?oc=5",
+      "summary": "",
+      "date": "2026-12-07T03:08:00.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "category": "policy",
+      "keywords": [
+        "middle east"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "titleVi": "Giá dầu ổn định sau hai ngày giảm khi xung đột Trung Đông tiếp diễn",
+      "summaryVi": "Giá WTI tăng nhẹ 1.43% trong khi thị trường dầu duy trì mức ổn định sau hai ngày giảm, do căng thẳng ở Trung Đông vẫn tồn tại.",
+      "implicationVi": "Tiêu đề không đề cập tới khả năng căng thẳng kéo dài; nếu xung đột tiếp tục, áp lực giá sẽ duy trì, hỗ trợ lợi nhuận các công ty dầu khí Mỹ (cơ chế: căng thẳng cung cấp → giá dầu ổn → lợi nhuận năng lượng tăng).",
+      "afterClose": false
+    },
+    {
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+      "date": "2026-12-06T14:19:33.000Z",
+      "source": "CNBC",
+      "sources": [
+        "CNBC",
+        "CNBC Tech"
+      ],
+      "category": "markets",
+      "keywords": [
+        "nasdaq"
+      ],
+      "score": 13,
+      "impact": "medium",
+      "titleVi": "Sàn giao dịch Mỹ mở giao dịch liên tục từ 23/5, mở rộng phiên đêm",
+      "summaryVi": "Nasdaq và NYSE Arca sẽ bắt đầu giao dịch vào lúc 21h ET ngày Chủ nhật, thêm các phiên giao dịch qua đêm để tăng tính thanh khoản.",
+      "implicationVi": "Tiêu đề không nêu ra lợi ích cho nhà đầu tư; việc mở phiên đêm có thể cải thiện khả năng cung cấp thanh khoản và giảm chênh lệch giá, hỗ trợ các nhà giao dịch và nhà tạo lập thị trường (cơ chế: thanh khoản tăng → spread giảm → giao dịch hiệu quả hơn).",
+      "afterClose": false
+    },
+    {
+      "title": "Oil holds steady as Middle East attacks offset supply glut concerns",
+      "link": "https://seekingalpha.com/news/4679810-oil-holds-steady-as-middle-east-attacks-offset-supply-glut-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "summary": "",
+      "date": "2026-12-06T23:36:06.000Z",
+      "source": "Seeking Alpha",
+      "sources": [
+        "Seeking Alpha"
+      ],
+      "category": "policy",
+      "keywords": [
+        "middle east"
+      ],
+      "score": 12,
+      "impact": "medium",
+      "titleVi": "Giá dầu ổn khi tấn công Trung Đông cân bằng lo ngại dư thừa nguồn cung",
+      "summaryVi": "Mặc dù lo ngại về dư thừa nguồn cung, các cuộc tấn công tại Trung Đông đã giúp giá dầu duy trì mức ổn định.",
+      "implicationVi": "Tiêu đề không nêu ra rủi ro cung cấp; nếu các cuộc tấn công kéo dài, giá dầu có thể tăng, hỗ trợ lợi nhuận các công ty năng lượng Mỹ; nếu giảm, áp lực giảm giá sẽ trở lại (cơ chế: xung đột cung → giá dầu ↑/↓ → lợi nhuận năng lượng thay đổi).",
+      "afterClose": false
+    },
+    {
+      "title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRU9BUzJTc1pjbW5BT0NLRDU5V0otOEMtS2VoR2lPTVJkMEdfUXQ3RmVydlowSnZDc05qZF9DbVRBbVZJN0wweEFGZ0VYajU2SjFRdU9hNHB2bXM0N1F3dWZfdXh6cEY5NGJfS2dNVVhjUDQ3MGVnSnBCTTJtSENOdzA3RWFXTmRlbjFQd2NXaTA2WDJsVnVRNVFOMDNHdmhnMGhsRg?oc=5",
+      "summary": "",
+      "date": "2026-12-07T03:53:00.000Z",
+      "source": "WSJ",
+      "sources": [
+        "Investing.com",
+        "Reuters",
+        "WSJ",
+        "Financial Times"
+      ],
+      "category": "markets",
+      "keywords": [
+        "wall street"
+      ],
+      "score": 26,
+      "impact": "low",
+      "titleVi": "Cổ phiếu châu Á dao động khi Wall Street mở giao dịch 23 giờ",
+      "summaryVi": "Thị trường chứng khoán châu Á ghi mức tăng giảm hỗn hợp khi sàn Mỹ khởi động giao dịch suốt 23 giờ.",
+      "implicationVi": null,
+      "afterClose": false
+    },
+    {
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "date": "2026-12-06T17:32:00.000Z",
+      "source": "MarketWatch",
+      "sources": [
+        "MarketWatch",
+        "Barron's"
+      ],
+      "category": "markets",
+      "keywords": [
+        "stock market"
+      ],
+      "score": 15,
+      "impact": "low",
+      "titleVi": "Thị trường chứng khoán không ngủ: giao dịch 23 giờ liên tục",
+      "summaryVi": "Bài viết nhấn mạnh rằng giao dịch chứng khoán Mỹ sẽ diễn ra suốt 23 giờ mỗi ngày, không có thời gian nghỉ.",
+      "implicationVi": null,
+      "afterClose": false
+    },
+    {
+      "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
+      "link": "https://markets.businessinsider.com/news/stocks/rosen-leading-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036827211",
+      "summary": "New York, New York--(Newsfile Corp. - December 6, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Alphabet Inc.",
+      "date": "2026-12-06T18:24:00.000Z",
+      "source": "Business Insider",
+      "sources": [
+        "Business Insider"
+      ],
+      "category": "tech",
+      "keywords": [
+        "alphabet",
+        "investor"
+      ],
+      "score": 14,
+      "impact": "low",
+      "titleVi": "Luật sư Rosen khuyến cáo nhà đầu tư Alphabet tìm luật sư trong vụ kiện tập thể",
+      "summaryVi": "Rosen Law Firm công bố đang đại diện cho các nhà đầu tư Alphabet trong một vụ kiện tập thể liên quan đến chứng khoán.",
+      "implicationVi": null,
+      "afterClose": false
+    }
+  ],
+  "watch": [
+    {
+      "sym": "NVDA",
+      "label": "Nvidia",
+      "stories": [
+        {
+          "title": "Watch DOJ Says No Evidence Huang, Nvidia Committed Crime",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
+          "summary": "",
+          "date": "2026-12-07T00:00:00.000Z",
+          "source": "Bloomberg",
+          "sources": [
+            "CNBC",
+            "CNBC Tech",
+            "CNBC Politics",
+            "Bloomberg"
+          ],
+          "category": "tech",
+          "keywords": [
+            "nvidia"
+          ],
+          "score": 29,
+          "impact": "high",
+          "titleVi": "DOJ khẳng định không có bằng chứng tội danh đối với Jensen Huang và Nvidia",
+          "summaryVi": "Bộ Tư pháp Mỹ cho biết không tìm thấy bằng chứng nào cho thấy Jensen Huang và Nvidia vi phạm pháp luật.",
+          "implicationVi": "Việc này giảm áp lực pháp lý lên Nvidia, có thể làm giảm lo ngại nhà đầu tư công nghệ và hỗ trợ giá cổ phiếu trong bối cảnh Nasdaq giảm."
+        },
+        {
+          "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+          "summary": "",
+          "date": "2026-12-07T02:05:01.000Z",
+          "source": "Reuters",
+          "sources": [
+            "Investing.com",
+            "Reuters"
+          ],
+          "category": "tech",
+          "keywords": [
+            "nvidia"
+          ],
+          "score": 19,
+          "impact": "medium"
+        },
+        {
+          "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+          "summary": "",
+          "date": "2026-12-07T03:19:51.000Z",
+          "source": "WSJ",
+          "sources": [
+            "WSJ"
+          ],
+          "category": "earnings",
+          "keywords": [
+            "nvidia",
+            "stocks"
+          ],
+          "score": 17,
+          "impact": "medium",
+          "titleVi": "Cổ phiếu Mỹ giảm do doanh thu OpenAI và tranh cãi Nvidia",
+          "summaryVi": "Thị trường chứng khoán Mỹ giảm mạnh khi doanh thu của OpenAI không đạt kỳ vọng và Nvidia gặp tranh cãi liên quan tới hoạt động kinh doanh.",
+          "implicationVi": "Sự giảm sút doanh thu của OpenAI và tranh cãi quanh Nvidia làm giảm niềm tin vào các công ty AI, kéo theo áp lực bán trên các cổ phiếu công nghệ và làm tăng chỉ số VIX, qua đó ảnh hưởng tới toàn bộ chỉ số S&P 500 và Nasdaq."
+        }
+      ],
+      "grp": "semi",
+      "ok": false,
+      "tone": "negative",
+      "state": "Không có giá đóng cửa trong input; trong bối cảnh thị trường giảm và tin AI tiêu cực, NVDA có thể chịu áp lực giảm.",
+      "whySubjective": "Tin hôm nay bao gồm DOJ khẳng định không có bằng chứng tội phạm, các nhà lập pháp Mỹ thẩm vấn CEO và các cuộc điều tra quanh scandal Nvidia, tạo áp lực tiêu cực lên cổ phiếu.",
+      "position": "(nền) Nvidia là nhà cung cấp GPU hàng đầu, chiếm khoảng 80% thị phần GPU cho AI, có lợi thế công nghệ và mạng lưới khách hàng rộng; (nền) Tài chính mạnh với doanh thu tăng nhanh, nhưng phụ thuộc vào chu kỳ chi tiêu AI và rủi ro pháp lý hiện tại.",
+      "valuation": "Không có dữ liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Rủi ro pháp lý từ DOJ, Quốc hội và khả năng giảm chi tiêu AI nếu các công ty công nghệ thắt chặt ngân sách; kích hoạt khi có quyết định phạt hoặc hạn chế bán sản phẩm AI.",
+      "outlook": "Nếu các cuộc điều tra dừng lại và không có biên bản phạt, NVDA có thể phục hồi; nếu có biên bản phạt hoặc hạn chế, áp lực giảm sẽ kéo dài.",
+      "links": [
+        "nvidia-ai-controversy"
+      ],
+      "changeView": "Một quyết định phạt hoặc lệnh cấm bán sản phẩm AI của Nvidia sẽ làm thay đổi cách nhìn về cổ phiếu này."
+    },
+    {
+      "sym": "TSLA",
+      "label": "Tesla",
+      "stories": [
+        {
+          "title": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVpHRlFDZnpweF9NSUlvWUNlQmg0Yk5sNk5adDZpdVJuQVA0SHliaTZNdk13WHlmY3VCYnE2S0hJMG9BWWtObEtJV2hsanE0Qk9RSXZ0TUlERTFDYWg5aXg0VXlaMElaaGpaZ2NWdTlTcEFycFJ3RWoxQVlJYW5BWlVoRQ?oc=5",
+          "summary": "",
+          "date": "2026-12-06T18:07:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "tesla"
+          ],
+          "score": 13,
+          "impact": null
+        }
+      ],
+      "grp": "consumer",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có số liệu giá đóng cửa trong input, nên không thể xác định biến động hôm nay của TSLA.",
+      "whySubjective": "Tin hôm nay là chương trình khuyến mãi kỳ nghỉ từ SpaceX, nhưng không có dữ liệu giá để thấy ảnh hưởng; do đó biến động có thể chỉ phản ánh xu hướng nhóm chung.",
+      "position": "(nền) Tesla là nhà sản xuất ô tô điện hàng đầu thế giới, sở hữu chuỗi cung ứng tích hợp và mạng lưới siêu sạc toàn cầu; tài chính mạnh với dòng tiền dương và khả năng đầu tư R&D cao, giúp duy trì lợi thế cạnh tranh trong thị trường EV đang mở rộng.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Rủi ro chính là phụ thuộc vào mức lãi suất và chi phí vốn; nếu lãi suất tăng mạnh, chi phí vay và nhu cầu xe điện có thể giảm.",
+      "outlook": "Nếu lãi suất ổn định và nhu cầu EV tiếp tục tăng, TSLA có thể duy trì đà tăng; ngược lại, áp lực lãi suất cao có thể làm giảm nhu cầu và áp lực giá.",
+      "links": [],
+      "changeView": "Nếu có báo cáo doanh thu hoặc lợi nhuận vượt dự báo, hoặc nếu ECB/Fed công bố quyết định lãi suất mới, quan điểm về TSLA sẽ cần được điều chỉnh."
+    },
+    {
+      "sym": "MSFT",
+      "label": "Microsoft",
+      "stories": [
+        {
+          "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPckVJUnR1NDF5MmxMRXJDUHlvZDZDMDBUb3pwdUUzSUlMOG5GVGY2aUJYd212SUlxbm5TdFlEMEZyRTYzeTAzN1dad3RwT3ZSdVRWaWtGQ0ZRRDE0Q2VfVkV4eEw4cEM3cHJTN0paQVhTcFFsWUNqMzVpd2hNRTFiaHJNNTZHYmpvT0RwTnZwaUh4ZDZSQl9wQUtfaEZGX0lFOW8tMi1hQ3hwM2QyUU1yME0yc0xseWtHMHpxS3RaV0xydlV2RjdMaVAtOVozZjQyUEUtZVJidUk2S3B1YngyWFZRSkVwdHRfdEVZ?oc=5",
+          "summary": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI TIKR.com",
+          "date": "2026-12-06T21:34:09.000Z",
+          "source": "TIKR.com",
+          "sources": [
+            "TIKR.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited.",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRWROT1B4aFAzWmJEbXFfWmdCRWMxUmlxeFFyQ1VPcjFzbzg0aGhxNHVycmViODRkTFRuaGRyeW9uV0Y3MGlOSHd4eVE3U2V4R3N5bUNpejJMZUFub2dTZG4zckVVUFVDd2M5NDFySngxQjNhOGRpSU0wSFZXWVhJR005R29VRnlYT1ZpekRNSW5CYmFxakk1RXFYdUlkZWctN3R4ZC13WjBTSmw3dUJfM0RKUVZSLTVXY1c0dzFoeGxjWXlxYVd3V1BnNVVMYkE?oc=5",
+          "summary": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited. Barchart.com",
+          "date": "2026-12-06T19:30:02.000Z",
+          "source": "Barchart.com",
+          "sources": [
+            "Barchart.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV3NKc1l0TDBHdV9lSWhSSDdJdkgwTTJydzlPODlFZTdKV3NOX1RHUU9ncS1HTUdEdFdiekVYdGVNQW81Y2lYV2lOQldjR3dvUWN3Uk5hd2NEYVVvSEN2SDJqRnhYdnk5OG0tVkFRclo0UGEwbi1zYkJnRDRmdEYwWkZLaTNKcU9IaE40ZnpMUXVzdUhZMFVrSWZULWRFdURTdXVfVHZrWEFYcFAzc21RUWNGYzk0Q2gwMmNKSC1n?oc=5",
+          "summary": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide” TIKR.com",
+          "date": "2026-12-06T16:44:01.000Z",
+          "source": "TIKR.com",
+          "sources": [
+            "TIKR.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Microsoft giao dịch 18x, Apple 33x: Khoảng cách định giá quá rộng",
+          "summaryVi": "Microsoft đang giao dịch với hệ số P/E khoảng 18 lần, trong khi Apple ở mức 33 lần.",
+          "implicationVi": "Khoảng cách định giá lớn có thể làm nhà đầu tư so sánh và điều chỉnh vị thế trong nhóm công nghệ, ảnh hưởng đến dòng vốn vào các cổ phiếu công nghệ Mỹ."
+        }
+      ],
+      "grp": "bigtech",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá, không thể xác định biến động hôm nay.",
+      "whySubjective": "Biến động hôm nay theo nhóm, không có tin riêng.",
+      "position": "(nền) Microsoft là nhà cung cấp phần mềm doanh nghiệp, dịch vụ đám mây Azure, và hệ sinh thái Windows, có sức mạnh tài chính lớn.",
+      "valuation": "Không đủ dữ liệu.",
+      "risk": "Rủi ro pháp lý liên quan đến AI và cạnh tranh trong đám mây; điều kiện kích hoạt là bất kỳ quyết định pháp lý nào liên quan đến sản phẩm AI.",
+      "outlook": "Nếu AI tiếp tục phát triển, Microsoft có thể tăng trưởng; nếu có quy định hạn chế, có thể ảnh hưởng.",
+      "links": [],
+      "changeView": "Kết quả điều tra DOJ hoặc quyết định pháp lý sẽ làm thay đổi quan điểm."
+    },
+    {
+      "sym": "AAPL",
+      "label": "Apple",
+      "stories": [
+        {
+          "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWo5Nm41OVY3UzE2bU9zbUxUOVRWeUlCQUlldzkxaDRZanZnN3poeHFRcU9mTFptb3RTdDVaQ3N6WTM3dGM1aFF4YjF5eExnWC1zajdXTEV1MEctVlRHLThPZFpyeWJDRmRUNXJMektkMGJaci1uZFBVLUFObVRNZlRxeVREY3lUejNENVJobHJNX09pcl9KU01qeDJMZlExOWNyaGNTNDBnd29mUGlVVTNZTkZmblpKRVgwamtpM1d2OGYtd1J1WHJtQ0JlUQ?oc=5",
+          "summary": "",
+          "date": "2026-12-06T15:00:01.000Z",
+          "source": "Bloomberg",
+          "sources": [
+            "Bloomberg"
+          ],
+          "category": "tech",
+          "keywords": [
+            "apple"
+          ],
+          "score": 12,
+          "impact": null,
+          "titleVi": "Apple cần tái thiết iOS cho AI, không thay thế iPhone",
+          "summaryVi": "Theo Bloomberg, Apple phải đổi mới hệ điều hành iOS để tích hợp AI thay vì chỉ nâng cấp iPhone.",
+          "implicationVi": "Nếu Apple thành công, sẽ tạo đà cho các nhà phát triển iOS và tăng nhu cầu phần mềm AI, tác động đến chuỗi cung ứng và cổ phiếu công nghệ Mỹ."
+        }
+      ],
+      "grp": "bigtech",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá, không thể xác định biến động hôm nay.",
+      "whySubjective": "Tin hôm nay: Apple cần đổi mới iOS cho AI, không thay thế iPhone.",
+      "position": "(nền) Apple là nhà sản xuất thiết bị, hệ điều hành iOS, dịch vụ App Store, có doanh thu ổn định.",
+      "valuation": "Không đủ dữ liệu.",
+      "risk": "Rủi ro về đổi mới iOS và cạnh tranh trong thiết bị; điều kiện kích hoạt là thất bại trong việc tích hợp AI.",
+      "outlook": "Nếu thành công trong AI, có thể tăng trưởng; nếu không, có thể giảm.",
+      "links": [],
+      "changeView": "Sự kiện tích hợp AI thành công hoặc thất bại sẽ làm thay đổi."
+    },
+    {
+      "sym": "AMZN",
+      "label": "Amazon",
+      "stories": [
+        {
+          "title": "'It's Unbearable': Choking On Smoke As The Brazilian Amazon Burns",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGx0RjIybkt0cmM2aVotOXBfOTdCaGNDdklvVVAyN0d5VmZGZVdRUmR0Z21JMElwT19SVWRnaDJ3NnNCQ3UzS0g4eWpvWDNoT19ZRkM1MXlET015Mzd2cW9UaUxnYW5MWmFZMFFDX3ZqUEJSSGFCWTVXTW9hMVpoSmV3c1pRc1plWXJZanVydDctWGFRaXluNUljZHVERmxpLUE?oc=5",
+          "summary": "",
+          "date": "2026-12-07T01:40:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "amazon"
+          ],
+          "score": 13,
+          "impact": null,
+          "titleVi": "Rừng Amazon Brazil bốc khói, gây ngạt thở",
+          "summaryVi": "Báo Barron's mô tả hiện trạng cháy rừng Amazon ở Brazil, khói dày đặc gây khó thở.",
+          "implicationVi": null
+        },
+        {
+          "title": "Amazon Embraces Open Model Boom",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54NWVfOTFNaWtZRlViMW9NemRYZUpCMUVQTEVTV2JqMHhmcW51MTNDSzd4RFBMd29GYUNSNkhCRDhuVkFUSDZmNzdyWnViOGotRmlLbk5ETWtBSFRCZzZmMGFET0Jzb1VDUVB4b1F0WC1rNkN4LVF5dlAzc3Q?oc=5",
+          "summary": "",
+          "date": "2026-12-06T10:36:03.000Z",
+          "source": "WSJ",
+          "sources": [
+            "WSJ"
+          ],
+          "category": "tech",
+          "keywords": [
+            "amazon"
+          ],
+          "score": 12,
+          "impact": null,
+          "titleVi": "Amazon đón nhận bùng nổ mô hình mở",
+          "summaryVi": "Wall Street Journal đưa tin Amazon đang khai thác mô hình mở trong lĩnh vực AI.",
+          "implicationVi": "Việc mở rộng nền tảng AI có thể thu hút các nhà phát triển bên ngoài, tăng doanh thu dịch vụ đám mây và ảnh hưởng đến cổ phiếu Amazon."
+        }
+      ],
+      "grp": "bigtech",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá, không thể xác định biến động hôm nay.",
+      "whySubjective": "Tin hôm nay: Amazon chấp nhận mô hình mở và đang đối mặt với vấn đề cháy rừng Brazil.",
+      "position": "(nền) Amazon là nhà bán lẻ trực tuyến và AWS, có doanh thu lớn, cạnh tranh.",
+      "valuation": "Không đủ dữ liệu.",
+      "risk": "Rủi ro về môi trường và cạnh tranh AWS; điều kiện kích hoạt là thay đổi quy định môi trường.",
+      "outlook": "Nếu AWS tiếp tục tăng trưởng, Amazon có thể tăng; nếu không, có thể giảm.",
+      "links": [],
+      "changeView": "Thay đổi trong quy định môi trường hoặc tăng trưởng AWS sẽ làm thay đổi."
+    },
+    {
+      "sym": "GOOGL",
+      "label": "Alphabet",
+      "stories": [
+        {
+          "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
+          "link": "https://markets.businessinsider.com/news/stocks/rosen-leading-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036827211",
+          "summary": "New York, New York--(Newsfile Corp. - December 6, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Alphabet Inc.",
+          "date": "2026-12-06T18:24:00.000Z",
+          "source": "Business Insider",
+          "sources": [
+            "Business Insider"
+          ],
+          "category": "tech",
+          "keywords": [
+            "alphabet",
+            "investor"
+          ],
+          "score": 14,
+          "impact": "medium",
+          "titleVi": "Luật sư Rosen khuyến cáo nhà đầu tư Alphabet tìm luật sư trong vụ kiện tập thể",
+          "summaryVi": "Rosen Law Firm công bố đang đại diện cho các nhà đầu tư Alphabet trong một vụ kiện tập thể liên quan đến chứng khoán.",
+          "implicationVi": null
+        },
+        {
+          "title": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5",
+          "summary": "",
+          "date": "2026-12-06T17:18:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "alphabet"
+          ],
+          "score": 13,
+          "impact": null,
+          "titleVi": "SpaceX cho thuê tính toán AI cho Grok, đồng thời cho Alphabet và Anthropic thuê trung tâm dữ liệu",
+          "summaryVi": "Barron's cho biết SpaceX sẽ cung cấp dịch vụ tính toán AI cho Grok và cho thuê cơ sở hạ tầng cho Anthropic và Alphabet.",
+          "implicationVi": "Mô hình cho thuê này có thể tạo nguồn thu mới cho SpaceX và cung cấp tài nguyên AI cho các công ty công nghệ Mỹ, ảnh hưởng đến cung cầu tài nguyên tính toán."
+        }
+      ],
+      "grp": "bigtech",
+      "price": 285.39,
+      "prev": 283.39,
+      "change": 2,
+      "changePct": 0.7057412047002365,
+      "asOf": "2026-12-04T00:00:00.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": 14.9,
+        "fpe": 20.79,
+        "eps": 19.15,
+        "feps": 13.73,
+        "revenueTtm": 471098000000,
+        "marketCap": 3424000000000,
+        "divYield": 0.31,
+        "beta": 1.21,
+        "volRatio": 0.0051,
+        "yrHi": 408.61,
+        "yrHiDate": "05/18/26",
+        "yrLo": 262.73,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -30.155894373608096,
+        "fromLoPct": 8.624823963765069
+      },
+      "ok": true,
+      "tone": "positive",
+      "state": "Giá 285.39, tăng 0.71%, 52 tuần đỉnh 30.2% thấp hơn, khối lượng 0.01× trung bình 10 phiên.",
+      "whySubjective": "Tin hôm nay: Alphabet bị cảnh báo class action và SpaceX thuê AI computing.",
+      "position": "(nền) Alphabet là công ty công nghệ hàng đầu với công cụ tìm kiếm, quảng cáo, đám mây, AI.",
+      "valuation": "P/E 14.9 vs P/E dự phóng 20.79, đang thấp hơn dự báo, có vẻ hợp lý.",
+      "risk": "Rủi ro pháp lý từ class action và cạnh tranh AI; điều kiện kích hoạt là quyết định pháp lý.",
+      "outlook": "Nếu AI tiếp tục phát triển, Alphabet có thể tăng trưởng; nếu bị kiện, có thể giảm.",
+      "links": [],
+      "changeView": "Kết quả của vụ kiện hoặc quyết định của SpaceX sẽ làm thay đổi."
+    },
+    {
+      "sym": "ASML",
+      "label": "ASML",
+      "stories": [
+        {
+          "title": "ASML Dec 2026 1025.000 put (ASML261211P01025000) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjWHZSb2xjTnI1NTd6NUFHbW03MjQxYUVIcl9hSFNrdGRJNWt1WDhwSlhfYU5wMnlKcHVZOE5IOGptcWY4enViT2dCVW55X3VzS0FhdG1RemtKOXR2cTZVa3Z6VlRGUQ?oc=5",
+          "summary": "ASML Dec 2026 1025.000 put (ASML261211P01025000) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-06T20:35:55.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "ASML phát hành quyền chọn bán 1025 USD đáo hạn 2026",
+          "summaryVi": "Yahoo! Finance Canada công bố quyền chọn bán (put) ASML với giá thực hiện 1025 USD, đáo hạn tháng 12/2026.",
+          "implicationVi": null
+        },
+        {
+          "title": "ASML Jan 2029 2300.000 call (ASML290119C02300000) Interactive Stock Chart - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqbGQ4MTNKRGpkSHZ6S0lUZGpJWlpNX1c0OHhxMVQ3SnprZTJ1VzBiZU1PYU1UZVpKdmZ0RTNEVGx5WnRFS2pnbFdSQi1EQlVMUm1IbUJway1JcUlGTXNFQnNEX1ItZG53OWdja2Zn?oc=5",
+          "summary": "ASML Jan 2029 2300.000 call (ASML290119C02300000) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+          "date": "2026-12-06T16:42:59.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "ASML phát hành quyền chọn mua 2300 USD đáo hạn 2029",
+          "summaryVi": "Yahoo! Finance Canada công bố quyền chọn mua (call) ASML với giá thực hiện 2300 USD, đáo hạn tháng 1/2029.",
+          "implicationVi": null
+        },
+        {
+          "title": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0xLX3lWekhwQ09xVUlyTEx1dGJfRkNJcWdienl0RGtOM205U3hkdlJid3FRVU01ay0zLXBrUXJMOE9kZmZydWpqcG5iTjZKWnlfOU8ycVNtZ2VQOXFUMkRaZ3dXTzZSLWJKQTI0Qk90Y0RnbVVOWUZTQ2JZX1ZqT0RrX2tqU01GSF9ZS3Zvbw?oc=5",
+          "summary": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory Yahoo Finance",
+          "date": "2026-12-06T16:36:07.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Hơn một nửa đơn đặt hàng EUV Low-NA của ASML hiện đến từ DRAM",
+          "summaryVi": "Yahoo Finance báo cáo rằng phần lớn đơn đặt hàng EUV Low-NA của ASML hiện được cung cấp cho ngành DRAM.",
+          "implicationVi": "Sự phụ thuộc vào DRAM làm tăng liên kết giữa ASML và các nhà sản xuất bộ nhớ Mỹ, có thể làm biến động giá cổ phiếu các công ty bộ nhớ khi nhu cầu thay đổi."
+        }
+      ],
+      "grp": "semi",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong input; không có khối lượng bất thường được ghi nhận, cổ phiếu có thể di chuyển cùng nhóm giảm.",
+      "whySubjective": "Không có tin riêng hôm nay, nên biến động phản ánh xu hướng chung của nhóm AI và chip.",
+      "position": "(nền) ASML là nhà cung cấp duy nhất thiết bị lithography EUV, cung cấp cho các nhà sản xuất chip hàng đầu, có vị thế độc quyền và vòng quay tài chính mạnh.",
+      "valuation": "Không có dữ liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Phụ thuộc vào chu kỳ đầu tư của các nhà sản xuất chip; nếu nhu cầu chip giảm do lo ngại AI, ASML sẽ chịu áp lực giảm.",
+      "outlook": "Nếu nhu cầu chip tăng trở lại, ASML sẽ hưởng lợi; nếu chu kỳ giảm kéo dài, doanh thu sẽ chịu áp lực.",
+      "links": [],
+      "changeView": "Nếu các nhà sản xuất chip công bố kế hoạch đầu tư mạnh vào EUV, triển vọng ASML sẽ được cải thiện."
+    },
+    {
+      "sym": "CRM",
+      "label": "Salesforce",
+      "stories": [
+        {
+          "title": "Salesforce Drops; Cyber Stocks Surge, Nvidia Slips",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVlFTjhQOHAxeUFNNEhhd3lDdEdRc2MwSGg4MGRBNDd4cTFDa2JfTWNrdXBEVTd4TEliME12cW45M21QQ3AwamUxSGxUMHY2bHBrRGVPT1FRNVFMQXRicGEtak9sRFJnZE9TRnlnM0dpcDZ6Yzhzejh5Zkt3SnhCLVZnRnlXUXFHS0JOUm5UdDQ?oc=5",
+          "summary": "Salesforce Drops; Cyber Stocks Surge, Nvidia Slips Briefs Finance",
+          "date": "2026-12-06T04:04:00.000Z",
+          "source": "Briefs Finance",
+          "sources": [
+            "Briefs Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Salesforce giảm, cổ phiếu an ninh mạng tăng, Nvidia giảm",
+          "summaryVi": "Briefs Finance đưa tin Salesforce giảm giá, trong khi các cổ phiếu an ninh mạng tăng và Nvidia giảm.",
+          "implicationVi": "Sự chuyển hướng này phản ánh tâm lý rủi ro trong lĩnh vực công nghệ, có thể ảnh hưởng đến luồng vốn giữa các ngành công nghệ Mỹ."
+        },
+        {
+          "title": "What Does Salesforce (CRM) ChatGPTforce Mean For Its AI Growth Story?",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1VZenc0N0duMUpVQktXcmtZXzB1OTVieDZTTnFGTU9aUFVNRnVrMGVzRGdGb3dZeHotc19iVHJ1dEV0ODFGRUdLWmMzcnV5OFNvdmY1ME5DNUJQdk5oT0JfQ2ExRGVJRXpXR29Zd1kyc2Fmbm9kenlRYXI1Z1V3WHhEc2VIalNfQVdDYk56YVY2VUt5VXhxRV8tVDA5ZU1qVnRv?oc=5",
+          "summary": "What Does Salesforce (CRM) ChatGPTforce Mean For Its AI Growth Story? Yahoo Finance",
+          "date": "2026-12-05T23:09:58.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Salesforce giới thiệu ChatGPTforce: Ý nghĩa cho chiến lược AI",
+          "summaryVi": "Yahoo Finance phân tích tiềm năng ChatGPTforce của Salesforce trong việc thúc đẩy câu chuyện AI của công ty.",
+          "implicationVi": "Nếu công nghệ này được chấp nhận, có thể tăng nhu cầu dịch vụ AI của Salesforce, tác động đến doanh thu và cổ phiếu công nghệ Mỹ."
+        },
+        {
+          "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
+          "summary": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress CNBC",
+          "date": "2026-12-05T19:16:29.000Z",
+          "source": "CNBC",
+          "sources": [
+            "CNBC"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Cổ phiếu an ninh mạng tăng mạnh, Nvidia giảm, Salesforce không ấn tượng",
+          "summaryVi": "Các cổ phiếu an ninh mạng bật lên, trong khi Nvidia và Salesforce ghi mức giảm.",
+          "implicationVi": "Sự tăng của cổ phiếu an ninh mạng có thể hỗ trợ phần nào Nasdaq, nhưng giảm của Nvidia – một cổ phiếu công nghệ trọng điểm – và Salesforce làm giảm sức mua trong nhóm công nghệ, gây áp lực giảm trên S&P 500 khi lợi suất 10 năm tăng 0.28%."
+        }
+      ],
+      "grp": "bigtech",
+      "ok": false,
+      "tone": null,
+      "state": null,
+      "whySubjective": null,
+      "position": null,
+      "valuation": null,
+      "risk": null,
+      "outlook": null,
+      "links": [],
+      "changeView": null
+    },
+    {
+      "sym": "DIS",
+      "label": "Disney",
+      "stories": [
+        {
+          "title": "Disney Paid $18.9B for ABC; in DIS Stock, $119.1B Now",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2NycHgzZ01ralpNUjJsYUZUOFFWa2hWQUY5cTdTLTd4ZXFSZjNhUWdnYTJZV19LcnNKVzJpcXUtSjVRbmNlN3RzVVJGVmY3SVFsSFFFRGRjZGtnWDkyZnB6YWVvWmtKQ0ROa2hGcUFFUWstc211TjdDMW5PaXdCQjVuaw?oc=5",
+          "summary": "Disney Paid $18.9B for ABC; in DIS Stock, $119.1B Now FourWeekMBA",
+          "date": "2026-12-06T23:08:09.000Z",
+          "source": "FourWeekMBA",
+          "sources": [
+            "FourWeekMBA"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Disney chi 18,9 tỷ USD mua ABC, tổng giá trị cổ phiếu lên 119,1 tỷ USD",
+          "summaryVi": "Disney hoàn tất mua lại ABC với giá 18,9 tỷ USD, nâng tổng giá trị thị vốn công ty lên 119,1 tỷ USD.",
+          "implicationVi": "Mở rộng nội dung truyền hình qua ABC có thể tăng doanh thu quảng cáo nội địa, hỗ trợ lợi nhuận Disney và tạo sức mua cho cổ phiếu DIS trong bối cảnh S&P 500 giảm 1.47%."
+        },
+        {
+          "title": "Disney Paid $69.5B for 21st Century Fox; Now $82.2B in DIS",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNalJUb2RrRXlYWnUwY1lPdFZwMEFVa2ZjU2JIaHpSQ1VEaVhoTTFfODhXS1JpbGl2NGhmWkxVQ0xDX2ttNkhsajN3MU1RSFY5OEZfXzVEMlg3SFpDNlV5eFVmNEtvXzl6X1VfemNPZ2J6RUFHT1Q1eDg1Wk9QTFRuVzAxSUozZHpIS3pB?oc=5",
+          "summary": "Disney Paid $69.5B for 21st Century Fox; Now $82.2B in DIS FourWeekMBA",
+          "date": "2026-12-06T19:27:20.000Z",
+          "source": "FourWeekMBA",
+          "sources": [
+            "FourWeekMBA"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Disney mua 21st Century Fox với 69,5 tỷ USD, tổng giá trị DIS đạt 82,2 tỷ USD",
+          "summaryVi": "Disney đã mua lại 21st Century Fox với giá 69,5 tỷ USD, nâng tổng giá trị công ty lên 82,2 tỷ USD.",
+          "implicationVi": "Việc hội nhập nội dung giải trí quốc tế có thể tăng khả năng cạnh tranh của Disney trên thị trường streaming, nhưng tác động trực tiếp lên chỉ số Mỹ còn hạn chế khi thị trường chung đang giảm."
+        },
+        {
+          "title": "How Bob Iger Won Rupert Murdoch’s Fox Empire in a Shakespearean Deal",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkhPVFNGTTY2YmpOR25jeko3SkdEU0E1SWdKUDFvMlA2U3RFcWlIaUVmbzdxOUF5MDhKakJIOVFEeTFlZ0txTFhEbXd5YW5MY0FCOEdnYlg5b0stdmVzYk9HRUdTSzRRcDVjNW9nOUYzUzREZnhOQzR0aFNHWWNHS0dwZ3gzYkZlZW5vMFFvSE93ZkFzckEtQWhn?oc=5",
+          "summary": "How Bob Iger Won Rupert Murdoch’s Fox Empire in a Shakespearean Deal SSBCrack",
+          "date": "2026-12-06T13:49:18.000Z",
+          "source": "SSBCrack",
+          "sources": [
+            "SSBCrack"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Bob Iger giành được đế chế Fox của Rupert Murdoch trong thương vụ kịch tính",
+          "summaryVi": "Bài viết mô tả quá trình Bob Iger mua lại Fox từ Rupert Murdoch, được ví như một vở kịch Shakespeare.",
+          "implicationVi": "Việc tập trung quyền sở hữu nội dung của Fox vào Disney có thể tăng tính đồng nhất danh mục giải trí, hỗ trợ doanh thu dài hạn, nhưng trong ngắn hạn không thay đổi đáng kể xu hướng giảm của S&P 500."
+        }
+      ],
+      "grp": "consumer",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có số liệu giá đóng cửa trong input, nên không thể xác định biến động hôm nay của DIS.",
+      "whySubjective": "Tin hôm nay liên quan đến các vụ mua lại lớn (ABC $18.9B, 21st Century Fox $69.5B); tuy nhiên không có dữ liệu giá để thấy ảnh hưởng trực tiếp, nên biến động có thể chỉ theo xu hướng nhóm.",
+      "position": "(nền) Disney sở hữu danh mục nội dung đa dạng bao gồm truyền hình, phim ảnh, công viên giải trí và dịch vụ streaming; vị thế mạnh trong việc tạo ra doanh thu đa nguồn và có khả năng tận dụng quy mô để giảm chi phí nội bộ.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Rủi ro chính là chi phí tích hợp và nợ cao từ các vụ mua lại; nếu môi trường lãi suất tăng, chi phí tài chính có thể làm giảm lợi nhuận.",
+      "outlook": "Nếu thị trường giải trí tiếp tục tăng trưởng và tích hợp các tài sản mới thành công, DIS có thể duy trì tăng trưởng; nếu chi phí tài chính tăng và nhu cầu tiêu dùng giảm, áp lực lợi nhuận sẽ tăng.",
+      "links": [],
+      "changeView": "Một báo cáo kết quả kinh doanh streaming vượt dự báo hoặc thông tin về chi phí tích hợp sẽ làm thay đổi cách nhìn về DIS."
+    },
+    {
+      "sym": "GS",
+      "label": "Goldman Sachs",
+      "stories": [
+        {
+          "title": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMktZZkNQaGFlQTJRNXFfWEJEVFJGWGNCR3BMMkdLcU5JYW0xOElwY29EMlRvZzdiY3JielRIQ1NON1FGSU5UUkViVWliMXYxc2s3YnppSnRWZ3ZHU2Q5dExmTWVSdlBfMUhTNE05cDdLLWM1anJZN1h3b1pScHQ3bUw0c0xhbVpMTThEVE40Y0tfNUhoVTFnbW1ITlNSUVl0aUhEOG55RlAwNlRBbmxaQQ?oc=5",
+          "summary": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning Nacionale",
+          "date": "2026-12-07T01:26:00.000Z",
+          "source": "Nacionale",
+          "sources": [
+            "Nacionale"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmdKRFNLb00wdHlQQWdnRFlETUZDd0hldGUtdnBQZkRGM24tTHFXLWlad3NtZ3FuZ2w3V2ljYXJISHRpMjZlc3I5ekwtQjBrWWEzVEY1c1otY0R5Y2VBbFJJb1JfUm84ejBZNDhVeHYxU0xQbm5JMlluSmFyT2hsRGxPOVNKQmFUeUViUkp2bWg4NGN1WHozU2Zkbzk2WU54S0pNMXlqRngySHVBd0RvU2hhdFVibTRWWUJMMTJYTVVJZTBxWThuQ3A2WU45LVhtUjVqLVdOOGlzTEx6V1E?oc=5",
+          "summary": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount TradingView",
+          "date": "2026-12-06T14:04:13.000Z",
+          "source": "TradingView",
+          "sources": [
+            "TradingView"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Goldman Sachs Backs Nvidia's Business but Warns Its Stock May Lag AI Peers",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pejVHXzRDT2ZnRzBWMWhvY0kzY2xmT0h4WUQzbFJYY2lZamU3M3NRaHRmd0RXWTdrUkloUWVMZVpGaDlBSGFsN1RHRmRteFV0UTV6NEZGOWZyNFZLSll2OGk3ckxtRjRPYVFpT3hBMHNMX3IwbXc?oc=5",
+          "summary": "Goldman Sachs Backs Nvidia's Business but Warns Its Stock May Lag AI Peers BigGo Finance",
+          "date": "2026-12-06T13:05:00.000Z",
+          "source": "BigGo Finance",
+          "sources": [
+            "BigGo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "finance",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong dữ liệu, không thể xác định biến động hôm nay.",
+      "whySubjective": "Các tin gần nhất (đánh giá Nvidia, rủi ro AI) không liên quan trực tiếp đến hoạt động nội tại của Goldman Sachs trong ngày, vì vậy biến động hôm nay có thể phản ánh xu hướng nhóm chung.",
+      "position": "(nền) Goldman Sachs là ngân hàng đầu tư đa dịch vụ, cung cấp tư vấn M&A, giao dịch tài chính và quản lý tài sản; có vị thế mạnh về thương mại quốc tế và mạng lưới khách hàng doanh nghiệp lớn, đồng thời sở hữu nguồn vốn mạnh và tỷ lệ vốn tự có cao.",
+      "valuation": "Không đủ dữ liệu để đánh giá định giá.",
+      "risk": "Rủi ro riêng bao gồm phụ thuộc vào thị trường chứng khoán và các khoản đầu tư AI; kích hoạt khi lợi nhuận AI giảm hoặc biến động thị trường tăng mạnh.",
+      "outlook": "Nếu lãi suất tiếp tục tăng, doanh thu giao dịch có thể tăng nhưng áp lực thị trường chứng khoán có thể làm giảm lợi nhuận tư vấn; nếu thị trường hồi phục, Goldman Sachs sẽ hưởng lợi từ hoạt động M&A và giao dịch.",
+      "links": [],
+      "changeView": "Một báo cáo lợi nhuận vượt hoặc thấp hơn dự kiến của Goldman Sachs sẽ làm thay đổi cách nhìn."
+    },
+    {
+      "sym": "JPM",
+      "label": "JPMorgan",
+      "stories": [
+        {
+          "title": "JPMorgan backs five European business services stocks for 2027",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPenRtU2lMVEJBbk5XY3dhV1lnRS15dUVGd0V2Z3NQbTlxd0w3NzhQYTJzZFhsR1E3TUgyVXdVNXpFLWhFdDNqVEszZzQ4MmZvQVhqUmlLSGtFNjlOT21kVGhOcWxRRlZnaGxNTWdnMXRHTnMxdjRnbU9vUk1nWGFNTzFlWVB4RlB4S3Qwa05KTmtSeHBhaF95Sy1iQ05sYnhiV3FMbEZ6Z2dWVFJtR0FlUkJjMUQ0ZC1xN3FV?oc=5",
+          "summary": "JPMorgan backs five European business services stocks for 2027 Investing.com",
+          "date": "2026-12-07T01:41:30.000Z",
+          "source": "Investing.com",
+          "sources": [
+            "Investing.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVZXVTFwbGdGV0VDcXZBWGRlNjR0TlRDRDRGSXdqZlBBLTNMMl9KT3FxRHdpd0hvcVVFSF92bHhxOWV2TUhvbHRUaXVvNng1UThOdUgwd1ZXNUVfM2JHc2NXYkFpWVd1RG82Tmdtdl9XOERFQk1PeG5ackljRExTMmlB?oc=5",
+          "summary": "SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink BeInCrypto",
+          "date": "2026-12-06T23:37:00.000Z",
+          "source": "BeInCrypto",
+          "sources": [
+            "BeInCrypto"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "JPMorgan: Adding Preferred Shares To My Christmas Stocking (NYSE:JPM)",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc256bjVjc1d6d3gxT0tFU1VQWkZSeEg5MF9PcUI2RmNfUVQ5ZXZCQkM1WVp0N1kxVklFNktPYUFFOVREQmpPNUxkeFJlSTNnODJWdGN3Ty1pOVdLSXdsR1pLZTFCM2NIZWNuand3TjhxWElnUVZ6N3k0QlJidHZkTEpQNlRRUjhENERZRTlBb0hTWVVCRGczY1hXa3pDZTg?oc=5",
+          "summary": "JPMorgan: Adding Preferred Shares To My Christmas Stocking (NYSE:JPM) Seeking Alpha",
+          "date": "2026-12-05T16:35:00.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "finance",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong dữ liệu, không thể xác định biến động hôm nay.",
+      "whySubjective": "Tin hôm nay (đề xuất 5 cổ phiếu dịch vụ doanh nghiệp châu Âu, cơ hội Starlink) không liên quan trực tiếp đến kết quả tài chính hoặc hoạt động chính của JPMorgan trong ngày, do đó biến động có thể do xu hướng nhóm.",
+      "position": "(nền) JPMorgan là ngân hàng đa dạng với quy mô lớn về tiền gửi, cho vay, và dịch vụ tài chính doanh nghiệp; có mạng lưới chi nhánh rộng khắp và tỷ lệ lợi nhuận ròng cao nhờ vào biên lãi suất và dịch vụ ngân hàng đầu tư.",
+      "valuation": "Không đủ dữ liệu để đánh giá định giá.",
+      "risk": "Rủi ro riêng là rủi ro tín dụng khi lãi suất tăng và khả năng giảm nhu cầu vay; kích hoạt khi tỷ lệ nợ xấu tăng hoặc chi phí vốn vượt mức dự kiến.",
+      "outlook": "Lãi suất cao có thể nâng biên lãi suất cho JPM, nhưng nếu thị trường tín dụng suy yếu, lợi nhuận có thể bị ảnh hưởng; môi trường risk-on sẽ hỗ trợ các hoạt động ngân hàng đầu tư.",
+      "links": [],
+      "changeView": "Một thay đổi đáng kể trong tỷ lệ nợ xấu hoặc dự báo lợi nhuận sẽ làm thay đổi cách nhìn."
+    },
+    {
+      "sym": "MS",
+      "label": "Morgan Stanley",
+      "stories": [
+        {
+          "title": "Still No Chase: Morgan Stanley Finds Hedge Funds Selling More Hyperscalers Into the Rebound",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdm45MldJNXRxcTdfX1JtaUltRGNaeGwydjV5Yy0xc3kxbU9iS1VuWjZ5Z0hITnhmeWV3RkR0TXRVcURTZng5X3dzUkR2azVsS2xJVC1WYWliUWJSSnVLY1N5NU1RdkhuOEZwUTRYMVpFVWNvRG1sUTg5OVhVWTVPUkNSNk0zdw?oc=5",
+          "summary": "Still No Chase: Morgan Stanley Finds Hedge Funds Selling More Hyperscalers Into the Rebound The Dark Side Of The Boom",
+          "date": "2026-12-07T03:30:37.000Z",
+          "source": "The Dark Side Of The Boom",
+          "sources": [
+            "The Dark Side Of The Boom"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Morgan Stanley: Quỹ phòng hộ bán cổ phiếu hyperscaler trong đợt phục hồi",
+          "summaryVi": "Morgan Stanley cho biết các quỹ phòng hộ đang bán thêm cổ phiếu các công ty công nghệ quy mô lớn khi thị trường đang hồi phục.",
+          "implicationVi": "Việc bán ra cho thấy các nhà đầu tư đang chốt lời, có thể làm giảm sức mua vào nhóm công nghệ và kéo chỉ số Nasdaq giảm trong bối cảnh VIX tăng."
+        },
+        {
+          "title": "Morgan Stanley's Wilson says the low is in: his 3-step buy signal, and a skeptic's view",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMlVmRnlVLW9oSnU1YkRyY0NsbmJTUGFuZWxBREl2OG5tYnhtelNoQUpBUlFRcHMzQ19GZ0NEMkdQQTVzX0ZmMDRPbTlwYW41ZU9EbDJCX2dFZFgwS1pfVW1saWltUGtORmRyUGdKVGNyZGw5ZDZ6Wng2d09qaEMyYnRvNEp0NzdnaDJERUd6Q2FyYXNEaFN1WDJRYTRiYnc1ZVNYQ1pkenp5emRUMzYwVWVESml1eDVKZ0RB?oc=5",
+          "summary": "Morgan Stanley's Wilson says the low is in: his 3-step buy signal, and a skeptic's view investingLive",
+          "date": "2026-12-07T01:08:34.000Z",
+          "source": "investingLive",
+          "sources": [
+            "investingLive"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Wilson (Morgan Stanley) công bố tín hiệu mua 3 bước và quan điểm hoài nghi",
+          "summaryVi": "Wilson giới thiệu mô hình ba bước để xác định đáy thị trường, đồng thời nêu ra những lo ngại.",
+          "implicationVi": "Nếu nhà đầu tư áp dụng mô hình, có thể tạo ra dòng mua vào khi các điều kiện được đáp ứng, nhưng quan điểm hoài nghi có thể hạn chế hiệu ứng này."
+        },
+        {
+          "title": "A $6.8 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFlNRTFWVVVKWlFtNUYxNjZpQzFnYkU4MDdoenY3UjBMR2xtVW1KcnZfcVVaVTFYZkJBZ1lYWFNtaEExNmNWalZRRjEtdzhPeVZkX09BYmRkZTIyWW9qRGJKM2sySTdmTmMtRmJQbFF4QVQydVhyMTJtRDRzV3NOWFctUTUzcUM3QlVycENhN2FRdw?oc=5",
+          "summary": "A $6.8 Billion Fund Bought These 3 Dividend Stocks Last Quarter TIKR.com",
+          "date": "2026-12-06T22:07:30.000Z",
+          "source": "TIKR.com",
+          "sources": [
+            "TIKR.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Quỹ 6,8 tỷ USD mua 3 cổ phiếu cổ tức trong quý trước",
+          "summaryVi": "Một quỹ đầu tư trị giá 6,8 tỷ USD đã mua ba cổ phiếu có lợi suất cổ tức cao trong quý vừa qua.",
+          "implicationVi": "Việc tập trung vào cổ phiếu cổ tức có thể tăng nhu cầu đối với các công ty có tỷ suất cổ tức ổn định, hỗ trợ nhóm cổ phiếu thu nhập cố định trong môi trường lãi suất tăng."
+        }
+      ],
+      "grp": "finance",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong dữ liệu, không thể xác định biến động hôm nay.",
+      "whySubjective": "Các tin hôm nay (hedge funds bán hyperscalers, tín hiệu mua của Wilson, quỹ mua cổ tức) không đề cập trực tiếp đến kết quả hoặc chiến lược nội tại của Morgan Stanley, nên biến động có thể phản ánh xu hướng chung của nhóm.",
+      "position": "(nền) Morgan Stanley cung cấp dịch vụ ngân hàng đầu tư, quản lý tài sản và giao dịch chứng khoán; có lợi thế trong giao dịch doanh nghiệp và thị trường vốn, đồng thời sở hữu nền tảng công nghệ tài chính mạnh.",
+      "valuation": "Không đủ dữ liệu để đánh giá định giá.",
+      "risk": "Rủi ro riêng là phụ thuộc vào hoạt động giao dịch vốn và biến động thị trường chứng khoán; kích hoạt khi khối lượng giao dịch giảm mạnh hoặc biến động VIX tăng cao kéo dài.",
+      "outlook": "Nếu lãi suất tiếp tục tăng, doanh thu giao dịch có thể được hỗ trợ, nhưng nếu thị trường chứng khoán tiếp tục suy giảm, lợi nhuận từ ngân hàng đầu tư có thể chịu áp lực.",
+      "links": [],
+      "changeView": "Một báo cáo lợi nhuận giao dịch vượt hoặc thấp hơn dự kiến sẽ làm thay đổi cách nhìn."
+    },
+    {
+      "sym": "BAC",
+      "label": "Bank of America",
+      "stories": [
+        {
+          "title": "Morgan Stanley resets Bank of America stock price target",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX3c2MGJJY3poZGZyUWJFZk4zWW5yV3lEQm9oYTlrR0ZYZHdxaW9XelFQbFZhaW9kRDZXbWVqRmdoME5xaE9HOE51b0VXY2dXQml4TnlkSXE4cTVmOXU5Rkd0SFFRUGw0V1RLaEc5VXgwNEJWYUE2RFJ3VVNJOXdBeHowQVJ2YVdCQUYtT1MzN2J1TU1kVUMw?oc=5",
+          "summary": "Morgan Stanley resets Bank of America stock price target TheStreet",
+          "date": "2026-12-06T23:47:00.000Z",
+          "source": "TheStreet",
+          "sources": [
+            "TheStreet"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Morgan Stanley điều chỉnh mục tiêu giá cổ phiếu Bank of America",
+          "summaryVi": "Morgan Stanley đã cập nhật lại mục tiêu giá cho cổ phiếu Bank of America.",
+          "implicationVi": "Việc thay đổi mục tiêu giá có thể ảnh hưởng đến kỳ vọng lợi nhuận của nhà đầu tư trong ngành ngân hàng, đặc biệt khi chỉ số Dow đang giảm nhẹ."
+        },
+        {
+          "title": "Bank of America Sees Upside in These Stocks Despite the Recent US Market Slump",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMS16ZmFoTnU5SUZrTGU3UEw1VXpaREJOTjY4TTUxOFRzczBZLUNBNzAwSE43VFZVdDF0UHQteWNwd0s5ZmJIWUlrclhza1lvVUJFNmczNXlpbUdaZjFQME9WRWlnZWhFTzNWazdnUmJyUWxfRGhPUGNsUEpoNWQwQzJ3ZE1pQUZlMFN3d2hsTXN2azJuOVVzcFROUnRfdVRXYXNuWDNyZGdPcVpCT2szZ2p1Vlc4eGlKQU93T0pPZDJLSVhHa2FVX0RxMFpFU0M4?oc=5",
+          "summary": "Bank of America Sees Upside in These Stocks Despite the Recent US Market Slump Benzinga",
+          "date": "2026-12-06T21:50:05.000Z",
+          "source": "Benzinga",
+          "sources": [
+            "Benzinga"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Bank of America nhận định tiềm năng tăng giá cho một số cổ phiếu dù thị trường Mỹ giảm",
+          "summaryVi": "Bank of America cho thấy một số cổ phiếu vẫn có tiềm năng tăng giá bất chấp xu hướng giảm chung của thị trường Mỹ.",
+          "implicationVi": "Đánh giá này có thể kích thích nhà đầu tư tìm kiếm cơ hội trong các ngành chịu ảnh hưởng ít hơn, tạo ra dòng vốn chuyển hướng từ các cổ phiếu rủi ro cao."
+        },
+        {
+          "title": "Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway.",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQYWlDa2UzUVNaR1pSYTNWLWRROXVDcjRjUmstakZMMVdWZVd6aWNfZUt1SGRhdTlqcXdtMHJQMENuZjd2RHU3TmZHUkhPOHR4YURURUNhdGRCdThTakQ1QjJCYkRfNVdqbWpmLWdqM2sxWVh6bWhXelBRVnV1R0hzYU42WG04Z0oycng0aW4wM1dDMXA1bGlDRzRGN3d5LURoLWw1SU1RZ0tra3NJUGdDXzdMSzgtTjdHb19fMF9lY0tqeFRVdmZCcUJUOUJtZkpZaUdVVGdEN25SWFRJaW5leGFiSVduTng3S3psVThTYzk2T0dBaXMtNlpoQ2hKNHNJWEZzN3dMUEM0dEhlQTMzRXFtM2dwR3pU?oc=5",
+          "summary": "Warren Buffett Died at Age 96. Here Are 5 of the Oracle of Omaha's Best Investments at Berkshire Hathaway. The Globe and Mail",
+          "date": "2026-12-06T11:27:29.000Z",
+          "source": "The Globe and Mail",
+          "sources": [
+            "The Globe and Mail"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Warren Buffett qua đời 96 tuổi: 5 khoản đầu tư tiêu biểu của Berkshire Hathaway",
+          "summaryVi": "Sau khi Warren Buffett mất, bài viết liệt kê năm khoản đầu tư tiêu biểu của Berkshire Hathaway.",
+          "implicationVi": null
+        }
+      ],
+      "grp": "finance",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong dữ liệu, không thể xác định biến động hôm nay.",
+      "whySubjective": "Tin hôm nay (đặt lại mục tiêu giá, nhận định về các cổ phiếu tiềm năng) không đề cập đến kết quả tài chính hoặc hoạt động nội tại của Bank of America, vì vậy biến động có thể do xu hướng nhóm.",
+      "position": "(nền) Bank of America là một trong những ngân hàng thương mại lớn nhất Mỹ, với mạng lưới tiền gửi rộng, cho vay tiêu dùng và doanh nghiệp mạnh, cùng với bộ phận ngân hàng đầu tư đáng kể.",
+      "valuation": "Không đủ dữ liệu để đánh giá định giá.",
+      "risk": "Rủi ro riêng bao gồm rủi ro tín dụng khi lãi suất tăng và áp lực lên khoản vay tiêu dùng; kích hoạt khi tỷ lệ nợ xấu tăng hoặc chi phí vốn vượt dự báo.",
+      "outlook": "Biên lãi suất tăng có thể cải thiện lợi nhuận ròng, nhưng nếu nhu cầu vay giảm do môi trường risk-off, lợi nhuận có thể bị kìm hãm.",
+      "links": [],
+      "changeView": "Một thay đổi đáng kể trong tỷ lệ nợ xấu hoặc dự báo lợi nhuận sẽ làm thay đổi cách nhìn."
+    },
+    {
+      "sym": "GD",
+      "label": "General Dynamics",
+      "stories": [
+        {
+          "title": "Global X Defense Tech ETF (SHLD) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50OWRhV21qajR4T0RpdzRMU1lMV0RMWVlidHlCZDJqODJjY0wtTlBqbUhwdDN3UlNrQU0tN3QzdjYtSGlmTEpZcEFMWk1TbTVNMXc?oc=5",
+          "summary": "Global X Defense Tech ETF (SHLD) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-05T22:51:01.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "ETF Global X Defense Tech (SHLD) – tin tức và biểu đồ giá",
+          "summaryVi": "Bài viết cung cấp thông tin giá và lịch sử giao dịch của quỹ ETF Global X Defense Tech.",
+          "implicationVi": null
+        },
+        {
+          "title": "L3Harris names Dave Zack head of Space & Mission Systems as Lauren Barnes exits",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVlzTUF5LUJvQk1ZRDViTUdqNXNOSDFRdTFpdnJTUGJDdmcwV0h1bS0zbWR0WENYOF9NR0M4ZFNPY0V5QUFjV2h0YmVRdFdpcU9ZZFA0YjQ5VFBrN0JneHZxRnpCekxUb0lJclJJNk9rS0RlWEFTajhuRDNLSTJudlJuSDZEaFBnaWhtWW9XWWlxZFRFdklTV0R1cjY3OGlQNmU4LThnVm5zUQ?oc=5",
+          "summary": "L3Harris names Dave Zack head of Space & Mission Systems as Lauren Barnes exits Quantisnow",
+          "date": "2026-12-05T14:12:56.000Z",
+          "source": "Quantisnow",
+          "sources": [
+            "Quantisnow"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2,
+          "titleVi": "L3Harris bổ nhiệm Dave Zack làm trưởng bộ phận Space & Mission Systems",
+          "summaryVi": "L3Harris công bố việc bổ nhiệm Dave Zack làm người đứng đầu bộ phận Space & Mission Systems, trong khi Lauren Barnes rời đi.",
+          "implicationVi": null
+        },
+        {
+          "title": "General Dynamics Corporation Discloses Compensation Arrangements for Leadership Transition",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObVlyR08wNmktWmpWZnc1dDE1YXNkbm9aZ2pEZjd0U2RCRDlWVzMzX0YzaFRPMklxX0tJaElsTUI5UVdjdUppUDBGOTJaLXlodUdrSTJadENZbi10aTd5Wl9oSElwVXZ2NmlBUjFwYmxLLUdNY2lUNE51azNJWTdUdERUYzF2eVR3a2JnV0JxWFhYSF85SkxrWDhMVlBCQXJzX2RJa0g1WVRRNUVoWWJGNjEzT1NOT1phclE?oc=5",
+          "summary": "General Dynamics Corporation Discloses Compensation Arrangements for Leadership Transition Nasdaq",
+          "date": "2026-12-05T01:48:00.000Z",
+          "source": "Nasdaq",
+          "sources": [
+            "Nasdaq"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2,
+          "titleVi": "General Dynamics công bố thỏa thuận bồi thường cho chuyển giao lãnh đạo",
+          "summaryVi": "General Dynamics tiết lộ các thỏa thuận bồi thường liên quan đến việc chuyển đổi lãnh đạo công ty.",
+          "implicationVi": null
+        }
+      ],
+      "grp": "defense",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá trong input, do đó không thể xác định biến động hôm nay của GD.",
+      "whySubjective": "Không có tin riêng hôm nay cho GD; biến động (nếu có) sẽ theo xu hướng chung của nhóm quốc phòng.",
+      "position": "(nền) General Dynamics là nhà thầu đa ngành cung cấp hệ thống vũ khí, tàu chiến và công nghệ không gian, dựa vào hợp đồng chính phủ Mỹ; có vị thế mạnh về quy mô và đa dạng danh mục sản phẩm, đồng thời tài chính ổn định nhờ dòng tiền hợp đồng dài hạn.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá mức định giá.",
+      "risk": "Rủi ro chính là phụ thuộc vào ngân sách quốc phòng Mỹ và các quyết định chính sách; kích hoạt khi có thông báo cắt giảm ngân sách hoặc chậm trễ trong việc ký hợp đồng lớn.",
+      "outlook": "Nếu nhu cầu quốc phòng tăng do căng thẳng địa chính trị, GD có thể ghi nhận tăng doanh thu; nếu ngân sách bị siết chặt, tăng trưởng sẽ chậm lại.",
+      "links": [],
+      "changeView": "Một thông báo ký hợp đồng mới hoặc thay đổi ngân sách quốc phòng sẽ làm thay đổi cách nhìn về GD."
+    },
+    {
+      "sym": "RTX",
+      "label": "RTX",
+      "stories": [
+        {
+          "title": "RTX Dec 2026 180.000 call (RTX261211C00180000) Interactive Stock Chart - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Md2VaVFNqWm93SlA4cUtOLVljTnV5UUp2cU1yRE4yWm1WOW13Tm04NVlJa1V1N0R3Mm9qV1dfQUFhZnNHQmxJQTZsU2tfcTMtd1hnbWRtT3dhcXVZenZGSUZVSlZJRWU2czdEQw?oc=5",
+          "summary": "RTX Dec 2026 180.000 call (RTX261211C00180000) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+          "date": "2026-12-05T23:49:10.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "RTX kỳ hạn 2026 call 180 USD – biểu đồ giao dịch",
+          "summaryVi": "Bài viết cung cấp biểu đồ giao dịch cho quyền chọn mua RTX đáo hạn năm 2026 với giá thực hiện 180 USD.",
+          "implicationVi": null
+        },
+        {
+          "title": "RTX Dec 2026 220.000 call (RTX261224C00220000) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91M3VlS0RNbFVlSnVXU1h2dnpkVWowNmd6TzBTVmNpNVh0OHN3TzFYU1JhaWdnbXRYcXg3aDk3WW94Q1E1c0t2WHR1dUtoY2pPcnk3a0NtNF8zMmhZd0hGZGcyUWo?oc=5",
+          "summary": "RTX Dec 2026 220.000 call (RTX261224C00220000) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-05T12:07:30.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2,
+          "titleVi": "RTX kỳ hạn 220 USD tháng 12/2026 (RTX261224C00220000)",
+          "summaryVi": "Yahoo! Finance Canada cung cấp giá và lịch sử giao dịch của quyền chọn mua RTX 220 USD đáo hạn tháng 12/2026.",
+          "implicationVi": "Thông tin giá quyền chọn có thể ảnh hưởng đến quyết định giao dịch của nhà đầu tư quyền chọn RTX, nhưng không đủ để suy ra tác động chung lên thị trường."
+        },
+        {
+          "title": "A 9-Day Winning Streak Has RTX Stock Up 8.5%",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjA2d0d2RjRCSFoxVDdxVjdtbUYwQmNQaEd5cFpESmVfYjB5YnZrNkNOTGtEbFZVLWk4YXNHYXJEbTlxT29ISVJ3NEtuNHI3Ulp5QmFLb3B0Y0VCRndxWHhYb3BUUS1RRmEySFBuSnlkdDFKcEt1eldUWUdHLUNMbDd3NnNZQktQRGd4Ri1JdHp2ZnZiWWlFX0RUaTMtMkxvVUYwM1B3?oc=5",
+          "summary": "A 9-Day Winning Streak Has RTX Stock Up 8.5% Trefis",
+          "date": "2026-12-05T07:37:31.000Z",
+          "source": "Trefis",
+          "sources": [
+            "Trefis"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2,
+          "titleVi": "RTX tăng 8,5% nhờ chuỗi thắng 9 ngày liên tiếp",
+          "summaryVi": "Theo Trefis, cổ phiếu RTX đã tăng 8,5% trong vòng chín ngày liên tiếp.",
+          "implicationVi": "Sự tăng giá liên tục có thể tạo áp lực mua vào từ nhà đầu tư ngắn hạn, nhưng phụ thuộc vào dữ liệu tài chính chưa được nêu trong nguồn."
+        }
+      ],
+      "grp": "defense",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá trong input, do đó không thể xác định biến động hôm nay của RTX.",
+      "whySubjective": "Không có tin riêng hôm nay cho RTX; biến động (nếu có) sẽ phản ánh xu hướng nhóm quốc phòng.",
+      "position": "(nền) RTX (trước đây là Raytheon Technologies) cung cấp hệ thống phòng không, động cơ máy bay và dịch vụ không gian; sở hữu vị thế công nghệ cao và mạng lưới khách hàng toàn cầu, đồng thời có dòng tiền ổn định từ hợp đồng quốc phòng dài hạn.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá mức định giá.",
+      "risk": "Rủi ro chính là phụ thuộc vào chi tiêu quốc phòng và chu kỳ đầu tư công nghệ; kích hoạt khi có giảm ngân sách hoặc trễ trong chương trình phát triển hệ thống phòng không.",
+      "outlook": "Nếu căng thẳng Trung Đông kéo dài, RTX có thể nhận được đơn đặt hàng tăng; nếu môi trường tài chính thắt chặt, lợi nhuận có thể chịu áp lực.",
+      "links": [],
+      "changeView": "Một công bố về chương trình nâng cấp hệ thống phòng không hoặc thay đổi ngân sách quốc phòng sẽ làm thay đổi cách nhìn về RTX."
+    },
+    {
+      "sym": "LMT",
+      "label": "Lockheed Martin",
+      "stories": [
+        {
+          "title": "Lockheed Martin Stock: A Record Backlog, But Washington Holds The Keys (NYSE:LMT)",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTdMZldvQUVhTmNvMzBGbjdWNlBNYUp0LUdkYkhIRzg3U2hSSm01NHJ4ZGtNdWs2bk9ncE9Hb0stQmh0T1Q0OGRYMUh6TWp4R0ZDdFRndm5uNGlIaC1MY3VhYlpodG4ycHp6WXJqMEZ6Ry1JcDlSWWtPM3pRRUhqdXR0YmFZUFo4ME1taXpQdldMUkFqUDRYMUxYUEw3WW5Bd0g1Zm9n?oc=5",
+          "summary": "Lockheed Martin Stock: A Record Backlog, But Washington Holds The Keys (NYSE:LMT) Seeking Alpha",
+          "date": "2026-12-06T04:24:47.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Lockheed Martin có danh sách đơn đặt hàng kỷ lục, nhưng Washington quyết định",
+          "summaryVi": "Bài viết trên Seeking Alpha nêu rằng LMT có khối lượng đơn đặt hàng kỷ lục, tuy nhiên các quyết định của Washington vẫn là yếu tố quyết định.",
+          "implicationVi": "Danh sách đơn đặt hàng mạnh hỗ trợ doanh thu của LMT, nhưng chính sách quốc phòng Mỹ có thể thay đổi, ảnh hưởng tới giá cổ phiếu."
+        },
+        {
+          "title": "Trump discloses 21,000 securities trades during first year in office - ABC News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXRKN3Z0andHTXp5WjRNQ2xkUjcxS2tCeHpfdG9EeFRpaGM1Q2IxZFM4akNkQm5IZkt6NnEwRFNsNUQ2VUpYaXdaQW5LZEFsNC1OcHhKNWczS0QxSDZ6RE9qbGFieUdvaHpsNldGczhQa1hTQjF2aGZiSl9wcUhlaENId0I5VWx1cGJFZ1NCM0IyY2M2LWtKRkVDX3I4WDYz0gGmAUFVX3lxTE9Dc2ZEcnpkNmxPUVphbjRJcnBpaGNsM0EyVXlsQTFwdmg3TWZXekcxSUR0cGp3RWttdU5NMkRFVkZlV280MHV1V0RQOWtrTzlLQTlRQkE5eGpXaF9Yajh2NC1ITkdqSmhYcFY2ZFlLeE9nTjFKWUdKaG12WDlVTzl3VWIxeTdJRldpOFpsbEdXM29abG1KejFLLWdnWVBBVEtXSHdtU2c?oc=5",
+          "summary": "Trump discloses 21,000 securities trades during first year in office ABC News - Breaking News, Latest News and Videos",
+          "date": "2026-12-05T20:44:41.000Z",
+          "source": "Breaking News, Latest News and Videos",
+          "sources": [
+            "Breaking News, Latest News and Videos"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Trump công bố 21.000 giao dịch chứng khoán trong năm đầu nhiệm kỳ",
+          "summaryVi": "ABC News báo cáo Trump đã tiết lộ 21.000 giao dịch chứng khoán trong năm đầu của mình.",
+          "implicationVi": null
+        },
+        {
+          "title": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcF9TRzZOQ3U5eFZiRFRBazJqQ3JMalBqemRFOFF1ZlIzWGFsSFlwdTliMGdQZUxkYUYyNUw0RVNVeVllOHZydHFUMk9MNnp4b051NXI2bUZTd0VXRmg0Y200SktFbVJObE9qNjQzUkxKOUxhbV9aaHFOaDNyQVZlQllzcHBtdlVKa21JNlBvdG5kSmVVSEM5R2RrRjY4Rm1lVjFPbmVELVN6Y3FGcm9wY3FUZllEdTlPeDRkZkZKQU9OaUVUS1BZdA?oc=5",
+          "summary": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending TIKR.com",
+          "date": "2026-12-05T17:59:54.000Z",
+          "source": "TIKR.com",
+          "sources": [
+            "TIKR.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Musk nhắc ngân sách thâm hụt 2 nghìn tỷ USD và lãi suất vượt chi tiêu quốc phòng",
+          "summaryVi": "Theo TIKR.com, Musk cho rằng ngân sách thâm hụt 2 nghìn tỷ USD mỗi năm là đáng kể, trong khi lãi suất hiện đang cao hơn chi tiêu quốc phòng.",
+          "implicationVi": "Nhận định này có thể làm tăng lo ngại về chi phí vay và ảnh hưởng tới các công ty phụ thuộc vào vay vốn, bao gồm doanh nghiệp quốc phòng."
+        }
+      ],
+      "grp": "defense",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá trong input, do đó không thể xác định biến động hôm nay của LMT.",
+      "whySubjective": "Không có tin riêng hôm nay cho LMT; biến động (nếu có) sẽ theo xu hướng chung của nhóm quốc phòng.",
+      "position": "(nền) Lockheed Martin là nhà sản xuất máy bay chiến đấu, tên lửa và hệ thống không gian lớn nhất thế giới, sở hữu backlog lớn và mối quan hệ chặt chẽ với chính phủ Mỹ; sức mạnh tài chính mạnh mẽ với dòng tiền tự do cao.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá mức định giá.",
+      "risk": "Rủi ro chính là phụ thuộc vào quyết định mua sắm của DoD và các dự án quốc phòng lớn; kích hoạt khi có cắt giảm ngân sách hoặc trì hoãn trong chương trình F-35.",
+      "outlook": "Nếu xung đột ở Trung Đông kéo dài, LMT có thể nhận được các đơn đặt hàng bổ sung; nếu ngân sách giảm, tốc độ tăng trưởng sẽ chậm lại.",
+      "links": [],
+      "changeView": "Một thông báo về việc tăng sản lượng F-35 hoặc ký hợp đồng mới sẽ làm thay đổi cách nhìn về LMT."
+    },
+    {
+      "sym": "GLW",
+      "label": "Corning",
+      "stories": [
+        {
+          "title": "Is Corning (GLW) Reasonably Priced After A 310% Run?",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXlnVDkyOEZIWnZsVVFmM29hZ1JmUDRrVzI4VnZaMmhlZXY1NnVPc2VCNjJwaVg3cl9pbVdUWDZ5blk0YXhsblBoZzhhbHBXb2VnRVZFdGg1NHpSc0N5S0tKTkVndElzdDM1aXV0OERETVZOZzhsR3lLNmw3OVJ6bFNDeXdsa1ExanRsaGdHc1VVMkMtMmYwYl9MbU0wMjg?oc=5",
+          "summary": "Is Corning (GLW) Reasonably Priced After A 310% Run? Yahoo Finance",
+          "date": "2026-12-06T17:11:21.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Corning (GLW) có giá hợp lý sau mức tăng 310%?",
+          "summaryVi": "Bài viết trên Yahoo Finance đánh giá liệu cổ phiếu Corning còn được định giá hợp lý sau khi tăng 310%.",
+          "implicationVi": null
+        },
+        {
+          "title": "Owens Corning (1OWC.MI) recent insider transactions",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzMU81ZG5sZHQzWV9QbEtTZGxjek9Vc1lFYjRwZU5VSzBBdW5odU5hU0d5VE1fMnp2bEVjdWdRSVQ1dFVLSm9iR3ZTVC1MVFd5WVJlSC04Rk41YU9kbmhGNm1OSEp6UzBGOFhPVWd3WEplZw?oc=5",
+          "summary": "Owens Corning (1OWC.MI) recent insider transactions Yahoo Finance UK",
+          "date": "2026-12-06T09:24:33.000Z",
+          "source": "Yahoo Finance UK",
+          "sources": [
+            "Yahoo Finance UK"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Giao dịch nội bộ gần đây của Owens Corning (1OWC.MI)",
+          "summaryVi": "Yahoo Finance UK liệt kê các giao dịch nội bộ gần đây của Owens Corning.",
+          "implicationVi": null
+        },
+        {
+          "title": "Owens Corning (1OWC.MI) stock major holders",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53cU0zMUU0TzNOa3FrNEQwdE5CVVJ0YW5DR2NpV1ZmTElrVncxQ0hwTzlGTXJFLXh3QTVkUVNxWW9JaFMwTXEtTEZ3dkVGTW5FZEFZVnFjc1YxWG5ta05NaQ?oc=5",
+          "summary": "Owens Corning (1OWC.MI) stock major holders Yahoo Finance UK",
+          "date": "2026-12-06T08:08:02.000Z",
+          "source": "Yahoo Finance UK",
+          "sources": [
+            "Yahoo Finance UK"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Các cổ đông lớn của Owens Corning (1OWC.MI)",
+          "summaryVi": "Yahoo Finance UK công bố danh sách các cổ đông lớn nắm giữ cổ phiếu Owens Corning.",
+          "implicationVi": null
+        }
+      ],
+      "grp": "semi",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong input; không có khối lượng bất thường được ghi nhận, cổ phiếu có thể di chuyển cùng nhóm giảm.",
+      "whySubjective": "Không có tin riêng hôm nay, nên biến động phản ánh xu hướng chung của nhóm AI và chip.",
+      "position": "(nền) Corning cung cấp vật liệu kính và quang học cho thiết bị hiển thị và trung tâm dữ liệu, có vị thế mạnh trong thị trường high‑performance glass.",
+      "valuation": "Không có dữ liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Phụ thuộc vào chi tiêu CAPEX của các trung tâm dữ liệu; nếu AI slowdown giảm đầu tư, sẽ ảnh hưởng tiêu cực.",
+      "outlook": "Nếu nhu cầu data center phục hồi, GLW sẽ tăng trưởng; nếu tiếp tục giảm, áp lực giảm sẽ kéo dài.",
+      "links": [],
+      "changeView": "Khi các nhà cung cấp data center công bố kế hoạch mở rộng quy mô, sẽ hỗ trợ triển vọng của Corning."
+    },
+    {
+      "sym": "LITE",
+      "label": "Lumentum",
+      "stories": [
+        {
+          "title": "3 Popular AI Stocks to Sell Before They Fall Up to 94% in 2027, According to Wall Street",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSWl4RXJCN05CNXJVSzBabnl0NFczUzUtV2RqSFlNV0pxYXdKalhEU21TV2lCZURlRFd6R1B1dDJvcS1UbzVnUE1XWWZSdlNPazctdmVOQUZZUnBhTnJXN3lILV85alBQOHlIM21iN0o4Wk9DOUVBMTBzdGttb1M1aXg3UzdJb2owTVljUkJuUWxpTnVSXzBjMUstUnJNeWVtMHR0V05RSVdYZWRXMS0xZ2EwQmpOLWEwYi16YUtialFnQ01kYXJDMjJWMF82enlFamNlNG5YRWVYVHcxdmJIWGVMMFpUT2oxTkdHNFRNa3RkeTRfeng0MzJfZ3RVMDVrdS1F?oc=5",
+          "summary": "3 Popular AI Stocks to Sell Before They Fall Up to 94% in 2027, According to Wall Street The Globe and Mail",
+          "date": "2026-12-06T14:58:44.000Z",
+          "source": "The Globe and Mail",
+          "sources": [
+            "The Globe and Mail"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "3 cổ phiếu AI phổ biến nên bán trước khi giảm tới 94% vào 2027",
+          "summaryVi": "The Globe and Mail đưa ra khuyến nghị bán ba cổ phiếu AI vì dự báo giảm mạnh tới 94% vào năm 2027.",
+          "implicationVi": "Khuyến nghị bán có thể tạo áp lực bán ra, ảnh hưởng tới giá các cổ phiếu AI trên sàn Mỹ nếu nhà đầu tư theo dõi đề xuất này."
+        },
+        {
+          "title": "Lumentum Holdings Inc. (LITE) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zMG1wX2dRdnd4cjgwU2R3dklRZUh6UnlUa2tXMlhIWWZIQ3lMWVdvVlNta3pETFFpbkNfczN0cnJWaWtqS0JwaDhzZkE4RnBNMXc?oc=5",
+          "summary": "Lumentum Holdings Inc. (LITE) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-05T22:08:56.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Lumentum Holdings (LITE) giá cổ phiếu, tin tức và lịch sử giao dịch",
+          "summaryVi": "Yahoo! Finance Canada cung cấp giá, tin tức và lịch sử giao dịch của Lumentum Holdings.",
+          "implicationVi": null
+        },
+        {
+          "title": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJoc3lxVk9sN2tOdS1TVTRtdUJTZHNjaFVqZGlZdVBUR0trcy1mTXFCUHpoVFdlTm1TQmtXTjk5cWtyNjRrNDR4UzNIX3ptRFNzUEZaOUhzMUEwSDVxaktiWVpMS3NKNUxKR2hNVGc4Smp6VjBlREdFSmVTTUhlc1hFYmpIUDIwemZLOWFQalc3TklISDI2UnNjbHVocjczVjNVRnNIVEdLN0JkN3RMaUxRVU55VkJ0blJJZy1YS0d1LTkwdEstcjBDaUM?oc=5",
+          "summary": "【US Pre-Market】Google, Marvell Both Fall Over 11%, Lumentum Rises Over 6%; Amazon, Intel to Report Earnings After the Close TradingKey",
+          "date": "2026-12-05T19:56:02.000Z",
+          "source": "TradingKey",
+          "sources": [
+            "TradingKey"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Google và Marvell giảm hơn 11%, Lumentum tăng hơn 6% trong giao dịch tiền thị trường",
+          "summaryVi": "Trong phiên tiền thị trường, cổ phiếu Alphabet (GOOGL) và Marvell (MRVL) giảm hơn 11%, trong khi Lumentum (LITE) tăng hơn 6%; Amazon và Intel sẽ công bố kết quả tài chính sau khi thị trường đóng cửa.",
+          "implicationVi": "Sự giảm mạnh của Google và Marvell có thể kéo theo áp lực bán trên các chỉ số công nghệ, trong khi tăng giá của Lumentum tạo sức mua ngắn hạn, ảnh hưởng tới nhóm công nghệ lớn của S&P 500."
+        }
+      ],
+      "grp": "semi",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong input; không có khối lượng bất thường được ghi nhận, cổ phiếu có thể di chuyển cùng nhóm giảm.",
+      "whySubjective": "Không có tin riêng hôm nay, nên biến động phản ánh xu hướng chung của nhóm AI và chip.",
+      "position": "(nền) Lumentum cung cấp thành phần quang học cho truyền thông quang và lidar, có vị thế trong hạ tầng mạng và AI.",
+      "valuation": "Không có dữ liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Phụ thuộc vào chi tiêu telecom và AI; rủi ro cạnh tranh và giảm đầu tư công nghệ sẽ làm áp lực giảm.",
+      "outlook": "Nếu nhu cầu lidar và truyền thông quang tăng, LITE sẽ hưởng lợi; nếu chi tiêu công nghệ giảm, cổ phiếu sẽ chịu áp lực.",
+      "links": [],
+      "changeView": "Nếu nhu cầu lidar cho xe tự lái tăng mạnh, sẽ nâng giá cổ phiếu Lumentum."
+    },
+    {
+      "sym": "COHR",
+      "label": "Coherent",
+      "stories": [
+        {
+          "title": "Reddit Discussions Highlight Coherent Corp. (COHR) as a Stock to Watch in 2027",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlFWSVBDUzVEa1VGT1MwZjdYWU9SdHE3dHNYamVXRTJMZm9BQjllWTFmVDlpN00wWUFETkRndGIwdEZoem1jVTN6RElpSGZCbG5nQXRfQlVtZ2pKd2x0d1lQUkc5MDZtdEVXbjI2MFFySEg2aktSWUtSRm1ZeVRuVEhzQW85LWVOcDNUVkRUVmJkY1I5QlJ6T29xUWRWV0E2V2VJb3diMndvaEk?oc=5",
+          "summary": "Reddit Discussions Highlight Coherent Corp. (COHR) as a Stock to Watch in 2027 Yahoo Finance",
+          "date": "2026-12-07T00:50:00.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Reddit đề cập Coherent Corp (COHR) là cổ phiếu đáng chú ý năm 2027",
+          "summaryVi": "Các cuộc thảo luận trên Reddit đã chỉ ra Coherent Corp (COHR) là cổ phiếu tiềm năng để theo dõi vào năm 2027.",
+          "implicationVi": null
+        },
+        {
+          "title": "Bernstein’s bearish scenarios warn Tesla, Lumen...",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2lwa1lIQXhXTWpTSW9TSWZwWlZzeGtsb1FxOU1jOXBQSHJ4RjB5NHI4WGRhNzM2dE1XT1VLTW1WVjducUlBanhQdEJ2d0U5NXN0WWl2RUtOQkhTQ1ZEZ2FDRE1GeHF5ak9vRzZ2MDZ3VTA0b3BxWUtXV1ctNWhJcmFNektjQQ?oc=5",
+          "summary": "Bernstein’s bearish scenarios warn Tesla, Lumen... Pluang",
+          "date": "2026-12-06T15:16:31.000Z",
+          "source": "Pluang",
+          "sources": [
+            "Pluang"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Bernstein cảnh báo kịch bản giảm giá cho Tesla và Lumen",
+          "summaryVi": "Bản phân tích của Bernstein đưa ra các kịch bản giảm giá cho cổ phiếu Tesla và Lumen.",
+          "implicationVi": "Nếu các kịch bản này được thị trường chú ý, có thể làm giảm niềm tin vào các cổ phiếu công nghệ cao, gây áp lực bán trên nhóm công nghệ của S&P 500."
+        },
+        {
+          "title": "Coherent Corp. (COHR.TO) Interactive Stock Chart - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tS08zVzNiZTZNRDZ6VDRfUmRReDlERmp4U2wwbEVqSEVGVk1SNUdnR2dsa01vQ3VheFlHSFVyNmxELXgwMGZTazhPMkV1R0p6NWp2cU95MUIyNWJNdXc?oc=5",
+          "summary": "Coherent Corp. (COHR.TO) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+          "date": "2026-12-06T02:30:09.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Biểu đồ tương tác của Coherent Corp (COHR.TO) trên Yahoo Finance Canada",
+          "summaryVi": "Yahoo Finance Canada cung cấp biểu đồ giá tương tác cho Coherent Corp (COHR.TO).",
+          "implicationVi": null
+        }
+      ],
+      "grp": "semi",
+      "ok": false,
+      "tone": null,
+      "state": null,
+      "whySubjective": null,
+      "position": null,
+      "valuation": null,
+      "risk": null,
+      "outlook": null,
+      "links": [],
+      "changeView": null
+    },
+    {
+      "sym": "ESTC",
+      "label": "Elastic",
+      "stories": [
+        {
+          "title": "Form 144 ELASTIC N.V. For: 5 December By Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3BsSnlLdmNXRmlKTndva3QzaGFZMTNEYUVONDRHcUdiUjFrNkowcWFWdzNoWWpySzFOWDlxWXpfWlZJQ0ZFOG90NUM4bzlUbzFKclh4dmNDMW5UaFdXTG9sdWxMNldKN3NSNm5fSmJCQ3FWcE93TGJSYUFHX3IyTE9VME45c1VwcWJ6WGxGaUxRZllNN3NpZ0JjNA?oc=5",
+          "summary": "Form 144 ELASTIC N.V. For: 5 December By Investing.com Investing.com Canada",
+          "date": "2026-12-05T22:08:19.000Z",
+          "source": "Investing.com Canada",
+          "sources": [
+            "Investing.com Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Form 144 của Elastic N.V. công bố ngày 5/12",
+          "summaryVi": "Investing.com Canada đăng tải Form 144 của Elastic N.V. ngày 5 tháng 12.",
+          "implicationVi": null
+        },
+        {
+          "title": "Top 5 CDRs Gainers/Losers (>100M) (12.4)",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYb1ZtS21XTEhKQ2dROW5QTFBwU1VLX3c3c0VVVm5PcjZPSEZvZVpKbnJLeTFpSlp1Ym1hdkhfOTBtcEU0ZDl5aGpPbGFSaVRLQ2c?oc=5",
+          "summary": "Top 5 CDRs Gainers/Losers (>100M) (12.4) Longbridge",
+          "date": "2026-12-05T20:34:03.000Z",
+          "source": "Longbridge",
+          "sources": [
+            "Longbridge"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Top 5 CDR tăng/giảm >100 triệu trên Longbridge",
+          "summaryVi": "Longbridge công bố danh sách 5 CDR có khối lượng giao dịch trên 100 triệu, bao gồm cả tăng và giảm.",
+          "implicationVi": null
+        },
+        {
+          "title": "Top 10 Best 22 LR Shotshell Picks You Can’t Miss!",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rWkNQbHgwODQyRjFIMUNSUFJvRVlyWDRTbEhyU0tmNTB5Ui1MNjBuZkcybkk5Ujc4TWE3YmZtanhUMEdmeHVTcmM3T3NwT21mcHU0b25NeF9wSUVpSWFBdXNKN2Z0UQ?oc=5",
+          "summary": "Top 10 Best 22 LR Shotshell Picks You Can’t Miss! capefearinvestigative.com",
+          "date": "2026-12-05T19:40:17.000Z",
+          "source": "capefearinvestigative.com",
+          "sources": [
+            "capefearinvestigative.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Top 10 loại đạn 22 LR đáng mua nhất",
+          "summaryVi": "Bài viết liệt kê 10 loại đạn 22 LR được khuyên dùng.",
+          "implicationVi": null
+        }
+      ],
+      "grp": "bigtech",
+      "ok": false,
+      "tone": null,
+      "state": null,
+      "whySubjective": null,
+      "position": null,
+      "valuation": null,
+      "risk": null,
+      "outlook": null,
+      "links": [],
+      "changeView": null
+    },
+    {
+      "sym": "FUTU",
+      "label": "Futu",
+      "stories": [
+        {
+          "title": "Futu Holdings Ltd (FUTU) Stock Price Today: $89.17",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PSzN0MnJma3ZoUW43bWlPQWVHbU8xQkNIU0lsTDFKS3pqS1JxbkFLVDNQUEliT1ZVeDAyRnB6dUlWV25iN1ByUE1MTk9uZVluSlBIUFdIcDdndw?oc=5",
+          "summary": "Futu Holdings Ltd (FUTU) Stock Price Today: $89.17 Pluang",
+          "date": "2026-12-06T08:47:23.000Z",
+          "source": "Pluang",
+          "sources": [
+            "Pluang"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "Giá cổ phiếu Futu Holdings (FUTU) hôm nay: 89,17 USD",
+          "summaryVi": "Futu Holdings Ltd hiện giao dịch ở mức 89,17 USD.",
+          "implicationVi": null
+        },
+        {
+          "title": "FUTU Jan 2027 60.000 put (FUTU270115P00060000) Interactive Stock Chart - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SZ29CclRZeUxZdzhSOGV0Y0p4dzhlSV9jRlJYbUxGbDFEUnNMejNua3RoMmFDTEZFUkFVYkd0OS12OXlKbjdXWWlqZXlCSUVXVkFUNC1hNG5qdUVZeHVjWHB5VjNpN1N4QVdHUElB?oc=5",
+          "summary": "FUTU Jan 2027 60.000 put (FUTU270115P00060000) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+          "date": "2026-12-05T10:19:39.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2,
+          "titleVi": "Biểu đồ tùy chọn bán FUTU Jan 2027 60.000",
+          "summaryVi": "Yahoo! Finance Canada cung cấp biểu đồ cho tùy chọn bán FUTU đáo hạn tháng 1/2027 với giá thực hiện 60.000.",
+          "implicationVi": null
+        },
+        {
+          "title": "MICRO E-MINI S&P 500 INDEX FUTU (MESZ26.CME) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ta0JGamVlVy1udzJzVGUtLXRrZ1ZVY0VPa2FGREFKcXdsRXd5c0dJeUFsc3dIQkpQa1pMcURmWDcxYVh2d1UycmFJb0Q3X3lrM0FGS2FBdk8xUQ?oc=5",
+          "summary": "MICRO E-MINI S&P 500 INDEX FUTU (MESZ26.CME) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-05T04:57:58.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2,
+          "titleVi": "Giá và lịch sử MICRO E-MINI S&P 500 (MESZ26.CME)",
+          "summaryVi": "Yahoo! Finance Canada cung cấp giá, tin tức và lịch sử giao dịch cho hợp đồng MICRO E-MINI S&P 500.",
+          "implicationVi": "Thông tin về hợp đồng tương lai này có thể được các nhà giao dịch sử dụng để điều chỉnh vị thế, nhưng không tạo ra biến động giá trực tiếp trong phiên giao dịch."
+        }
+      ],
+      "grp": "finance",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong dữ liệu; giá cuối phiên trước (1 ngày trước) là $89.17.",
+      "whySubjective": "Tin gần nhất chỉ là báo cáo giá cổ phiếu từ 1 ngày trước, không có tin tức nội bộ hôm nay; do đó biến động hôm nay của FUTU có thể phản ánh xu hướng chung của nhóm tài chính.",
+      "position": "(nền) Futu là công ty môi giới chứng khoán trực tuyến tập trung vào thị trường Trung Quốc và châu Á, cung cấp nền tảng giao dịch điện tử và dịch vụ tài chính cho nhà đầu tư cá nhân; lợi thế cạnh tranh dựa trên công nghệ và phí giao dịch thấp.",
+      "valuation": "Không đủ dữ liệu để đánh giá định giá.",
+      "risk": "Rủi ro riêng là phụ thuộc vào thị trường chứng khoán Trung Quốc và quy định của cơ quan quản lý; kích hoạt khi biến động thị trường Trung Quốc tăng mạnh hoặc có thay đổi quy định nghiêm ngặt.",
+      "outlook": "Nếu thị trường châu Á hồi phục, Futu có thể tăng khối lượng giao dịch; ngược lại, nếu áp lực lãi suất và rủi ro toàn cầu kéo dài, hoạt động có thể bị suy giảm.",
+      "links": [],
+      "changeView": "Một thay đổi lớn trong khối lượng giao dịch hoặc quy định mới của cơ quan quản lý Trung Quốc sẽ làm thay đổi cách nhìn."
+    },
+    {
+      "sym": "GAP",
+      "label": "Gap",
+      "stories": [
+        {
+          "title": "GAP Dec 2026 17.500 put (GAP261211P00017500) Interactive Stock Chart - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pZjBaREQyczlhRm12YXdiX3N0emJQTG0xVjh4M2ZEalY0TTBHazlGQUp6U1BCZk10SjJMeFg4ajctTG1DMGd3QTNPSGVENXV3alRiV0JqZG9BbG5OTF96M0tPd055MGR1dWJFVA?oc=5",
+          "summary": "GAP Dec 2026 17.500 put (GAP261211P00017500) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+          "date": "2026-12-06T10:03:51.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1,
+          "titleVi": "GAP phát hành quyền chọn bán Dec 2026 17,5 USD",
+          "summaryVi": "GAP công bố quyền chọn bán (put) đáo hạn tháng 12/2026 với mức giá thực hiện 17,5 USD.",
+          "implicationVi": null
+        },
+        {
+          "title": "Gap in housing investment",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nNVE3djZTa0QwZkVobEZmdlY2V3pfMW9QT2V1ekRneFJJdWI3X3I4TThxYThGd0t5YUdDd2xkaVFMUl9YaFdOOXhjeWdpMFNVWUpIYUJ1U0x1cWVJUk9jQTd0cjBVQXZ0ajFaeXNFNTRmZ1BkaWZCdUVPUQ?oc=5",
+          "summary": "Gap in housing investment eKathimerini.com",
+          "date": "2026-12-04T16:11:23.000Z",
+          "source": "eKathimerini.com",
+          "sources": [
+            "eKathimerini.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2,
+          "titleVi": "Khoảng trống đầu tư nhà ở được nêu ra trong báo cáo",
+          "summaryVi": "Bài viết chỉ ra sự thiếu hụt đầu tư vào lĩnh vực nhà ở tại một số khu vực.",
+          "implicationVi": null
+        },
+        {
+          "title": "Canaccord sees 546% speculative upside in this Canadian stock on valuation gap",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFZfZTNnNmhobllTRkRMX2hrZ3lfa2cydWJFaE56SzgzSURtUTJ4Wm5wM0RIX0lFUU42M0lXZVlSRGpUQXJvZ21oQTBfNVQ3cG9XalVPcUdOdVFXUlFVUlN5WFV1NEdEVzhKNjNVbC1pRzFzWmc5bFR3eVl0eElDWF9YV3Q3MHE5ZENTdFN6cjVybW9Ld2hyV1hybi1zOGdHeHBkUGRkSWxjeEdSVVhWd01nc3A2S2VPUnJTSkVpSGNuTnhuZmstektyZW16QQ?oc=5",
+          "summary": "Canaccord sees 546% speculative upside in this Canadian stock on valuation gap Investing.com Canada",
+          "date": "2026-12-04T13:08:34.000Z",
+          "source": "Investing.com Canada",
+          "sources": [
+            "Investing.com Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 3,
+          "titleVi": "Canaccord dự báo tiềm năng 546% cho cổ phiếu Canada do chênh lệch định giá",
+          "summaryVi": "Công ty Canaccord cho rằng một cổ phiếu Canada có thể tăng 546% nhờ chênh lệch định giá.",
+          "implicationVi": null
+        }
+      ],
+      "grp": "consumer",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có số liệu giá đóng cửa trong input, nên không thể xác định biến động hôm nay của GAP.",
+      "whySubjective": "Không có tin tức công ty hôm nay; biến động hiện tại có thể chỉ phản ánh xu hướng chung của nhóm tiêu dùng & xe điện.",
+      "position": "(nền) Gap Inc. là nhà bán lẻ thời trang toàn cầu, dựa vào mô hình cửa hàng và thương mại điện tử; đối mặt với áp lực cạnh tranh cao và xu hướng tiêu dùng chuyển dịch sang kênh online.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Rủi ro chính là giảm chi tiêu tiêu dùng do lãi suất tăng và chi phí vay cao; nếu nền kinh tế chậm lại, doanh thu bán lẻ có thể bị ảnh hưởng.",
+      "outlook": "Nếu xu hướng mua sắm online tiếp tục và Gap cải thiện hiệu quả hoạt động, công ty có thể phục hồi; nếu áp lực lãi suất và chi phí duy trì, doanh thu có thể tiếp tục suy giảm.",
+      "links": [],
+      "changeView": "Báo cáo doanh thu bán lẻ vượt dự báo hoặc thông tin về chiến lược chuyển đổi số sẽ làm thay đổi cách nhìn về GAP."
+    },
+    {
+      "sym": "SFTBY",
+      "label": "SoftBank",
+      "stories": [
+        {
+          "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
+          "summary": "",
+          "date": "2026-12-07T01:50:00.000Z",
+          "source": "Bloomberg",
+          "sources": [
+            "Bloomberg"
+          ],
+          "category": "tech",
+          "keywords": [
+            "openai"
+          ],
+          "score": 14,
+          "impact": "medium",
+          "titleVi": "Rủi ro tín dụng SoftBank cao nhất từ 2009 do lo ngại OpenAI",
+          "summaryVi": "Rủi ro tín dụng của SoftBank đạt mức cao nhất kể từ năm 2009 do lo ngại liên quan đến OpenAI.",
+          "implicationVi": "Mức rủi ro tăng lên của SoftBank, một nhà tài trợ lớn cho các công ty công nghệ, có thể làm giảm khả năng cung cấp vốn cho các startup AI Mỹ, tạo áp lực lên dòng tiền và làm tăng chi phí vay cho các công ty công nghệ trong thị trường Mỹ."
+        }
+      ],
+      "grp": "semi",
+      "price": 9.61,
+      "prev": 10.62,
+      "change": -1.0099999999999998,
+      "changePct": -9.51035781544256,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": 0.35,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 28.97,
+        "yrHiDate": "06/01/26",
+        "yrLo": 7.85,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -66.82775284777355,
+        "fromLoPct": 22.420382165605094
+      },
+      "ok": true,
+      "tone": null,
+      "state": null,
+      "whySubjective": null,
+      "position": null,
+      "valuation": null,
+      "risk": null,
+      "outlook": null,
+      "links": [],
+      "changeView": null
+    },
+    {
+      "sym": "SPCX",
+      "label": "SpaceX",
+      "stories": [
+        {
+          "title": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5",
+          "summary": "",
+          "date": "2026-12-06T17:18:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "alphabet"
+          ],
+          "score": 13,
+          "impact": null,
+          "titleVi": "SpaceX cho thuê tính toán AI cho Grok, đồng thời cho Alphabet và Anthropic thuê trung tâm dữ liệu",
+          "summaryVi": "Barron's cho biết SpaceX sẽ cung cấp dịch vụ tính toán AI cho Grok và cho thuê cơ sở hạ tầng cho Anthropic và Alphabet.",
+          "implicationVi": "Mô hình cho thuê này có thể tạo nguồn thu mới cho SpaceX và cung cấp tài nguyên AI cho các công ty công nghệ Mỹ, ảnh hưởng đến cung cầu tài nguyên tính toán."
+        },
+        {
+          "title": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVpHRlFDZnpweF9NSUlvWUNlQmg0Yk5sNk5adDZpdVJuQVA0SHliaTZNdk13WHlmY3VCYnE2S0hJMG9BWWtObEtJV2hsanE0Qk9RSXZ0TUlERTFDYWg5aXg0VXlaMElaaGpaZ2NWdTlTcEFycFJ3RWoxQVlJYW5BWlVoRQ?oc=5",
+          "summary": "",
+          "date": "2026-12-06T18:07:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "tesla"
+          ],
+          "score": 13,
+          "impact": null
+        },
+        {
+          "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+          "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+          "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+          "date": "2026-12-07T02:20:00.000Z",
+          "source": "CNBC",
+          "sources": [
+            "CNBC",
+            "CNBC Tech"
+          ],
+          "category": "earnings",
+          "keywords": [],
+          "score": 12,
+          "impact": null,
+          "titleVi": "Elon Musk cho biết cổ phiếu SpaceX có thể được chuyển vào tài khoản Trump trong một tuần",
+          "summaryVi": "CEO Elon Musk nói rằng cổ phiếu SpaceX có thể được phân phối cho các tài khoản liên quan tới Trump trong vòng một tuần tới.",
+          "implicationVi": null
+        }
+      ],
+      "grp": "defense",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá trong input, do đó không thể xác định biến động hôm nay của SPCX.",
+      "whySubjective": "Tin hôm nay liên quan đến SpaceX (thuê AI tính toán, đề xuất chia sẻ cổ phiếu với Trump) nhưng không cung cấp thông tin giá; do đó biến động (nếu có) sẽ phản ánh tâm lý chung của nhóm không gian.",
+      "position": "(nền) SpaceX là công ty tư nhân hàng đầu trong lĩnh vực vận tải vũ trụ, cung cấp dịch vụ phóng vệ tinh và phát triển hệ thống Starship; lợi thế cạnh tranh là công nghệ tái sử dụng và hợp đồng chính phủ lớn.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá mức định giá.",
+      "risk": "Rủi ro chính là phụ thuộc vào thành công của các dự án Starship và quy định pháp lý; kích hoạt khi có thất bại trong phóng hoặc thay đổi quy định an toàn không gian.",
+      "outlook": "Nếu nhu cầu dịch vụ phóng tăng và công nghệ Starship thành công, SPCX có thể mở rộng thị phần; nếu gặp trục trặc kỹ thuật hoặc quy định nghiêm ngặt, tăng trưởng sẽ bị hạn chế.",
+      "links": [],
+      "changeView": "Một thành công trong phóng Starship hoặc ký hợp đồng mới với NASA sẽ làm thay đổi cách nhìn về SPCX."
+    },
+    {
+      "sym": "SPY",
+      "label": "S&P 500 ETF",
+      "stories": [
+        {
+          "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sU09LRHc5TFE1VlNyUUFpMlFGX1lyQ3pQRVY4WTc4cm5mTGpoWFNOVFVSa2pWM2RrVHFqUjE0M2xIWHpZWVZRd1dCenp3eWthYjNTUHE3MWM1cW5BWHNfWTVZMHdHQ3Z1TF85T09FOGdyVGNiWjlKaTF4NzQ?oc=5",
+          "summary": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks Nasdaq",
+          "date": "2026-12-07T01:33:00.000Z",
+          "source": "Nasdaq",
+          "sources": [
+            "Nasdaq"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Ba quỹ ETF tốt nhất cho năm 2027 không tập trung vào cổ phiếu AI",
+          "summaryVi": "Bài viết đề xuất ba quỹ ETF được xem là lựa chọn hấp dẫn cho năm 2027, trong đó không dựa vào cổ phiếu AI.",
+          "implicationVi": "Nếu nhà đầu tư Việt chuyển vốn sang các ETF này, có thể tạo ra dòng tiền mới vào các ngành không liên quan AI, ảnh hưởng đến cấu trúc danh mục đầu tư trên thị trường Mỹ."
+        },
+        {
+          "title": "Despite Recent Turmoil, the S&P 500 Is Still on Track for an \"Average\" Return in 2026. Here's Why That Matters.",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWJsOHBNNDE4ZVl6c3FERjJFTFhEZHVCQjJMd2lKeGlLS21lYkRybF9mRjFMeHpDZEtvNi1KamJFVkRNSy1VMWdmSDNTUjBlMEpGQXBuUVhScDd0YzhRaGtlNVVkcUxmWVROLU16Y2xPeFNNLW81V2taeWxNQXJXbGtoWEVYYzBmeWtGTTRDeUVzOXlBNkRYb3lVS2d0b0ZMWERhUmZJd2pILXpkQ1ZBMQ?oc=5",
+          "summary": "Despite Recent Turmoil, the S&P 500 Is Still on Track for an \"Average\" Return in 2026. Here's Why That Matters. Nasdaq",
+          "date": "2026-12-07T01:18:00.000Z",
+          "source": "Nasdaq",
+          "sources": [
+            "Nasdaq"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "S&P 500 vẫn hướng tới mức lợi nhuận trung bình năm 2026 dù có biến động",
+          "summaryVi": "Bài viết khẳng định chỉ số S&P 500 dự kiến sẽ đạt mức lợi nhuận trung bình trong năm 2026 bất chấp những biến động gần đây.",
+          "implicationVi": "Nếu dự báo này đúng, các nhà đầu tư có thể duy trì vị thế hiện tại, giảm áp lực bán tháo và hỗ trợ ổn định thị trường Mỹ."
+        },
+        {
+          "title": "Warren Buffett Left Every Investor 1 Final Gift: Decades of Priceless Investing Wisdom",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTjhTMW9hRjhNX1otT3dLV3AwYXBkakY0U1d0b0lrS2RtS21yRER6YUhkZm5JUEtwdWhrTUNFWnhXbjk4WlhCUURUc2ZFbENXSVlyX0JyVW43MjBxYjNfQWs1Rmt2NGhVRHFJSTJ5TjdlUmFlVHdtckRwQmk2bVNnZVlsYUNaQ0ExT3pPVTNYM1ppMGwxTEpTeVFEOUd3UVdDcDRDaktndnZObXQzbW50TUwxVFdRbDAzRmxKLUpoSHdCVXB5a2NGbEk3R0ZYVEZFbkhHN3B4OEpJZ2FqdFdHVm04TjVjS1ZqRGtkdlZhR2VLUXNqSURB?oc=5",
+          "summary": "Warren Buffett Left Every Investor 1 Final Gift: Decades of Priceless Investing Wisdom The Globe and Mail",
+          "date": "2026-12-06T18:33:02.000Z",
+          "source": "The Globe and Mail",
+          "sources": [
+            "The Globe and Mail"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0,
+          "titleVi": "Warren Buffett để lại món quà cuối cùng: trí tuệ đầu tư suốt hàng thập kỷ",
+          "summaryVi": "Bài viết tổng hợp những lời khuyên đầu tư của Warren Buffett được xem là di sản cho các nhà đầu tư.",
+          "implicationVi": null
+        }
+      ],
+      "grp": "index",
+      "price": 728.08,
+      "prev": 728.08,
+      "change": 0,
+      "changePct": 0,
+      "asOf": "2026-12-04",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 640769000000,
+        "divYield": 1.04,
+        "beta": 1.01,
+        "volRatio": 0.0023,
+        "yrHi": 781.62,
+        "yrHiDate": "10/06/26",
+        "yrLo": 629.28,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -6.849875898774335,
+        "fromLoPct": 15.70048309178745
+      },
+      "ok": true,
+      "tone": "neutral",
+      "state": "Giá đóng cửa 728.08, không thay đổi (+0.00%); cách đỉnh 52 tuần 6.8% và cách đáy 52 tuần 16%; khối lượng 0.00× mức trung bình 10 phiên, không có bất thường.",
+      "whySubjective": "Không có tin riêng hôm nay; biến động giá phản ánh xu hướng chung của nhóm chỉ số do áp lực lãi suất và rủi ro thị trường.",
+      "position": "(nền) SPY là ETF theo dõi chỉ số S&P 500, đại diện cho 500 công ty lớn của Mỹ, cung cấp đa dạng ngành, beta 1.01, cổ tức 1.04%, vốn hoá 641 tỷ USD, là chuẩn đoán hiệu suất thị trường cổ phiếu Mỹ.",
+      "valuation": "Không đủ dữ liệu P/E trong input để đánh giá định giá.",
+      "risk": "Rủi ro chính là nhạy cảm với biến động lãi suất và chỉ số VIX; nếu Fed tiếp tục tăng lãi suất hoặc dữ liệu lạm phát cao hơn dự kiến, SPY có thể chịu áp lực giảm.",
+      "outlook": "Nếu lãi suất ổn định hoặc giảm, SPY có khả năng phục hồi; nếu lãi suất tiếp tục tăng, áp lực giảm có thể kéo dài.",
+      "links": [],
+      "changeView": "Một quyết định giảm lãi suất của Fed hoặc dữ liệu lạm phát thấp hơn dự kiến sẽ làm thay đổi quan điểm về SPY."
+    },
+    {
+      "sym": "QQQ",
+      "label": "Nasdaq 100 ETF",
+      "stories": [
+        {
+          "title": "Korea Investment’s U.S. S&P 500, Nasdaq-100 ETFs Top 1 Trillion Won in Net Buying",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5aVpkZVl6cEhrQmRQaVVfcWQ3VUZZZVVISC0zcktEOUZFNVpIYkpPSXZpcTVXMEpiYWg0a0NlMlhqcVN2OUZsRjBYalo5dE9ZS0xldzZJMjY?oc=5",
+          "summary": "Korea Investment’s U.S. S&P 500, Nasdaq-100 ETFs Top 1 Trillion Won in Net Buying 파이낸셜뉴스",
+          "date": "2026-12-07T00:25:29.000Z",
+          "source": "파이낸셜뉴스",
+          "sources": [
+            "파이낸셜뉴스"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Invesco NASDAQ 100 ETF (QQQM) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hX1M1ZGhGano5MWhSNlJsem9wNHV3M1B6NkE2LVNJOUZlU1hVLVRyYVhvbkljV0RGaWpPOGMya3VyTjVpc014dFphektOS1gzcHc?oc=5",
+          "summary": "Invesco NASDAQ 100 ETF (QQQM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-06T01:06:53.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "0P0001Y96X Interactive Stock Chart | ChinaAMC NASDAQ 100 ETF Unlstd A USD Dis Stock",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OQndWY0dyU3ZqNExUQnoxWngwMUt3SkxWaGFZRHVSbDlxRWFBQVFYOVRRSXJxYm1tNk1pRVl6WVpzZGdtelZPTGdQRnpRa0dLaG5MZw?oc=5",
+          "summary": "0P0001Y96X Interactive Stock Chart | ChinaAMC NASDAQ 100 ETF Unlstd A USD Dis Stock Yahoo Finance",
+          "date": "2026-12-04T17:52:37.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2
+        }
+      ],
+      "grp": "index",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có giá đóng cửa trong input; không có dữ liệu khối lượng hay biến động hôm nay.",
+      "whySubjective": "Không có tin riêng hôm nay; diễn biến của QQQ dựa trên xu hướng chung của nhóm chỉ số công nghệ do áp lực lãi suất và VIX tăng.",
+      "position": "(nền) QQQ là ETF theo dõi Nasdaq-100, tập trung vào 100 công ty phi tài chính, chủ yếu là công nghệ; cung cấp tiếp xúc mạnh với lĩnh vực công nghệ cao, thường có beta cao hơn thị trường chung.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Rủi ro chính là nhạy cảm với lãi suất tăng và biến động VIX; nếu lãi suất tiếp tục tăng, các cổ phiếu công nghệ trong QQQ có thể chịu áp lực giảm mạnh hơn.",
+      "outlook": "Nếu lãi suất ổn định hoặc giảm, QQQ có thể phục hồi; nếu lãi suất tiếp tục tăng, áp lực giảm có thể kéo dài và ảnh hưởng tiêu cực đến các công ty công nghệ.",
+      "links": [],
+      "changeView": "Một đợt giảm lãi suất hoặc dữ liệu lợi nhuận mạnh từ các công ty công nghệ lớn sẽ làm thay đổi quan điểm về QQQ."
+    },
+    {
+      "sym": "SOXL",
+      "label": "Bán dẫn 3x",
+      "stories": [],
+      "grp": "semi",
+      "ok": false,
+      "tone": null,
+      "state": null,
+      "whySubjective": null,
+      "position": null,
+      "valuation": null,
+      "risk": null,
+      "outlook": null,
+      "links": [],
+      "changeView": null
+    },
+    {
+      "sym": "XLF",
+      "label": "Tài chính ETF",
+      "stories": [],
+      "grp": "finance",
+      "ok": false,
+      "tone": null,
+      "state": null,
+      "whySubjective": null,
+      "position": null,
+      "valuation": null,
+      "risk": null,
+      "outlook": null,
+      "links": [],
+      "changeView": null
+    },
+    {
+      "sym": "ITA",
+      "label": "Quốc phòng ETF",
+      "stories": [],
+      "grp": "defense",
+      "ok": false,
+      "tone": "neutral",
+      "state": "Không có dữ liệu giá trong input, do đó không thể xác định biến động hôm nay của ITA.",
+      "whySubjective": "Không có tin riêng hôm nay cho ITA; biến động (nếu có) sẽ phản ánh xu hướng chung của ngành quốc phòng.",
+      "position": "(nền) ITA là quỹ ETF theo dõi danh mục các công ty quốc phòng và an ninh, bao gồm các nhà thầu lớn như GD, RTX, LMT; do đó lợi nhuận của quỹ phụ thuộc vào hiệu suất chung của ngành.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá mức định giá.",
+      "risk": "Rủi ro chính là biến động chung của ngành quốc phòng và thay đổi trong ngân sách quốc phòng; kích hoạt khi có giảm mạnh trong chi tiêu quốc phòng hoặc tăng lãi suất làm giảm sức mua của nhà đầu tư.",
+      "outlook": "Nếu căng thẳng địa chính trị kéo dài, ITA có thể ghi nhận tăng giá trị tài sản; nếu ngân sách bị cắt giảm, quỹ sẽ chịu áp lực giảm.",
+      "links": [],
+      "changeView": "Một thay đổi đáng kể trong ngân sách quốc phòng hoặc sự kiện địa chính trị lớn sẽ làm thay đổi cách nhìn về ITA."
+    },
+    {
+      "sym": "USO",
+      "label": "Dầu ETF",
+      "stories": [],
+      "grp": "index",
+      "ok": false,
+      "tone": "positive",
+      "state": "Không có giá đóng cửa trong input; không có dữ liệu khối lượng hay biến động hôm nay, nhưng dầu WTI tăng 1.43% trong phiên cuối tuần.",
+      "whySubjective": "Không có tin riêng hôm nay; giá USO di chuyển theo xu hướng tăng của dầu WTI do yếu tố cung‑cầu và lo ngại địa chính trị.",
+      "position": "(nền) USO là ETF theo dõi giá dầu thô WTI, phản ánh giá năng lượng toàn cầu; lợi nhuận phụ thuộc vào biến động giá dầu, cung cấp tiếp xúc trực tiếp với thị trường năng lượng.",
+      "valuation": "Không có số liệu P/E trong input, không thể đánh giá định giá.",
+      "risk": "Rủi ro chính là biến động giá dầu do yếu tố địa chính trị, nhu cầu toàn cầu và quyết định sản xuất của OPEC; nếu nhu cầu giảm hoặc cung tăng mạnh, giá dầu và USO có thể giảm.",
+      "outlook": "Nếu nhu cầu năng lượng duy trì và căng thẳng địa chính trị kéo dài, USO có thể tiếp tục tăng; nếu nhu cầu giảm hoặc cung tăng, giá dầu có thể giảm và USO sẽ chịu áp lực giảm.",
+      "links": [],
+      "changeView": "Một báo cáo tăng sản lượng dầu của OPEC hoặc dữ liệu nhu cầu năng lượng toàn cầu yếu hơn dự kiến sẽ làm thay đổi quan điểm về USO."
+    }
+  ],
+  "meta": {
+    "feeds": 24,
+    "scanned": 862,
+    "inWindow": 525,
+    "clusters": 377,
+    "relevant": 50,
+    "published": 20,
+    "llm": "openai/gpt-oss-120b",
+    "llmError": "danh mục · Big Tech & phần mềm/openai/gpt-oss-120b: HTTP 400 — {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_",
+    "marketOk": 27
+  }
+}

@@ -29,6 +29,24 @@ async function main() {
 
   console.log(`Bản tin ${weekend ? "cuối tuần" : "phiên"} ${sessionDate} — chạy lúc ${now.toISOString()}`);
 
+  // Hai lịch cùng chạy: Cloudflare đúng 23:00 UTC, cron GitHub trễ 10-17 tiếng. Giữ cả
+  // hai để có dự phòng, nhưng nếu vừa sinh xong trong FRESH_HOURS giờ qua thì bỏ qua —
+  // nếu không bản muộn sẽ đè bản buổi sáng, lại còn gán sai ngày phiên vì lúc đó phiên
+  // Mỹ của ngày mới chưa đóng cửa. FORCE_BUILD=1 để chạy bất chấp.
+  const FRESH_HOURS = Number(process.env.FRESH_HOURS || 12);
+  if (!process.env.FORCE_BUILD) {
+    const prev = await readJson(join(DATA, "latest.json"), null);
+    const prevAt = prev?.generatedAt ? Date.parse(prev.generatedAt) : null;
+    if (prevAt) {
+      const hours = (now.getTime() - prevAt) / 3600e3;
+      if (hours < FRESH_HOURS) {
+        console.log(`⏭  Bản tin gần nhất mới ${hours.toFixed(1)} giờ trước (ngưỡng ${FRESH_HOURS}h) — bỏ qua lần này.`);
+        console.log("   Đặt FORCE_BUILD=1 nếu muốn sinh lại bất chấp.");
+        return;
+      }
+    }
+  }
+
   console.log("• Lấy số liệu chốt phiên…");
   const market = await getMarket();
   const okCount = market.filter(m => m.ok).length;

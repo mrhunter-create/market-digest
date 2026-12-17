@@ -24,7 +24,22 @@ GitHub Actions (23:00 UTC, T2–T6)
 (`trigger/`) chứ không phải cron của GitHub: cron GitHub trên gói miễn phí xếp hàng theo
 tải và tới tháng 12/2026 đã trễ **10–17 tiếng**, khiến bản tin buổi sáng lên vào chiều tối.
 Cron Cloudflare chạy đúng giờ, miễn phí, và chỉ làm một việc là gọi `workflow_dispatch` —
-toàn bộ tổng hợp vẫn chạy trên GitHub Actions. Hướng dẫn cài trong `trigger/README.md`. **Cuối tuần vẫn chạy**: tin không nghỉ,
+toàn bộ tổng hợp vẫn chạy trên GitHub Actions. Hướng dẫn cài trong `trigger/README.md`.
+
+**Cron GitHub vẫn giữ làm dự phòng.** Nếu Worker hỏng hoặc token hết hạn, lịch cũ của
+GitHub vẫn sinh được bản tin — muộn, nhưng còn hơn im lặng. Để hai lịch không đè nhau,
+`build.mjs` bỏ qua nếu bản tin gần nhất mới sinh dưới `FRESH_HOURS` giờ (mặc định 12):
+
+| Tình huống | Kết quả |
+|---|---|
+| Cloudflare chạy 07:00 | sinh bản tin |
+| Cron GitHub chạy 18:00 (trễ) | thấy bản mới 11 giờ trước → **bỏ qua** |
+| Cloudflare hỏng, không chạy | cron GitHub thấy bản cũ 24h+ → **sinh bản tin** |
+
+Chạy tay từ tab Actions thì tick **force** để sinh lại bất chấp (`FORCE_BUILD=1`).
+
+Điều này cũng giữ mức tiêu thụ ở một lần chạy/ngày: khoảng **47.000 token** trên hạn mức
+miễn phí 200.000 token/ngày của Groq (~23%), thay vì gấp đôi nếu cả hai lịch cùng sinh. **Cuối tuần vẫn chạy**: tin không nghỉ,
 Bitcoin/Ether giao dịch 24/7, và hợp đồng tương lai mở lại 18:00 ET Chủ nhật — đúng
 23:00 UTC. Bản cuối tuần được gắn cờ `weekend`: giá cổ phiếu là giá chốt thứ Sáu (trang
 ghi rõ), prompt được báo để tập trung vào tin định hướng phiên thứ Hai và phản ứng của crypto. Cửa sổ nhìn là từ sáng hôm trước tới lúc chạy: phiên

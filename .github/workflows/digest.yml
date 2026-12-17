@@ -6,7 +6,12 @@ on:
     # thực tế lên ~08:30–09:00. Cuối tuần vẫn chạy: tin không nghỉ, BTC giao dịch 24/7,
     # và hợp đồng tương lai mở lại 18:00 ET Chủ nhật = đúng 23:00 UTC.
     - cron: "0 23 * * *"
-  workflow_dispatch:        # chạy tay từ tab Actions
+  workflow_dispatch:        # Cloudflare Worker gọi vào đây; cũng chạy tay được từ tab Actions
+    inputs:
+      force:
+        description: "Sinh lại dù bản tin gần nhất còn mới"
+        type: boolean
+        default: false
   push:                     # sửa code là deploy lại trang ngay, không đợi tới sáng
     branches: [main]
     paths-ignore: ["public/data/**", "README.md"]
@@ -38,6 +43,7 @@ jobs:
           LLM_API_KEY:  ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL:    ${{ vars.LLM_MODEL }}
+          FORCE_BUILD:  ${{ inputs.force && '1' || '' }}
         run: node scripts/build.mjs
 
       - name: Lưu bản tin vào repo

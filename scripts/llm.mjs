@@ -166,9 +166,7 @@ ${watchMovesBlock(watch)}
 TIN TRONG PHIÊN (đánh số):
 ${list}
 
-Nhiệm vụ:
-A. LIÊN KẾT: gom các tin trong ngày thành 2-4 mạch — mỗi mạch là một nhóm tin cùng kể một câu chuyện lớn hơn từng tin đơn lẻ. Tin không nối được với tin nào thì bỏ qua.
-B. PHÂN TÍCH SÂU: chọn MỘT mạch quan trọng nhất và trả lời bốn câu hỏi ở trên.
+Nhiệm vụ: gom các tin trong ngày thành 2-4 mạch — mỗi mạch là một nhóm tin cùng kể một câu chuyện lớn hơn từng tin đơn lẻ. Tin không nối được với tin nào thì bỏ qua.
 
 Trả về DUY NHẤT một object JSON:
 {
@@ -178,26 +176,9 @@ Trả về DUY NHẤT một object JSON:
       "stories": [số thứ tự các tin thuộc mạch này, ít nhất 2],
       "thesis": "2-3 câu: các tin này nối với nhau nói lên điều gì mà từng tin riêng lẻ không nói",
       "tickers": ["mã trong danh mục theo dõi chịu ảnh hưởng, tối đa 6"] }
-  ],
-  "feature": {
-    "link_id": "id mạch được chọn",
-    "title": "tiêu đề bài, tối đa 70 ký tự",
-    "context": "2-3 câu: chuyện gì đã xảy ra, theo trình tự, chỉ SỰ KIỆN có trong input",
-    "why_surface": "1-2 câu: lý do bề nổi các bên đưa ra, và thị trường phản ứng ban đầu ra sao",
-    "why_root": "3-5 câu: suy luận gốc rễ — động cơ các bên, ai được lợi, họ đứng ở đâu trong cục diện. Ghi rõ là giả thuyết.",
-    "why_now": "2-3 câu: vì sao lại vào thời điểm này — nối với lịch bầu cử, lịch chính sách, chu kỳ, sự kiện vừa xảy ra",
-    "evidence_for": ["bằng chứng ủng hộ suy luận, từ input"],
-    "evidence_against": ["bằng chứng hoặc cách giải thích khác đi ngược suy luận"],
-    "scenarios": [
-      { "name": "Nếu ... (một diễn biến cụ thể có thể xảy ra tới đây)", "effect": "2-3 câu: nhóm mã nào chịu tác động, qua cơ chế nào", "why": "1-2 câu: vì sao dẫn tới tác động đó" },
-      { "name": "Nếu không có ... / nếu ngược lại", "effect": "...", "why": "..." }
-    ],
-    "indicators": ["2-4 chỉ báo cụ thể, quan sát được, để biết kịch bản nào đang thắng"],
-    "confidence": 1-5,
-    "invalidate": "điều gì làm toàn bộ bài phân tích này sai"
-  }
+  ]
 }
-"scenarios" có 2-3 kịch bản, ít nhất một kịch bản là "nếu không / nếu ngược lại". Không bịa sự kiện không có trong input.`;
+Không bịa sự kiện không có trong input.`;
 }
 
 // Cho phép dùng kiến thức nền — vì "RAM tăng 10 lần nhưng vẫn không có hàng mà bán"
@@ -206,6 +187,45 @@ const BACKGROUND_RULE = `Về kiến thức nền: bạn ĐƯỢC dùng hiểu b
 - Câu nào dựa trên kiến thức nền thì mở đầu bằng "(nền)" để người đọc biết nó không đến từ tin hôm nay.
 - TUYỆT ĐỐI không nêu con số nào không có trong input. Con số chỉ lấy từ input.
 - Kiến thức nền có thể lỗi thời. Nếu tin hôm nay mâu thuẫn với kiến thức nền, tin hôm nay thắng.`;
+
+/** Bài phân tích sâu — lượt riêng, để có đủ ngân sách đầu ra. */
+function featurePrompt(links, stories, market, signals, sessionDate, weekend) {
+  const byLink = new Map(stories.map(s => [s.link, s]));
+  const blocks = links.map(l => {
+    const items = l.storyLinks.map(k => byLink.get(k)).filter(Boolean)
+      .map((s, i) => `    ${i + 1}. ${s.title}${s.summary ? " — " + s.summary.slice(0, 130) : ""}`).join("\n");
+    return `[${l.id}] ${l.title}\n  Luận đề: ${l.thesis}\n  Mã liên quan: ${(l.tickers || []).join(", ") || "-"}\n  Tin:\n${items}`;
+  }).join("\n\n");
+
+  return `${weekend ? WEEKEND_NOTE + "\n" : ""}PHIÊN: ${sessionDate}
+BỐI CẢNH: ${marketBlock(market, weekend).slice(0, 900)}
+${signalBlock(signals)}
+
+CÁC MẠCH LIÊN KẾT TRONG NGÀY:
+${blocks}
+
+Chọn MỘT mạch quan trọng nhất và viết bài phân tích sâu, trả lời bốn câu: vì sao (bề nổi và gốc rễ), vì sao LÚC NÀY, nếu tới đây có X thì sao, nếu không thì sao.
+
+Trả về DUY NHẤT một object JSON:
+{
+  "link_id": "id mạch được chọn",
+  "title": "tiêu đề bài, tối đa 70 ký tự",
+  "context": "2-3 câu: chuyện gì đã xảy ra, theo trình tự, chỉ SỰ KIỆN có trong input",
+  "why_surface": "1-2 câu: lý do bề nổi các bên đưa ra, và thị trường phản ứng ban đầu ra sao",
+  "why_root": "3-5 câu: suy luận gốc rễ — động cơ các bên, ai được lợi, họ đứng ở đâu trong cục diện. Ghi rõ là giả thuyết.",
+  "why_now": "2-3 câu: vì sao lại vào thời điểm này — nối với lịch bầu cử, lịch chính sách, chu kỳ, sự kiện vừa xảy ra",
+  "evidence_for": ["bằng chứng ủng hộ suy luận, từ input"],
+  "evidence_against": ["bằng chứng hoặc cách giải thích khác đi ngược suy luận"],
+  "scenarios": [
+    { "name": "Nếu ... (một diễn biến cụ thể có thể xảy ra tới đây)", "effect": "2-3 câu: nhóm mã nào chịu tác động, qua cơ chế nào", "why": "1-2 câu: vì sao dẫn tới tác động đó" },
+    { "name": "Nếu không có ... / nếu ngược lại", "effect": "...", "why": "..." }
+  ],
+  "indicators": ["2-4 chỉ báo cụ thể, quan sát được, để biết kịch bản nào đang thắng"],
+  "confidence": 1-5,
+  "invalidate": "điều gì làm toàn bộ bài phân tích này sai"
+}
+Bắt buộc có ít nhất 2 kịch bản, trong đó một kịch bản là "nếu không / nếu ngược lại". Không bịa sự kiện không có trong input.`;
+}
 
 /* ---------------- Lượt 4: danh mục theo dõi, theo nhóm ngành ---------------- */
 
@@ -228,7 +248,7 @@ function fundLine(f) {
   return parts.join(", ");
 }
 
-function groupPrompt(group, tickers, market, links, sectorNews, weekend) {
+function groupPrompt(group, tickers, market, links, sectorNews, weekend, withGroup = true) {
   const core = market.filter(m => m.ok && m.g === "core")
     .map(m => `${m.label} ${m.changePct >= 0 ? "+" : ""}${m.changePct?.toFixed(2)}%`).join(" | ");
   const syms = new Set(tickers.map(t => t.sym));
@@ -254,7 +274,7 @@ CÁC MÃ TRONG NHÓM:
 ${blocks}
 
 Trả về DUY NHẤT một object JSON:
-{
+{${withGroup ? `
   "group": {
     "state": "1-2 câu: nhóm hôm nay ra sao, dựa vào biến động các mã",
     "why_objective": "2-3 câu: lý do KHÁCH QUAN — ngành, vĩ mô, chính sách, chu kỳ — đang đẩy cả nhóm theo hướng này. Phải dùng TIN NGÀNH ở trên nếu có: ví dụ quốc phòng chạy theo tin chiến tranh dù không có tin công ty.",
@@ -262,7 +282,7 @@ Trả về DUY NHẤT một object JSON:
     "winners_losers": "1-2 câu: trong bối cảnh này ai được lợi, ai mất — trong và ngoài nhóm",
     "risk": "1-2 câu: rủi ro chính của cả nhóm và ĐIỀU KIỆN KÍCH HOẠT cụ thể, quan sát được",
     "outlook": "2 câu: sau này có thể ra sao, theo hai hướng"
-  },
+  },` : ""}
   "tickers": [
     { "sym": "NVDA",
       "tone": "positive" | "negative" | "neutral" | "mixed",
@@ -318,7 +338,7 @@ function extractJson(text) {
   return JSON.parse(raw.slice(start, end + 1));
 }
 
-async function callModel(model, system, user, maxTokens) {
+async function callModel(model, system, user, maxTokens, jsonMode = true) {
   // Cắt max_tokens cho vừa hạn mức phút, chừa 1.500 token biên an toàn.
   const room = TPM - estTokens(system) - estTokens(user) - 1500;
   let budget = Math.max(800, Math.min(maxTokens, room));
@@ -330,7 +350,8 @@ async function callModel(model, system, user, maxTokens) {
       body: JSON.stringify({
         model,
         messages: [{ role: "system", content: system }, { role: "user", content: user }],
-        temperature: 0.3, max_tokens: budget, response_format: { type: "json_object" },
+        temperature: 0.3, max_tokens: budget,
+        ...(jsonMode ? { response_format: { type: "json_object" } } : {}),
       }),
       signal: AbortSignal.timeout(180000),
     });
@@ -345,7 +366,16 @@ async function callModel(model, system, user, maxTokens) {
       console.warn(`    413 — hạ ngân sách đầu ra xuống ${budget} rồi thử lại`);
       continue;
     }
-    if (!r.ok) throw new Error(`HTTP ${r.status} — ${(await r.text()).slice(0, 160)}`);
+    if (!r.ok) {
+      const body = await r.text();
+      // Groq đôi khi từ chối chính đầu ra của model ở chế độ json_object. Bỏ chế độ đó và
+      // tự bóc JSON thường vẫn lấy được kết quả, thay vì tụt xuống model yếu hơn.
+      if (r.status === 400 && jsonMode && /validate JSON/i.test(body)) {
+        console.warn("    400 JSON — thử lại không dùng chế độ json_object");
+        return callModel(model, system, user, budget, false);
+      }
+      throw new Error(`HTTP ${r.status} — ${body.slice(0, 160)}`);
+    }
     const j = await r.json();
     const text = j?.choices?.[0]?.message?.content;
     if (!text) throw new Error("phản hồi rỗng");
@@ -456,17 +486,34 @@ export async function editorialize({ market, stories, calendar = null, signals =
   }
   const storyRes = { out: storyOut.size ? { size: storyOut.size } : null, model: storyModel, errors: storyErrors };
   await sleep(GAP);
-  const linkRes = await callWithFallback("liên kết", LINK_SYSTEM, linkPrompt(stories, market, signals, watch, sessionDate, weekend), 3500);
+  const linkRes = await callWithFallback("liên kết", LINK_SYSTEM, linkPrompt(stories, market, signals, watch, sessionDate, weekend), 2500);
   const links = linkRes.out ? cleanLinks(linkRes.out.links, stories) : [];
 
+  // Bài phân tích sâu tách thành lượt riêng: gộp chung với lượt liên kết thì đầu ra bị
+  // cắt và cleanFeature loại bài, nên mục này hay biến mất.
+  let featRes = { out: null, model: null, errors: [] };
+  if (links.length) {
+    await sleep(GAP);
+    featRes = await callWithFallback("phân tích sâu", LINK_SYSTEM,
+      featurePrompt(links, stories, market, signals, sessionDate, weekend), 3500);
+  }
+
   // Lượt 4: mỗi nhóm ngành một lượt, tuần tự.
+  // Nhóm 7 mã × 7 trường vượt ngân sách đầu ra -> model cắt giữa chừng và bỏ sót mã.
+  // Chia lô tối đa 4 mã; lô đầu viết luôn phần phân tích cấp nhóm.
+  const GROUP_BATCH = Number(process.env.LLM_GROUP_BATCH || 4);
   const groupRes = [];
   for (const g of groups) {
     const members = watch.filter(w => w.grp === g.id);
     if (!members.length) continue;
-    await sleep(GAP);
-    const r = await callWithFallback(`danh mục · ${g.label}`, WATCH_SYSTEM, groupPrompt(g, members, market, links, groupNews[g.id], weekend), 3500);
-    groupRes.push({ g, r });
+    for (let i = 0; i < members.length; i += GROUP_BATCH) {
+      const chunk = members.slice(i, i + GROUP_BATCH);
+      const part = members.length > GROUP_BATCH ? ` ${i / GROUP_BATCH + 1}` : "";
+      await sleep(GAP);
+      const r = await callWithFallback(`danh mục · ${g.label}${part}`, WATCH_SYSTEM,
+        groupPrompt(g, chunk, market, links, groupNews[g.id], weekend, i === 0), 3500);
+      groupRes.push({ g, r, lead: i === 0 });
+    }
   }
 
   const errors = [...analysis.errors, ...storyRes.errors, ...linkRes.errors, ...groupRes.flatMap(x => x.r.errors)];
@@ -492,15 +539,30 @@ export async function editorialize({ market, stories, calendar = null, signals =
   const linkIds = new Set(links.map(t => t.id));
   const tickerOut = new Map();
   const watchGroups = [];
-  for (const { g, r } of groupRes) {
+  for (const { g, r, lead } of groupRes) {
     const ga = r.out?.group;
+    for (const t of (r.out?.tickers || [])) tickerOut.set(String(t.sym || "").toUpperCase(), t);
+    if (!lead) continue;
     watchGroups.push({
       id: g.id, label: g.label,
       state: ga ? str(ga.state) : null, whyObjective: ga ? str(ga.why_objective) : null,
       duration: ga ? str(ga.duration) : null, winnersLosers: ga ? str(ga.winners_losers) : null,
       risk: ga ? str(ga.risk) : null, outlook: ga ? str(ga.outlook) : null,
     });
-    for (const t of (r.out?.tickers || [])) tickerOut.set(String(t.sym || "").toUpperCase(), t);
+  }
+
+  // Mã nào model bỏ sót thì hỏi lại riêng, tối đa một vòng.
+  const missing = watch.filter(w => !tickerOut.has(w.sym));
+  if (missing.length) {
+    console.warn(`  ! ${missing.length} mã bị bỏ sót — hỏi lại: ${missing.map(w => w.sym).join(",")}`);
+    for (let i = 0; i < missing.length; i += GROUP_BATCH) {
+      const chunk = missing.slice(i, i + GROUP_BATCH);
+      const g = groups.find(x => x.id === chunk[0].grp) || groups[0];
+      await sleep(GAP);
+      const r = await callWithFallback(`bổ sung ${chunk.map(w => w.sym).join(",")}`, WATCH_SYSTEM,
+        groupPrompt(g, chunk, market, links, groupNews[g.id], weekend, false), 3000);
+      for (const t of (r.out?.tickers || [])) tickerOut.set(String(t.sym || "").toUpperCase(), t);
+    }
   }
   const watchOut = watch.map(w => {
     const n = tickerOut.get(w.sym);
@@ -559,7 +621,7 @@ export async function editorialize({ market, stories, calendar = null, signals =
     watch: watchOut,
     watchGroups,
     links,
-    feature: linkRes.out ? cleanFeature(linkRes.out.feature, links) : null,
+    feature: featRes.out ? cleanFeature(featRes.out.feature || featRes.out, links) : null,
     llm,
     llmError: errors.length ? errors.join(" | ").slice(0, 600) : null,
   };

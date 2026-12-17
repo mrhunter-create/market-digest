@@ -20,8 +20,11 @@ GitHub Actions (23:00 UTC, T2–T6)
         └─► public/data/YYYY-MM-DD.json  ──►  GitHub Pages
 ```
 
-**23:00 UTC hằng ngày = 07:00 sáng giờ Đài Bắc.** GitHub chạy trễ đều 1,5–2 tiếng nên bản
-tin thực tế lên **~08:30–09:00** — đúng lúc đọc. **Cuối tuần vẫn chạy**: tin không nghỉ,
+**23:00 UTC hằng ngày = 07:00 sáng giờ Đài Bắc**, kích hoạt bằng **Cloudflare Worker**
+(`trigger/`) chứ không phải cron của GitHub: cron GitHub trên gói miễn phí xếp hàng theo
+tải và tới tháng 12/2026 đã trễ **10–17 tiếng**, khiến bản tin buổi sáng lên vào chiều tối.
+Cron Cloudflare chạy đúng giờ, miễn phí, và chỉ làm một việc là gọi `workflow_dispatch` —
+toàn bộ tổng hợp vẫn chạy trên GitHub Actions. Hướng dẫn cài trong `trigger/README.md`. **Cuối tuần vẫn chạy**: tin không nghỉ,
 Bitcoin/Ether giao dịch 24/7, và hợp đồng tương lai mở lại 18:00 ET Chủ nhật — đúng
 23:00 UTC. Bản cuối tuần được gắn cờ `weekend`: giá cổ phiếu là giá chốt thứ Sáu (trang
 ghi rõ), prompt được báo để tập trung vào tin định hướng phiên thứ Hai và phản ứng của crypto. Cửa sổ nhìn là từ sáng hôm trước tới lúc chạy: phiên

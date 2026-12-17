@@ -91,7 +91,10 @@ function setCounts(d) {
 function renderHead(d) {
   $("#session").textContent = (d.weekend ? "Cuối tuần · " : "Phiên ") + fmtSession(d.sessionDate);
   const g = new Date(d.generatedAt);
-  $("#generated").textContent = `Tổng hợp ${dtf({ hour: "2-digit", minute: "2-digit", hour12: false }).format(g)} · ${dtf({ day: "2-digit", month: "2-digit", year: "numeric" }).format(g)} giờ Đài Bắc`;
+  const hm = x => dtf({ hour: "2-digit", minute: "2-digit", hour12: false }).format(x);
+  let line = `Tổng hợp ${hm(g)} · ${dtf({ day: "2-digit", month: "2-digit", year: "numeric" }).format(g)} giờ Đài Bắc`;
+  if (d.analysisFrom) line += ` · phân tích sâu từ bản ${hm(new Date(d.analysisFrom))}`;
+  $("#generated").textContent = line;
 }
 
 /* ── các khối ── */

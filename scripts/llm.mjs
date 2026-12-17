@@ -452,7 +452,7 @@ function cleanFeature(f, links) {
  * Trả về { verdict, chains, overlooked, stories, watch, links, feature, llm, llmError }.
  * Mọi lỗi đều được nuốt và ghi vào llmError — bản tin không bao giờ hỏng vì LLM.
  */
-export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false }) {
+export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false, skipDeep = false }) {
   const bare = { verdict: null, chains: [], overlooked: [], ahead: null, stories, watch, watchGroups: [], links: [], feature: null, llm: null, llmError: null };
   if (!KEY) return bare;
 
@@ -486,13 +486,15 @@ export async function editorialize({ market, stories, calendar = null, signals =
   }
   const storyRes = { out: storyOut.size ? { size: storyOut.size } : null, model: storyModel, errors: storyErrors };
   await sleep(GAP);
-  const linkRes = await callWithFallback("liên kết", LINK_SYSTEM, linkPrompt(stories, market, signals, watch, sessionDate, weekend), 2500);
+  const linkRes = skipDeep
+    ? { out: null, model: null, errors: [] }
+    : await callWithFallback("liên kết", LINK_SYSTEM, linkPrompt(stories, market, signals, watch, sessionDate, weekend), 2500);
   const links = linkRes.out ? cleanLinks(linkRes.out.links, stories) : [];
 
   // Bài phân tích sâu tách thành lượt riêng: gộp chung với lượt liên kết thì đầu ra bị
   // cắt và cleanFeature loại bài, nên mục này hay biến mất.
   let featRes = { out: null, model: null, errors: [] };
-  if (links.length) {
+  if (links.length && !skipDeep) {
     await sleep(GAP);
     featRes = await callWithFallback("phân tích sâu", LINK_SYSTEM,
       featurePrompt(links, stories, market, signals, sessionDate, weekend), 3500);
@@ -552,7 +554,9 @@ export async function editorialize({ market, stories, calendar = null, signals =
   }
 
   // Mã nào model bỏ sót thì hỏi lại riêng, tối đa một vòng.
-  const missing = watch.filter(w => !tickerOut.has(w.sym));
+  // Ở chế độ light không chạy lượt nhóm nào, nên không có gì để bổ sung —
+  // phần phân tích mã sẽ được build.mjs khâu lại từ lần full gần nhất.
+  const missing = groups.length ? watch.filter(w => !tickerOut.has(w.sym)) : [];
   if (missing.length) {
     console.warn(`  ! ${missing.length} mã bị bỏ sót — hỏi lại: ${missing.map(w => w.sym).join(",")}`);
     for (let i = 0; i < missing.length; i += GROUP_BATCH) {

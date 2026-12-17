@@ -26,6 +26,24 @@ tải và tới tháng 12/2026 đã trễ **10–17 tiếng**, khiến bản tin
 Cron Cloudflare chạy đúng giờ, miễn phí, và chỉ làm một việc là gọi `workflow_dispatch` —
 toàn bộ tổng hợp vẫn chạy trên GitHub Actions. Hướng dẫn cài trong `trigger/README.md`.
 
+### Hai phiên mỗi ngày
+
+| Giờ Đài Bắc | Giờ UTC | Chế độ | Nội dung |
+|---|---|---|---|
+| **07:00** | 23:00 | `full` | Tổng hợp trọn phiên Mỹ vừa đóng cửa — tin, 30 mã, phân tích sâu |
+| **20:00** | 12:00 | `light` | Tin mới trước giờ Mỹ mở cửa (07:00 New York) — làm mới tin, giá, nhận định |
+
+Bản `light` bỏ 13 lượt nặng nhất (phân tích 30 mã, mạch liên kết, bài phân tích sâu) và
+**dùng lại kết quả của lần `full` gần nhất**, có ghi mốc trên masthead: *"phân tích sâu từ
+bản 07:12"*. Giá và tin vẫn là của lần chạy đó.
+
+| | Lượt gọi | Token |
+|---|---|---|
+| `full` | 23 | ~57.000 |
+| `light` | 11 | ~24.000 |
+
+Hai phiên một ngày ≈ **81.000 / 200.000 token** (40% hạn mức miễn phí).
+
 **Cron GitHub vẫn giữ làm dự phòng.** Nếu Worker hỏng hoặc token hết hạn, lịch cũ của
 GitHub vẫn sinh được bản tin — muộn, nhưng còn hơn im lặng. Để hai lịch không đè nhau,
 `build.mjs` bỏ qua nếu bản tin gần nhất mới sinh dưới `FRESH_HOURS` giờ (mặc định 12):

@@ -2,7 +2,8 @@ name = "market-digest-trigger"
 main = "worker.js"
 compatibility_date = "2026-01-01"
 
-# 23:00 UTC hằng ngày = 07:00 sáng giờ Đài Bắc. Cron của Cloudflare chạy đúng giờ,
-# nên bản tin lên trong vòng vài phút thay vì trễ 10–17 tiếng như cron GitHub.
+# Hai phiên mỗi ngày. Cron Cloudflare chạy đúng giờ, không trễ như cron GitHub.
+#   23:00 UTC = 07:00 Đài Bắc -> full : tổng hợp trọn phiên Mỹ vừa đóng cửa
+#   12:00 UTC = 20:00 Đài Bắc -> light: tin mới trước giờ Mỹ mở cửa (07:00 New York)
 [triggers]
-crons = ["0 23 * * *"]
+crons = ["0 23 * * *", "0 12 * * *"]

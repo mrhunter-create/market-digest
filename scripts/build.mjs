@@ -33,8 +33,13 @@ async function main() {
   // hai để có dự phòng, nhưng nếu vừa sinh xong trong FRESH_HOURS giờ qua thì bỏ qua —
   // nếu không bản muộn sẽ đè bản buổi sáng, lại còn gán sai ngày phiên vì lúc đó phiên
   // Mỹ của ngày mới chưa đóng cửa. FORCE_BUILD=1 để chạy bất chấp.
+  // light = làm mới tin + giá + nhận định phiên, dùng lại phân tích sâu của lần full
+  // gần nhất. full = làm tất, tốn ~47k token nên chỉ chạy 1 lần/ngày.
+  const MODE = (process.env.MODE || "full").toLowerCase() === "light" ? "light" : "full";
+  console.log(`  chế độ: ${MODE}`);
+
   const FRESH_HOURS = Number(process.env.FRESH_HOURS || 12);
-  if (!process.env.FORCE_BUILD) {
+  if (MODE === "full" && !process.env.FORCE_BUILD) {
     const prev = await readJson(join(DATA, "latest.json"), null);
     const prevAt = prev?.generatedAt ? Date.parse(prev.generatedAt) : null;
     if (prevAt) {
@@ -84,7 +89,32 @@ async function main() {
     : "  (không có lịch)");
 
   console.log(llmEnabled() ? "• Biên tập bằng LLM…" : "• Không có LLM_API_KEY — giữ tiêu đề gốc");
-  const edited = await editorialize({ market, stories: news.stories, calendar, signals, watch, groups: WATCH_GROUPS, groupNews, sessionDate, weekend });
+  const prevFull = await readJson(join(DATA, "latest.json"), null);
+  const edited = await editorialize({
+    market, stories: news.stories, calendar, signals, watch,
+    groups: MODE === "light" ? [] : WATCH_GROUPS,      // light: bỏ 10 lượt phân tích nhóm
+    skipDeep: MODE === "light",                         // light: bỏ lượt liên kết + phân tích sâu
+    groupNews, sessionDate, weekend,
+  });
+
+  // Light: khâu vá phần nặng từ lần full gần nhất, kèm mốc thời gian để người đọc biết
+  // phân tích đó có từ bao giờ.
+  let analysisFrom = null;
+  if (MODE === "light" && prevFull) {
+    const src = prevFull.analysisFrom || prevFull.generatedAt;
+    analysisFrom = src;
+    edited.feature = prevFull.feature || null;
+    edited.links = prevFull.links || [];
+    edited.watchGroups = prevFull.watchGroups || [];
+    const prevBySym = new Map((prevFull.watch || []).map(w => [w.sym, w]));
+    edited.watch = edited.watch.map(w => {
+      const o = prevBySym.get(w.sym);
+      if (!o) return w;
+      // giá và tin là của lần chạy này; phần phân tích lấy lại của lần full
+      const { state, whySubjective, position, valuation, risk, outlook, changeView, tone, links } = o;
+      return { ...w, state, whySubjective, position, valuation, risk, outlook, changeView, tone, links };
+    });
+  }
 
   // Tin ra SAU giờ đóng cửa Mỹ (16:00 ET) chưa được phản ánh vào giá chốt phiên — đánh dấu để người đọc biết.
   const closeUtc = (() => {
@@ -99,6 +129,8 @@ async function main() {
     id: sessionDate,
     sessionDate,
     weekend,
+    mode: MODE,
+    analysisFrom,   // null khi chạy full; mốc của lần full khi chạy light
     generatedAt: now.toISOString(),
     verdict: edited.verdict,
     chains: edited.chains,

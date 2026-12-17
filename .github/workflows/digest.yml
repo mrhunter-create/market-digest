@@ -12,6 +12,11 @@ on:
         description: "Sinh lại dù bản tin gần nhất còn mới"
         type: boolean
         default: false
+      mode:
+        description: "full = tổng hợp đầy đủ; light = chỉ làm mới tin và giá"
+        type: choice
+        options: [full, light]
+        default: full
   push:                     # sửa code là deploy lại trang ngay, không đợi tới sáng
     branches: [main]
     paths-ignore: ["public/data/**", "README.md"]
@@ -44,6 +49,7 @@ jobs:
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL:    ${{ vars.LLM_MODEL }}
           FORCE_BUILD:  ${{ inputs.force && '1' || '' }}
+          MODE:         ${{ inputs.mode || 'full' }}
         run: node scripts/build.mjs
 
       - name: Lưu bản tin vào repo

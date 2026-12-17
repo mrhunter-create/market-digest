@@ -1,4 +1,4 @@
-import { writeFile, readFile, mkdir } from "node:fs/promises";
+import { writeFile, readFile, mkdir, readdir, rm } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { getMarket, getWatchQuotes } from "./market.mjs";
@@ -115,6 +115,16 @@ async function main() {
   await writeFile(join(DATA, `${sessionDate}.json`), JSON.stringify(digest, null, 2));
   await writeFile(join(DATA, "latest.json"), JSON.stringify(digest, null, 2));
 
+  // Dọn bản tin quá cũ: trình duyệt chỉ tải đúng file của phiên đang xem nên kho cũ
+  // không làm trang chậm, nhưng giữ 30 bản là đủ để xem lại mà repo không phình mãi.
+  const KEEP_DAYS = Number(process.env.KEEP_DAYS || 30);
+  try {
+    const files = (await readdir(DATA)).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
+    const drop = files.slice(0, Math.max(0, files.length - KEEP_DAYS));
+    for (const f of drop) await rm(join(DATA, f), { force: true });
+    if (drop.length) console.log(`  dọn ${drop.length} bản tin cũ, giữ lại ${files.length - drop.length}`);
+  } catch (e) { console.warn(`  ! dọn bản cũ: ${e.message}`); }
+
   // index.json: danh sách lưu trữ cho bộ chọn ngày ở frontend.
   const index = await readJson(join(DATA, "index.json"), []);
   const entry = {
@@ -123,9 +133,11 @@ async function main() {
     headline: edited.stories[0]?.titleVi || edited.stories[0]?.title || null,
     count: edited.stories.length,
   };
+  const alive = new Set((await readdir(DATA)).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
+    .map(f => f.replace(".json", "")));
   const next = [entry, ...index.filter(e => e.id !== sessionDate)]
-    .sort((a, b) => b.id.localeCompare(a.id))
-    .slice(0, 400);
+    .filter(e => alive.has(e.id))
+    .sort((a, b) => b.id.localeCompare(a.id));
   await writeFile(join(DATA, "index.json"), JSON.stringify(next, null, 2));
 
   console.log(`✓ Đã ghi public/data/${sessionDate}.json (+ latest.json, index.json)`);

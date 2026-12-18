@@ -61,10 +61,23 @@ jobs:
           git add -A public/data
           if git diff --staged --quiet; then
             echo "Không có thay đổi."
-          else
-            git commit -m "bản tin $(date -u +%Y-%m-%d)"
-            git push
+            exit 0
           fi
+          git commit -m "bản tin $(date -u +%Y-%m-%d)"
+          # Nhánh có thể đã tiến lên trong lúc tổng hợp (commit code chẳng hạn).
+          # Trước đây push thẳng -> bị từ chối -> mất trắng bản tin vừa tổng hợp
+          # dù bước tổng hợp đã chạy thành công. Nay rebase rồi thử lại.
+          for i in 1 2 3 4 5; do
+            if git push; then
+              echo "Đã lưu bản tin (lần thử $i)."
+              exit 0
+            fi
+            echo "Đẩy hỏng — rebase rồi thử lại ($i/5)…"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || exit 1
+            sleep $((i * 3))
+          done
+          echo "::error::Không đẩy được bản tin sau 5 lần thử."
+          exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

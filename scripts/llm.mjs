@@ -719,12 +719,12 @@ export async function editorialize({ market, stories, calendar = null, signals =
       evidence: strs(c?.evidence, 4), invalidate: str(c?.invalidate) }))
     .filter(c => c.signal && c.steps.length >= 2 && c.evidence.length).slice(0, 3);
 
-  // Tiêu đề tin ngành chưa đi qua lượt dịch nào nên trang Danh mục toàn tiếng Anh.
-  const sectorTitles = [...new Set(Object.values(groupNews || {}).flat().map(c => c.title).filter(Boolean))];
-  const { out: sectorVi, errors: headErrors } = await translateHeadlines(sectorTitles);
-  errors.push(...headErrors);
+  // Lượt dịch tiêu đề tin ngành đã bỏ: thay bằng nguồn tiếng Trung phồn thể đọc thẳng
+  // (鉅亨網, 中央社, Google News zh-TW). Dịch máy vừa tốn token — hạn mức ngày của Groq
+  // là nút thắt khiến bản tin 18/12 treo 6 tiếng — vừa kém chính xác hơn tin viết sẵn
+  // bằng thứ tiếng người đọc dùng. Tiêu đề nguồn tiếng Anh nay để nguyên.
   const groupNewsVi = Object.fromEntries(Object.entries(groupNews || {}).map(([k, v]) =>
-    [k, v.map(c => ({ ...c, titleVi: sectorVi.get(c.title) || null }))]));
+    [k, v.map(c => ({ ...c, titleVi: null }))]));
 
   const llm = storyRes.model || analysis.model || linkRes.model || featRes.model || groupRes[0]?.r.model;
   return {

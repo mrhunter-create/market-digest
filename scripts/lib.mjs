@@ -70,12 +70,18 @@ function stem(w) {
 }
 
 export function tokens(s) {
-  return new Set(
+  const out = new Set(
     s.toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/)
       .filter(w => w.length > 2 && !STOP.has(w))
       .map(stem)
       .filter(w => w.length > 2)
   );
+  // Chữ Hán không có dấu cách, nên bộ tách theo khoảng trắng ở trên trả về TẬP RỖNG và
+  // jaccard luôn bằng 0: hai bản sao y hệt của cùng một bài không bao giờ gom được cụm.
+  // Dùng bigram ký tự — cách rẻ và chuẩn mực cho tiếng Trung/Nhật.
+  for (const run of s.match(/[\u4e00-\u9fff\u3400-\u4dbf]{2,}/g) || [])
+    for (let i = 0; i + 2 <= run.length; i++) out.add(run.slice(i, i + 2));
+  return out;
 }
 
 export function jaccard(a, b) {

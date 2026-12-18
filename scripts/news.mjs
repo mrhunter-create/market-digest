@@ -4,6 +4,7 @@ import { FEEDS, KEYWORDS, CATEGORIES, BLOCK_TITLE, BLOCK_URL, BLOCK_SOURCE } fro
 const WINDOW_HOURS = 30;   // đủ phủ trọn một phiên Mỹ kể cả tin sau giờ đóng cửa
 const MAX_STORIES  = 28;   // giữ digest gọn — đây là bản tin, không phải kho tin
 const MAX_PER_CATEGORY = 7;
+const MAX_PER_SOURCE = 6;   // 鉅亨網 đăng vài trăm bài/ngày và chiếm 20/28 suất nếu thả nổi
 
 async function pullFeed(feed) {
   try {
@@ -119,6 +120,7 @@ export async function getNews(now = new Date()) {
       summary,
       date: lead.date,
       source: lead.source,
+      sourceId: lead.sourceId,
       sources,
       category: categorize(text),
       keywords: hits,
@@ -139,13 +141,35 @@ export async function getNews(now = new Date()) {
 
   relevant.sort((a, b) => b.score - a.score);
 
-  // Trần theo nhóm: không để một chủ đề (thường là Big Tech) nuốt hết bản tin.
+  // Suất dành riêng cho NGUỒN SƠ CẤP (Fed, Fed phát biểu, SEC — trọng số >= 9).
+  // Thông cáo gốc của cơ quan nhà nước là thứ các báo khác thuật lại; mất nó thì phần
+  // phân tích chỉ còn tin hạng hai. Sau khi thêm nguồn tiếng Trung, trần theo nhóm bị
+  // các bài điểm cao hơn ăn sạch 7 suất "fed" và đẩy chính thông cáo của Fed (27 điểm)
+  // ra ngoài — đo được 0/28. Các suất này miễn trừ khỏi trần nhóm.
+  // Nhận diện theo sourceId, KHÔNG theo leadWeight: trường đó bị lược mất ở bước sau
+  // nên bộ lọc dựa vào nó khớp 0 tin.
+  const OFFICIAL = new Set(["fed", "fed-speech", "sec", "gn-treas"]);
+  const RESERVE = 4;
   const perCat = new Map();
   const picked = [];
+  const taken = new Set();
+  for (const c of relevant.filter(c => OFFICIAL.has(c.sourceId)).slice(0, RESERVE)) {
+    picked.push(c);
+    taken.add(c);
+  }
+
+  // Trần theo nhóm: không để một chủ đề (thường là Big Tech) nuốt hết bản tin.
+  // Trần theo NGUỒN: một toà soạn đăng nhiều không có nghĩa là đáng chiếm cả bản tin.
+  // Không có trần này thì 鉅亨網 lấy 20/28 suất và CNBC, TVBS, 中央社 gần như biến mất.
+  const perSrc = new Map();
   for (const c of relevant) {
+    if (taken.has(c)) continue;
     const n = perCat.get(c.category) || 0;
     if (n >= MAX_PER_CATEGORY) continue;
+    const m = perSrc.get(c.sourceId) || 0;
+    if (m >= MAX_PER_SOURCE) continue;
     perCat.set(c.category, n + 1);
+    perSrc.set(c.sourceId, m + 1);
     picked.push(c);
     if (picked.length >= MAX_STORIES) break;
   }

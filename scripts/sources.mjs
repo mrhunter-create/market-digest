@@ -30,6 +30,23 @@ export const FEEDS = [
   { id: "gn-ft",      name: "Financial Times", weight: 5,  url: "https://news.google.com/rss/search?q=when:1d+site:ft.com&hl=en-US&gl=US&ceid=US:en" },
   { id: "gn-barrons", name: "Barron's",        weight: 4,  url: "https://news.google.com/rss/search?q=when:1d+site:barrons.com&hl=en-US&gl=US&ceid=US:en" },
   { id: "gn-treas",   name: "US Treasury",     weight: 8,  url: "https://news.google.com/rss/search?q=when:1d+site:home.treasury.gov&hl=en-US&gl=US&ceid=US:en" },
+
+  // --- Nguồn tiếng Trung phồn thể (Đài Loan) -----------------------------------
+  // Người đọc ở Đài Bắc đọc chữ Hán tốt hơn tiếng Anh, và tin sẵn tiếng Trung thì
+  // không phải qua máy dịch — vừa đúng chữ hơn, vừa đỡ token LLM (hạn mức ngày của
+  // Groq đang là nút thắt). Chỉ lấy phồn thể; nguồn giản thể (PANews) bỏ qua theo ý
+  // người dùng. BlockBeats và 富途牛牛 không dùng được: BlockBeats chặn truy cập tự
+  // động (403 / tên miền API đã chết), moomoo không mở RSS công khai.
+  { id: "cnyes-wd",   name: "鉅亨網 國際股市", weight: 6, url: "https://news.cnyes.com/rss/v1/news/category/wd_stock" },
+  { id: "cnyes-top",  name: "鉅亨網 頭條",     weight: 5, url: "https://news.cnyes.com/rss/v1/news/category/headline" },
+  { id: "cna-fin",    name: "中央社 財經",     weight: 5, url: "https://feeds.feedburner.com/rsscna/finance" },
+  { id: "gn-us",      name: "美股 (Google News)",   weight: 4, url: "https://news.google.com/rss/search?q=%E7%BE%8E%E8%82%A1&hl=zh-TW&gl=TW&ceid=TW:zh-Hant" },
+  { id: "gn-fed",     name: "聯準會 (Google News)", weight: 5, url: "https://news.google.com/rss/search?q=%E8%81%AF%E6%BA%96%E6%9C%83&hl=zh-TW&gl=TW&ceid=TW:zh-Hant" },
+  { id: "gn-btc",     name: "比特幣 (Google News)", weight: 4, url: "https://news.google.com/rss/search?q=%E6%AF%94%E7%89%B9%E5%B9%A3&hl=zh-TW&gl=TW&ceid=TW:zh-Hant" },
+  // TVBS không có RSS riêng (trang không khai báo feed nào), nên đi vòng qua Google News
+  // lọc theo site. Lọc "美股" cho tin thị trường Mỹ; lọc "財經" ra toàn ETF nội địa Đài Loan.
+  { id: "gn-tvbs",    name: "TVBS 美股",           weight: 4, url: "https://news.google.com/rss/search?q=site:news.tvbs.com.tw+%E7%BE%8E%E8%82%A1&hl=zh-TW&gl=TW&ceid=TW:zh-Hant" },
+  { id: "gn-chip",    name: "半導體 (Google News)", weight: 4, url: "https://news.google.com/rss/search?q=%E5%8D%8A%E5%B0%8E%E9%AB%94+%E8%BC%9D%E9%81%94&hl=zh-TW&gl=TW&ceid=TW:zh-Hant" },
 ];
 
 // group quyết định mã nằm ở khối nào trên trang.
@@ -105,6 +122,17 @@ export const TICKER_GROUPS = [
 
 // Từ khoá chấm điểm mức ảnh hưởng tới thị trường Mỹ.
 export const KEYWORDS = [
+  // Từ khoá tiếng Trung phồn thể, cùng thang điểm với tiếng Anh. Thiếu khối này thì tin
+  // tiếng Trung vào được rổ nhưng gần như không bao giờ được chọn: phép thử cho thấy
+  // 332/865 cụm có chữ Hán mà chỉ 2/28 tin được đăng.
+  [12, ["聯準會", "聯邦準備", "美聯儲", "利率決議", "降息", "升息", "鮑爾", "基點", "貨幣政策", "縮表"]],
+  [10, ["消費者物價", "通膨", "通脹", "核心PCE", "非農", "就業報告", "失業率", "生產者物價", "零售銷售"]],
+  [9,  ["關稅", "貿易戰", "政府關門", "債務上限", "信用評等", "衰退", "殖利率曲線", "公債殖利率", "出口管制", "制裁"]],
+  [7,  ["財報", "財測", "上修財測", "下修財測", "獲利預警", "營收", "季報", "法說會"]],
+  [6,  ["輝達", "蘋果", "微軟", "亞馬遜", "特斯拉", "台積電", "博通", "半導體", "晶片", "人工智慧", "資料中心", "記憶體"]],
+  [6,  ["油價", "原油", "減產", "供應鏈", "中東", "地緣政治", "黃金", "比特幣", "加密貨幣", "以太坊"]],
+  [4,  ["美股", "聯邦基金", "央行", "債券殖利率", "鷹派", "鴿派", "十年期"]],
+  [3,  ["標普", "納斯達克", "道瓊", "費半", "華爾街", "拋售", "反彈", "美元指數", "期貨", "投資人"]],
   [12, ["fomc", "federal reserve", "interest rate decision", "rate cut", "rate hike", "jerome powell", "basis point", "fed chair", "fed official", "monetary policy"]],
   [10, ["cpi", "inflation data", "core pce", "pce price", "nonfarm payroll", "jobs report", "unemployment rate", "gdp report", "ppi"]],
   [9,  ["tariff", "trade war", "government shutdown", "debt ceiling", "credit rating", "recession", "yield curve", "treasury yield"]],
@@ -116,16 +144,25 @@ export const KEYWORDS = [
 ];
 
 export const CATEGORIES = [
-  { id: "fed",     label: "Fed & Vĩ mô",           match: ["fomc","federal reserve","powell","rate cut","rate hike","cpi","inflation","pce","payroll","jobs report","unemployment","gdp","ppi","treasury yield","yield curve","recession","basis point","fed","fomc minutes","rate decision"] },
-  { id: "policy",  label: "Chính sách & Địa chính trị", match: ["tariff","trade war","shutdown","debt ceiling","sanction","white house","congress","regulation","antitrust","election","war","middle east","ukraine","taiwan"] },
-  { id: "earnings",label: "Doanh nghiệp & Earnings", match: ["earnings","guidance","results","revenue","profit","ipo","merger","acquisition","buyback","dividend","ceo"] },
-  { id: "tech",    label: "Big Tech & AI",          match: ["nvidia","apple","microsoft","amazon","tesla","meta","alphabet","google","broadcom","semiconductor","chip","ai ","artificial intelligence","openai","data center"] },
-  { id: "commod",  label: "Hàng hoá & Tiền tệ",     match: ["oil","crude","opec","gold","copper","dollar index","currency","bitcoin","crypto","ether","natural gas"] },
+  { id: "fed",     label: "Fed & Vĩ mô",           match: ["聯準會","美聯儲","降息","升息","鮑爾","通膨","通脹","非農","失業率","利率決議","公債殖利率","fomc","federal reserve","powell","rate cut","rate hike","cpi","inflation","pce","payroll","jobs report","unemployment","gdp","ppi","treasury yield","yield curve","recession","basis point","fed","fomc minutes","rate decision"] },
+  { id: "policy",  label: "Chính sách & Địa chính trị", match: ["關稅","貿易戰","制裁","出口管制","白宮","國會","反壟斷","地緣政治","tariff","trade war","shutdown","debt ceiling","sanction","white house","congress","regulation","antitrust","election","war","middle east","ukraine","taiwan"] },
+  { id: "earnings",label: "Doanh nghiệp & Earnings", match: ["財報","財測","營收","獲利","併購","股利","庫藏股","earnings","guidance","results","revenue","profit","ipo","merger","acquisition","buyback","dividend","ceo"] },
+  { id: "tech",    label: "Big Tech & AI",          match: ["輝達","台積電","半導體","晶片","人工智慧","資料中心","微軟","蘋果","特斯拉","nvidia","apple","microsoft","amazon","tesla","meta","alphabet","google","broadcom","semiconductor","chip","ai ","artificial intelligence","openai","data center"] },
+  { id: "commod",  label: "Hàng hoá & Tiền tệ",     match: ["油價","原油","黃金","比特幣","加密貨幣","以太坊","美元指數","oil","crude","opec","gold","copper","dollar index","currency","bitcoin","crypto","ether","natural gas"] },
   { id: "markets", label: "Thị trường chung",       match: [] },
 ];
 
 // Loại thẳng: nội dung không liên quan thị trường lọt vào các feed tổng hợp.
 export const BLOCK_TITLE = [
+  // Rác của nguồn tiếng Trung: 鉅亨網 tự sinh hàng trăm bài "báo giá" không nội dung,
+  // 中央社 trộn kết quả xổ số vào mục tài chính.
+  "盤中速報", "盤後速報", "興櫃速報", "法人買賣超", "個股速報",
+  "今彩539", "大樂透", "威力彩", "雙贏彩", "三星彩", "四星彩", "頭獎",
+  "企業生日快樂",
+  // Bản tin thị trường Đài Loan nội địa — không phải chứng khoán Mỹ. Chặn theo cụm từ
+  // cụ thể, KHÔNG chặn riêng "台股": tiêu đề kiểu "輝達暫時過關激勵台美股齊揚" vẫn đáng giữ.
+  "台股盤後", "台股盤前", "台股盤中", "台股收盤", "台股開盤", "三大法人", "外資買超",
+  "外資賣超", "集中市場", "櫃買指數", "興櫃", "融資餘額", "期權盤後", "台指期",
   // Không phải tin thị trường
   "review", "podcast", "print edition", "recipe", "obituary", "crossword",
   "what to watch", "best deals", "gift guide", "horoscope", "photos of the",

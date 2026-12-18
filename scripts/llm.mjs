@@ -26,6 +26,19 @@ export const llmEnabled = () => !!KEY;
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+// --- Chặn treo ---------------------------------------------------------------
+// Gói miễn phí Groq có hai hạn mức: token/PHÚT (chờ ~65s là qua) và token/NGÀY
+// (chờ bao lâu cũng vô ích). Trước đây code coi hai thứ như nhau: khi hết hạn mức
+// NGÀY, mỗi lần gọi ngốn 4 model × 3 lần thử × 65s = 13 phút, nhân với ~24 lần gọi
+// thành hơn 5 tiếng treo. Nay phát hiện hạn mức ngày thì dừng hẳn, và toàn bộ phần
+// LLM có một hạn chót chung để không bao giờ treo quá lâu.
+const MAX_WAIT_MS = Number(process.env.LLM_MAX_WAIT_MS || 150000);
+const LLM_BUDGET_MS = Number(process.env.LLM_BUDGET_MS || 25 * 60 * 1000);
+const LLM_START = Date.now();
+let quotaDead = null;   // lý do, khi hạn mức ngày đã cạn
+const llmLeft = () => LLM_BUDGET_MS - (Date.now() - LLM_START);
+
+
 // Groq gói miễn phí: 8.000 token/PHÚT, và max_tokens (đầu ra dự trữ) ĐƯỢC TÍNH VÀO hạn
 // mức đó cùng với đầu vào. Lượt dịch cũ xin 24.000 token đầu ra nên bị 413 ngay khi gửi,
 // bất kể prompt dài bao nhiêu. Giữ (đầu vào ước tính + max_tokens) <= ~6.500 cho an toàn.
@@ -129,7 +142,7 @@ ${RULES}`;
 function storyPrompt(market, stories) {
   const core = market.filter(m => m.ok && m.g === "core")
     .map(m => `${m.label} ${m.changePct >= 0 ? "+" : ""}${m.changePct?.toFixed(2)}%`).join(" | ");
-  const list = stories.map((s, i) => `[${i}] (${s.sources.join(", ")}) ${s.title}\n${(s.summary || "").slice(0, 240)}`).join("\n\n");
+  const list = stories.map((s, i) => `[${i}] (${(s.sources || []).join(", ")}) ${s.title}\n${(s.summary || "").slice(0, 240)}`).join("\n\n");
   return `BỐI CẢNH PHIÊN: ${core || "(không có)"}
 
 TIN CẦN BIÊN TẬP:
@@ -435,7 +448,16 @@ async function callModel(model, system, user, maxTokens, jsonMode = true) {
       signal: AbortSignal.timeout(180000),
     });
     if (r.status === 429) {
+      const body = await r.text().catch(() => "");
       const wait = Number(r.headers.get("retry-after")) * 1000 || 65000;
+      // "tokens per day" / TPD, hoặc một khoảng chờ dài bất thường = hết hạn mức ngày.
+      if (/per day|\bTPD\b/i.test(body) || wait > MAX_WAIT_MS) {
+        quotaDead = /per day|\bTPD\b/i.test(body)
+          ? "hết hạn mức token/ngày của Groq"
+          : `Groq yêu cầu chờ ${Math.round(wait / 1000)}s — coi như hết hạn mức ngày`;
+        throw new Error(quotaDead);
+      }
+      if (wait > llmLeft()) throw new Error("hết thời gian dành cho LLM");
       console.warn(`    429 — chờ ${Math.round(wait / 1000)}s rồi thử lại`);
       await sleep(wait);
       continue;
@@ -465,7 +487,10 @@ async function callModel(model, system, user, maxTokens, jsonMode = true) {
 
 async function callWithFallback(tag, system, user, maxTokens) {
   const errors = [];
+  if (quotaDead) return { out: null, model: null, errors: [`${tag}: bỏ qua — ${quotaDead}`] };
+  if (llmLeft() <= 0) return { out: null, model: null, errors: [`${tag}: bỏ qua — hết thời gian dành cho LLM`] };
   for (const model of MODELS) {
+    if (quotaDead) { errors.push(`${tag}: dừng — ${quotaDead}`); break; }
     try {
       const out = await callModel(model, system, user, maxTokens);
       console.log(`  ${tag} · ${model}: ok`);

@@ -165,7 +165,7 @@ async function main() {
                  swing: add(movers.swing), volume: add(movers.volume), extended: add(movers.extended) };
       console.log(`  ${why.size}/${movers.picked.length} điểm nóng có phân tích`);
     }
-    if (mErr.length) edited.llmError = [edited.llmError, ...mErr].filter(Boolean).join(" | ").slice(0, 600);
+    if (mErr.length) edited.llmError = [edited.llmError, ...mErr].filter(Boolean).join(" | ").slice(0, 3000);
   }
 
   // Tin ra SAU giờ đóng cửa Mỹ (16:00 ET) chưa được phản ánh vào giá chốt phiên — đánh dấu để người đọc biết.
@@ -209,6 +209,7 @@ async function main() {
       relevant: news.relevant,
       published: edited.stories.length,
       llm: edited.llm,
+      mode: MODE,
       llmError: edited.llmError || null,
       marketOk: okCount,
     },

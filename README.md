@@ -45,16 +45,19 @@ bản 07:12"*. Giá và tin vẫn là của lần chạy đó.
 Hai phiên một ngày ≈ **81.000 / 200.000 token** (40% hạn mức miễn phí).
 
 **Cron GitHub vẫn giữ làm dự phòng.** Nếu Worker hỏng hoặc token hết hạn, lịch cũ của
-GitHub vẫn sinh được bản tin — muộn, nhưng còn hơn im lặng. Để hai lịch không đè nhau,
-`build.mjs` bỏ qua nếu bản tin gần nhất mới sinh dưới `FRESH_HOURS` giờ (mặc định 12):
+GitHub vẫn sinh được bản tin — muộn, nhưng còn hơn im lặng. Để nó không đè bản buổi sáng,
+ngưỡng `FRESH_HOURS` (mặc định 20) **chỉ áp cho cron dự phòng** (`github.event_name ==
+"schedule"`):
 
-| Tình huống | Kết quả |
-|---|---|
-| Cloudflare chạy 07:00 | sinh bản tin |
-| Cron GitHub chạy 18:00 (trễ) | thấy bản mới 11 giờ trước → **bỏ qua** |
-| Cloudflare hỏng, không chạy | cron GitHub thấy bản cũ 24h+ → **sinh bản tin** |
+| Nguồn gọi | Ngưỡng áp dụng? | Kết quả |
+|---|---|---|
+| Cloudflare (`workflow_dispatch`) | không | **luôn chạy** |
+| Bấm tay từ tab Actions | không | **luôn chạy** |
+| Cron GitHub (`schedule`) | có | bỏ qua nếu bản gần nhất < 20h; chạy nếu Cloudflare đã chết |
 
-Chạy tay từ tab Actions thì tick **force** để sinh lại bất chấp (`FORCE_BUILD=1`).
+⚠️ Trước đây ngưỡng này áp cho **mọi** lần chạy full. Hậu quả thật: một lần chạy thử lúc
+17:33 UTC đã chặn luôn bản tin 23:00 UTC (07:00 sáng Đài Bắc) hôm sau — Cloudflare gọi
+đúng giờ, workflow báo success, nhưng không sinh gì cả và trang đứng im cả ngày.
 
 Điều này cũng giữ mức tiêu thụ ở một lần chạy/ngày: khoảng **47.000 token** trên hạn mức
 miễn phí 200.000 token/ngày của Groq (~23%), thay vì gấp đôi nếu cả hai lịch cùng sinh. **Cuối tuần vẫn chạy**: tin không nghỉ,

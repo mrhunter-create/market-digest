@@ -38,15 +38,20 @@ async function main() {
   const MODE = (process.env.MODE || "full").toLowerCase() === "light" ? "light" : "full";
   console.log(`  chế độ: ${MODE}`);
 
-  const FRESH_HOURS = Number(process.env.FRESH_HOURS || 12);
-  if (MODE === "full" && !process.env.FORCE_BUILD) {
+  // Ngưỡng này CHỈ dành cho cron dự phòng của GitHub (event `schedule`), vốn trễ
+  // 10-17 tiếng và sẽ đè bản buổi sáng. Lần chạy do Cloudflare hoặc do người bấm
+  // (workflow_dispatch) luôn được chạy — trước đây áp cho tất cả, nên một lần chạy
+  // thử buổi chiều đã chặn luôn bản tin 07:00 sáng hôm sau.
+  const FRESH_HOURS = Number(process.env.FRESH_HOURS || 20);
+  const isBackupCron = process.env.GH_EVENT === "schedule";
+  if (isBackupCron && !process.env.FORCE_BUILD) {
     const prev = await readJson(join(DATA, "latest.json"), null);
     const prevAt = prev?.generatedAt ? Date.parse(prev.generatedAt) : null;
     if (prevAt) {
       const hours = (now.getTime() - prevAt) / 3600e3;
       if (hours < FRESH_HOURS) {
-        console.log(`⏭  Bản tin gần nhất mới ${hours.toFixed(1)} giờ trước (ngưỡng ${FRESH_HOURS}h) — bỏ qua lần này.`);
-        console.log("   Đặt FORCE_BUILD=1 nếu muốn sinh lại bất chấp.");
+        console.log(`⏭  Cron dự phòng: bản tin gần nhất mới ${hours.toFixed(1)} giờ trước (ngưỡng ${FRESH_HOURS}h) — bỏ qua.`);
+        console.log("   Cloudflare đang chạy bình thường nên không cần sinh lại.");
         return;
       }
     }

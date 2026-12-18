@@ -50,6 +50,7 @@ jobs:
           LLM_MODEL:    ${{ vars.LLM_MODEL }}
           FORCE_BUILD:  ${{ inputs.force && '1' || '' }}
           MODE:         ${{ inputs.mode || 'full' }}
+          GH_EVENT:     ${{ github.event_name }}
         run: node scripts/build.mjs
 
       - name: Lưu bản tin vào repo

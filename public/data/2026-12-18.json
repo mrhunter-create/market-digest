@@ -1,0 +1,4332 @@
+{
+  "id": "2026-12-18",
+  "sessionDate": "2026-12-18",
+  "weekend": false,
+  "mode": "full",
+  "analysisFrom": null,
+  "generatedAt": "2026-12-18T06:40:44.201Z",
+  "verdict": null,
+  "chains": [],
+  "overlooked": [],
+  "links": [],
+  "feature": null,
+  "ahead": null,
+  "watchGroups": [],
+  "watchGroupDefs": [
+    {
+      "id": "semi",
+      "label": "Bán dẫn & hạ tầng AI"
+    },
+    {
+      "id": "bigtech",
+      "label": "Big Tech & phần mềm"
+    },
+    {
+      "id": "finance",
+      "label": "Tài chính"
+    },
+    {
+      "id": "defense",
+      "label": "Quốc phòng & vũ trụ"
+    },
+    {
+      "id": "consumer",
+      "label": "Tiêu dùng & xe điện"
+    },
+    {
+      "id": "index",
+      "label": "Chỉ số & năng lượng"
+    }
+  ],
+  "groupNews": {
+    "semi": [
+      {
+        "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+        "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+        "source": "CNBC",
+        "date": "2026-12-17T21:15:30.000Z"
+      },
+      {
+        "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+        "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+        "source": "CNBC Tech",
+        "date": "2026-12-17T18:54:19.000Z"
+      },
+      {
+        "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
+        "source": "Barron's",
+        "date": "2026-12-17T22:07:00.000Z"
+      },
+      {
+        "title": "Lutnick Blames Fellow Trump Cabinet Members in Nvidia Scandal",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU54Ums4S1BYRTliczNLQUxIMXE3TktwemJBRG1ZNkdIbkx4ZnZjendPU1JOVEVCMDgtdjZORXFweWI1aHBFd2tUVWNVUmtLU055dmhjcjl5cXFmaXBjUHJXdVl0UUR0Sm9fOXMzWnBsVDFlQjBQdW8xaDl4ZV9TdjZCYnJDd05BTUxhN0NpMUNRbWo1bHN0TmJWS0s5amlKRFZiMmRiY0tvcG5pXzREeFFoNUZZUEhmWm5LN0RNNFYweEl0bnZN?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-17T23:28:51.000Z"
+      },
+      {
+        "title": "Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
+        "source": "Barron's",
+        "date": "2026-12-17T19:29:00.000Z"
+      },
+      {
+        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+        "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "source": "CNBC",
+        "date": "2026-12-17T23:21:06.000Z"
+      }
+    ],
+    "bigtech": [
+      {
+        "title": "Indian Shares Modestly Lower In Early Trade",
+        "link": "https://www.nasdaq.com/articles/indian-shares-modestly-lower-early-trade-2",
+        "source": "Nasdaq",
+        "date": "2026-12-18T04:18:05.000Z"
+      },
+      {
+        "title": "Epstein Victims Sue DOJ After Congress Overrides Trump Veto",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEZ4dVB1QmJNblVvelNaczZ5TVF6RzIwbjhFeXBlWFRBUVdlS2FoTnJfRlpVRW5NODBGTUZ4eW9KbGRURnc4Ym9LZEM0bUdZaFBoN2JiVWhuSFhpRWdyN3pTdS16cGtfWExITkZvWW1nSmE0RTdJdmpVNTVUMldiZE80TWgyZjhYUktMLUJ4a3U4dVgzcE5yQkVtTW02SkFwalhOOHFFeG5uQkgxZE5V?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-17T22:08:47.000Z"
+      },
+      {
+        "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5",
+        "source": "Barron's",
+        "date": "2026-12-17T21:22:00.000Z"
+      },
+      {
+        "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+        "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+        "source": "CNBC Tech",
+        "date": "2026-12-17T19:53:03.000Z"
+      },
+      {
+        "title": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVVjS0s5a3o5cVpSZzhTbjJxU1FCUmdDVGZHQU4tdkpXcGt4c0tIWUZ5UVo1OTB4N0RCMHc1VlRxUlJjb3g4TjByRzFYeVd1c1VkcGFwNk0tMFlCY0F4em1PN2c0VFNwanVBRjFTTlZqbjhxbThpek9VUkpOSE13NnA0VS1UUGhBNFFyN3lHeGFqV2pmNDdSaWJtVDR0V1BlOEN0LVBEbVg4bDR4RGxjNHJvOA?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-18T00:45:00.000Z"
+      },
+      {
+        "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-17T19:07:53.000Z"
+      }
+    ],
+    "finance": [
+      {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+        "source": "Federal Reserve",
+        "date": "2026-12-17T20:30:00.000Z"
+      },
+      {
+        "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T10:22:58.000Z"
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+        "source": "Federal Reserve",
+        "date": "2026-12-17T16:00:00.000Z"
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+        "source": "Federal Reserve",
+        "date": "2026-12-17T16:00:00.000Z"
+      },
+      {
+        "title": "Indian Shares Modestly Lower In Early Trade",
+        "link": "https://www.nasdaq.com/articles/indian-shares-modestly-lower-early-trade-2",
+        "source": "Nasdaq",
+        "date": "2026-12-18T04:18:05.000Z"
+      },
+      {
+        "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T22:16:06.000Z"
+      }
+    ],
+    "defense": [
+      {
+        "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
+        "link": "https://www.nasdaq.com/articles/wars-fed-hikes-and-3-negative-jobs-reports-couldnt-stop-sp-500-earnings-estimates-rising",
+        "source": "Nasdaq",
+        "date": "2026-12-18T04:50:02.000Z"
+      },
+      {
+        "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
+        "source": "Barron's",
+        "date": "2026-12-17T22:07:00.000Z"
+      },
+      {
+        "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+        "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+        "source": "CNBC",
+        "date": "2026-12-17T21:40:31.000Z"
+      },
+      {
+        "title": "China signals extension of US trade war truce",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
+        "source": "Financial Times",
+        "date": "2026-12-17T10:04:44.000Z"
+      },
+      {
+        "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T10:28:29.000Z"
+      },
+      {
+        "title": "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3JCNXl2SjFJSE5KaGZVWVFsZ0xsRmdFc3pJYmJPdERTSXdEaWJsUF8xQTcyajJkSi1lb1EtdGxwVkNpaU9IRWRUd2FUbl9YY0lpdW9QU0ZybkVGSU85X1RzOU9jN052M1B6SUlnRGJOZUZ0dE51VFgxWHhPUmlwcG1LZEZQcHlCejdKSnVtaVU0XzA1b3RxSktqaXFjMW53N18xMl9lNzdtU1E1RFpFYlpIRQ?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-17T12:00:25.000Z"
+      }
+    ],
+    "consumer": [
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "date": "2026-12-17T15:09:51.000Z"
+      },
+      {
+        "title": "Fed officials united on inflation fight, but keeping rate view cards close",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T17:56:45.000Z"
+      },
+      {
+        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+        "source": "CNBC Markets",
+        "date": "2026-12-17T19:40:59.000Z"
+      },
+      {
+        "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T17:12:52.000Z"
+      },
+      {
+        "title": "WTO panel to examine additional US tariffs on Brazilian goods",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU96QjBKcGsxMm9IN0RheGMzUS1lUHV2dHkyRUdpS1dvNnhXQ2J0aDRMUHdJZjhHNVU0ZWV4bV95c2xZUUNkMTVHYW5jZ2M5RU1LSmFmN1VNczFfbGpET0Z6V2FQTU1YeDJQZHljejZWbktZRVJYOFgwNjFwM3JXVHBXQ2ZrNHcxSTVseFNxLW5hTzBDTzVUcmZYRXk1TC04Q0FIMVBmZFlxdw?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T17:17:24.000Z"
+      },
+      {
+        "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+        "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+        "source": "CNBC",
+        "date": "2026-12-18T06:00:02.000Z"
+      }
+    ],
+    "index": [
+      {
+        "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T10:22:58.000Z"
+      },
+      {
+        "title": "Indian Shares Modestly Lower In Early Trade",
+        "link": "https://www.nasdaq.com/articles/indian-shares-modestly-lower-early-trade-2",
+        "source": "Nasdaq",
+        "date": "2026-12-18T04:18:05.000Z"
+      },
+      {
+        "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T22:16:06.000Z"
+      },
+      {
+        "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
+        "link": "https://www.nasdaq.com/articles/wars-fed-hikes-and-3-negative-jobs-reports-couldnt-stop-sp-500-earnings-estimates-rising",
+        "source": "Nasdaq",
+        "date": "2026-12-18T04:50:02.000Z"
+      },
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "date": "2026-12-17T15:09:51.000Z"
+      },
+      {
+        "title": "Fed officials united on inflation fight, but keeping rate view cards close",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-17T17:56:45.000Z"
+      }
+    ]
+  },
+  "calendar": null,
+  "market": [
+    {
+      "g": "core",
+      "label": "S&P 500",
+      "kind": "index",
+      "symbol": ".SPX",
+      "price": 7196.6,
+      "prev": 6974.08,
+      "change": 222.52000000000044,
+      "changePct": 3.190671744516846,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 7844.52,
+        "yrHiDate": "10/06/26",
+        "yrLo": 6316.91,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -8.25952384594596,
+        "fromLoPct": 13.92595430360731
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Nasdaq",
+      "kind": "index",
+      "symbol": ".IXIC",
+      "price": 24420.175,
+      "prev": 23448.499,
+      "change": 971.6759999999995,
+      "changePct": 4.143872919115204,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 27722.75,
+        "yrHiDate": "10/06/26",
+        "yrLo": 20690.25,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -11.912869394270052,
+        "fromLoPct": 18.027452544072688
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Dow Jones",
+      "kind": "index",
+      "symbol": ".DJI",
+      "price": 48973.79,
+      "prev": 47916.42,
+      "change": 1057.3700000000026,
+      "changePct": 2.2066965770815155,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 54744.33,
+        "yrHiDate": "08/05/26",
+        "yrLo": 45057.28,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -10.540890718728315,
+        "fromLoPct": 8.69229123462402
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Russell 2000",
+      "kind": "index",
+      "symbol": ".RUT",
+      "price": 2667.863,
+      "prev": 2606.7709999999997,
+      "change": 61.0920000000001,
+      "changePct": 2.3435890609493546,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 3069.71,
+        "yrHiDate": "08/14/26",
+        "yrLo": 2404.99,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -13.09071540959896,
+        "fromLoPct": 10.93031571856848
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "VIX",
+      "kind": "level",
+      "symbol": ".VIX",
+      "price": 20.38,
+      "prev": 23.77,
+      "change": -3.3900000000000006,
+      "changePct": -14.261674379469921,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 40.03,
+        "yrHiDate": "11/20/2026",
+        "yrLo": 13.38,
+        "yrLoDate": "12/24/25",
+        "fromHiPct": -49.08818386210342,
+        "fromLoPct": 52.316890881913295
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Lợi suất 10 năm",
+      "kind": "yield",
+      "symbol": "US10Y",
+      "price": 4.979,
+      "prev": 4.971,
+      "change": 0.008000000000000007,
+      "changePct": 0.16093341380004036,
+      "asOf": "2026-12-18T01:40:28.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5.37,
+        "yrHiDate": "10/07/26",
+        "yrLo": 3.93,
+        "yrLoDate": "03/02/26",
+        "fromHiPct": -7.281191806331472,
+        "fromLoPct": 26.69211195928753
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Chỉ số USD",
+      "kind": "level",
+      "symbol": ".DXY",
+      "price": 105.89,
+      "prev": 106.045,
+      "change": -0.15500000000000114,
+      "changePct": -0.14616436418501685,
+      "asOf": "2026-12-18T01:40:44.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 106.65,
+        "yrHiDate": "12/16/26",
+        "yrLo": 95.55,
+        "yrLoDate": "01/27/26",
+        "fromHiPct": -0.7126113455227426,
+        "fromLoPct": 10.821559392987968
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Dầu WTI",
+      "kind": "usd",
+      "symbol": "@CL.1",
+      "price": 81.23,
+      "prev": 81.51,
+      "change": -0.28000000000000114,
+      "changePct": -0.34351613298981853,
+      "asOf": "2026-12-18T01:18:59.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 119.48,
+        "yrHiDate": "03/09/26",
+        "yrLo": 55.2,
+        "yrLoDate": "12/17/25",
+        "fromHiPct": -32.01372614663542,
+        "fromLoPct": 47.155797101449274
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Vàng",
+      "kind": "usd",
+      "symbol": "@GC.1",
+      "price": 3689.9,
+      "prev": 3734.6,
+      "change": -44.69999999999982,
+      "changePct": -1.1969153322979655,
+      "asOf": "2026-12-18T01:30:41.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5586.2,
+        "yrHiDate": "01/29/26",
+        "yrLo": 3425.2,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -33.946153019941995,
+        "fromLoPct": 7.728015882284255
+      },
+      "ok": true
+    },
+    {
+      "g": "core",
+      "label": "Bitcoin",
+      "kind": "usd",
+      "symbol": "BTC.CM=",
+      "price": 44766.54,
+      "prev": 46047.04,
+      "change": -1280.5,
+      "changePct": -2.7808519288101907,
+      "asOf": "2026-12-18T01:40:41.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 97915.9,
+        "yrHiDate": "01/14/26",
+        "yrLo": 40906.74,
+        "yrLoDate": "12/05/26",
+        "fromHiPct": -54.280622452533244,
+        "fromLoPct": 9.435608899658108
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "S&P 500 tương lai",
+      "kind": "index",
+      "symbol": "@SP.1",
+      "price": 7228.5,
+      "prev": 7260.75,
+      "change": -32.25,
+      "changePct": -0.44416899080673483,
+      "asOf": "2026-12-18T01:30:41.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 7897.5,
+        "yrHiDate": "10/06/26",
+        "yrLo": 6353.25,
+        "yrLoDate": "03/31/26",
+        "fromHiPct": -8.471035137701804,
+        "fromLoPct": 13.776413646558847
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "Nasdaq 100 tương lai",
+      "kind": "index",
+      "symbol": "@ND.1",
+      "price": 27407.25,
+      "prev": 27668,
+      "change": -260.75,
+      "changePct": -0.9424244614717364,
+      "asOf": "2026-12-18T01:30:42.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 31616.5,
+        "yrHiDate": "10/06/26",
+        "yrLo": 22961.5,
+        "yrLoDate": "03/31/26",
+        "fromHiPct": -13.313459744120951,
+        "fromLoPct": 19.361757724887312
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "Dow tương lai",
+      "kind": "index",
+      "symbol": "@DJ.1",
+      "price": 49310,
+      "prev": 49366,
+      "change": -56,
+      "changePct": -0.11343839889802697,
+      "asOf": "2026-12-18T01:30:28.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 54884,
+        "yrHiDate": "08/05/26",
+        "yrLo": 45052,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -10.155965308650973,
+        "fromLoPct": 9.45130071916896
+      },
+      "ok": true
+    },
+    {
+      "g": "fut",
+      "label": "VIX tương lai",
+      "kind": "level",
+      "symbol": "@VX.1",
+      "price": 21.65,
+      "prev": 20.7277,
+      "change": 0.9222999999999999,
+      "changePct": 4.449601258219677,
+      "asOf": "2026-12-18T01:30:00.091-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 21.7,
+        "yrHiDate": "12/18/26",
+        "yrLo": 0,
+        "yrLoDate": null,
+        "fromHiPct": -0.2304147465437821,
+        "fromLoPct": null
+      },
+      "ok": true
+    },
+    {
+      "g": "rates",
+      "label": "Lợi suất 2 năm",
+      "kind": "yield",
+      "symbol": "US2Y",
+      "price": 4.798,
+      "prev": 4.791,
+      "change": 0.006999999999999673,
+      "changePct": 0.14610728449174853,
+      "asOf": "2026-12-18T01:39:44.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5.03,
+        "yrHiDate": "11/03/26",
+        "yrLo": 3.37,
+        "yrLoDate": "03/02/26",
+        "fromHiPct": -4.612326043737578,
+        "fromLoPct": 42.373887240356076
+      },
+      "ok": true
+    },
+    {
+      "g": "rates",
+      "label": "Lợi suất 30 năm",
+      "kind": "yield",
+      "symbol": "US30Y",
+      "price": 5.37,
+      "prev": 5.364,
+      "change": 0.006000000000000227,
+      "changePct": 0.11185682326622348,
+      "asOf": "2026-12-18T01:40:25.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 5.73,
+        "yrHiDate": "10/08/26",
+        "yrLo": 4.6,
+        "yrLoDate": "03/02/26",
+        "fromHiPct": -6.28272251308901,
+        "fromLoPct": 16.73913043478262
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Nvidia",
+      "kind": "usd",
+      "symbol": "NVDA",
+      "price": 137.77,
+      "prev": 123.28000000000002,
+      "change": 14.489999999999995,
+      "changePct": 11.753731343283578,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 14.8,
+        "fpe": 9.54,
+        "eps": 9.31,
+        "feps": 14.44,
+        "revenueTtm": 361807000000,
+        "marketCap": 3306000000000,
+        "divYield": 0.73,
+        "beta": 2.43,
+        "volRatio": 0.0158,
+        "yrHi": 243.37,
+        "yrHiDate": "10/06/26",
+        "yrLo": 118.25,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -43.390721946008135,
+        "fromLoPct": 16.50739957716703
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Apple",
+      "kind": "usd",
+      "symbol": "AAPL",
+      "price": 328.73,
+      "prev": 326.57,
+      "change": 2.160000000000025,
+      "changePct": 0.6614202161864302,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 36.63,
+        "fpe": 35.31,
+        "eps": 8.97,
+        "feps": 9.31,
+        "revenueTtm": 478834000000,
+        "marketCap": 4777000000000,
+        "divYield": 0.33,
+        "beta": 1.08,
+        "volRatio": 0.0017,
+        "yrHi": 360.83,
+        "yrHiDate": "11/13/26",
+        "yrLo": 243.42,
+        "yrLoDate": "01/20/26",
+        "fromHiPct": -8.896156084582758,
+        "fromLoPct": 35.04642182236466
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Microsoft",
+      "kind": "usd",
+      "symbol": "MSFT",
+      "price": 439.2,
+      "prev": 422.28999999999996,
+      "change": 16.910000000000025,
+      "changePct": 4.004357195292341,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 22.94,
+        "fpe": 21.16,
+        "eps": 19.15,
+        "feps": 20.76,
+        "revenueTtm": 346445000000,
+        "marketCap": 3262000000000,
+        "divYield": 0.89,
+        "beta": 1.1,
+        "volRatio": 0.0019,
+        "yrHi": 559.15,
+        "yrHiDate": "11/04/26",
+        "yrLo": 349.2,
+        "yrLoDate": "06/25/26",
+        "fromHiPct": -21.452204238576407,
+        "fromLoPct": 25.773195876288664
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Alphabet",
+      "kind": "usd",
+      "symbol": "GOOGL",
+      "price": 279.92,
+      "prev": 266,
+      "change": 13.920000000000016,
+      "changePct": 5.233082706766924,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 14.61,
+        "fpe": 20.39,
+        "eps": 19.15,
+        "feps": 13.73,
+        "revenueTtm": 471098000000,
+        "marketCap": 3353000000000,
+        "divYield": 0.31,
+        "beta": 1.23,
+        "volRatio": 0.007,
+        "yrHi": 408.61,
+        "yrHiDate": "05/18/26",
+        "yrLo": 259,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -31.494579183084113,
+        "fromLoPct": 8.077220077220083
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Amazon",
+      "kind": "usd",
+      "symbol": "AMZN",
+      "price": 259.43,
+      "prev": 250.29000000000002,
+      "change": 9.139999999999986,
+      "changePct": 3.6517639538135707,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 20.97,
+        "fpe": 26.27,
+        "eps": 12.37,
+        "feps": 9.88,
+        "revenueTtm": 797455000000,
+        "marketCap": 2805000000000,
+        "divYield": null,
+        "beta": 1.47,
+        "volRatio": 0.0019,
+        "yrHi": 287.2,
+        "yrHiDate": "08/03/26",
+        "yrLo": 196,
+        "yrLoDate": "02/17/26",
+        "fromHiPct": -9.669220055710301,
+        "fromLoPct": 32.36224489795919
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Meta",
+      "kind": "usd",
+      "symbol": "META",
+      "price": 703.8,
+      "prev": 677.91,
+      "change": 25.889999999999986,
+      "changePct": 3.8190910297827125,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 27.64,
+        "fpe": 22.18,
+        "eps": 25.46,
+        "feps": 31.74,
+        "revenueTtm": 241606000000,
+        "marketCap": 1827000000000,
+        "divYield": 0.3,
+        "beta": 1.21,
+        "volRatio": 0.0027,
+        "yrHi": 779.82,
+        "yrHiDate": "09/24/26",
+        "yrLo": 520.26,
+        "yrLoDate": "03/27/26",
+        "fromHiPct": -9.74840347772564,
+        "fromLoPct": 35.27851458885941
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Tesla",
+      "kind": "usd",
+      "symbol": "TSLA",
+      "price": 376.03,
+      "prev": 363.55999999999995,
+      "change": 12.470000000000027,
+      "changePct": 3.429970293761698,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 451.96,
+        "fpe": 207.98,
+        "eps": 0.83,
+        "feps": 1.81,
+        "revenueTtm": 103909000000,
+        "marketCap": 1486000000000,
+        "divYield": null,
+        "beta": 1.78,
+        "volRatio": 0.0034,
+        "yrHi": 498.83,
+        "yrHiDate": "12/22/25",
+        "yrLo": 297.38,
+        "yrLoDate": "07/29/26",
+        "fromHiPct": -24.617605196159015,
+        "fromLoPct": 26.447642746654104
+      },
+      "ok": true
+    },
+    {
+      "g": "mega",
+      "label": "Broadcom",
+      "kind": "usd",
+      "symbol": "AVGO",
+      "price": 389.05,
+      "prev": 360.68,
+      "change": 28.370000000000005,
+      "changePct": 7.865698125762449,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 41.78,
+        "fpe": 19.75,
+        "eps": 9.31,
+        "feps": 19.7,
+        "revenueTtm": 106531000000,
+        "marketCap": 1857000000000,
+        "divYield": 0.74,
+        "beta": 1.39,
+        "volRatio": 0.0028,
+        "yrHi": 495,
+        "yrHiDate": "06/03/26",
+        "yrLo": 278,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -21.4040404040404,
+        "fromLoPct": 39.94604316546763
+      },
+      "ok": true
+    },
+    {
+      "g": "sector",
+      "label": "Công nghệ",
+      "kind": "usd",
+      "symbol": "XLK",
+      "price": 165.48,
+      "prev": 156.54,
+      "change": 8.939999999999998,
+      "changePct": 5.7110003832886145,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 50141000000,
+        "divYield": 0.5,
+        "beta": 1.06,
+        "volRatio": 0.0012,
+        "yrHi": 203.25,
+        "yrHiDate": "10/06/26",
+        "yrLo": 126.68,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -18.583025830258308,
+        "fromLoPct": 30.62835491000946
+      },
+      "ok": true
+    },
+    {
+      "g": "sector",
+      "label": "Tài chính",
+      "kind": "usd",
+      "symbol": "XLF",
+      "price": 54.25,
+      "prev": 53.17,
+      "change": 1.0799999999999983,
+      "changePct": 2.0312206131277004,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 39361000000,
+        "divYield": 1.52,
+        "beta": 1.16,
+        "volRatio": 0.0002,
+        "yrHi": 60.04,
+        "yrHiDate": "11/05/26",
+        "yrLo": 47.67,
+        "yrLoDate": "03/27/26",
+        "fromHiPct": -9.6435709526982,
+        "fromLoPct": 13.803230543318644
+      },
+      "ok": true
+    },
+    {
+      "g": "sector",
+      "label": "Năng lượng",
+      "kind": "usd",
+      "symbol": "XLE",
+      "price": 58.69,
+      "prev": 57.19,
+      "change": 1.5,
+      "changePct": 2.6228361601678616,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 16628000000,
+        "divYield": 2.6,
+        "beta": 1.64,
+        "volRatio": 0.001,
+        "yrHi": 70.15,
+        "yrHiDate": "10/30/26",
+        "yrLo": 43.98,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -16.33642195295796,
+        "fromLoPct": 33.447021373351525
+      },
+      "ok": true
+    },
+    {
+      "g": "sector",
+      "label": "Y tế",
+      "kind": "usd",
+      "symbol": "XLV",
+      "price": 177.8,
+      "prev": 176.34,
+      "change": 1.460000000000008,
+      "changePct": 0.8279460133832415,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 40239000000,
+        "divYield": 1.43,
+        "beta": 0.8,
+        "volRatio": 0.0008,
+        "yrHi": 192.32,
+        "yrHiDate": "11/05/26",
+        "yrLo": 141.97,
+        "yrLoDate": "04/29/26",
+        "fromHiPct": -7.549916805324449,
+        "fromLoPct": 25.23772628020005
+      },
+      "ok": true
+    },
+    {
+      "g": "sector",
+      "label": "Tiêu dùng",
+      "kind": "usd",
+      "symbol": "XLY",
+      "price": 115.36,
+      "prev": 113.33,
+      "change": 2.030000000000001,
+      "changePct": 1.7912291537986422,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 12350000000,
+        "divYield": 0.81,
+        "beta": 1.17,
+        "volRatio": 0.0001,
+        "yrHi": 125.01,
+        "yrHiDate": "01/12/26",
+        "yrLo": 105.19,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -7.719382449404052,
+        "fromLoPct": 9.668219412491684
+      },
+      "ok": true
+    },
+    {
+      "g": "sector",
+      "label": "Công nghiệp",
+      "kind": "usd",
+      "symbol": "XLI",
+      "price": 163.64,
+      "prev": 160.11999999999998,
+      "change": 3.5200000000000102,
+      "changePct": 2.1983512365725772,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 23740000000,
+        "divYield": 1.15,
+        "beta": 1.18,
+        "volRatio": null,
+        "yrHi": 188.19,
+        "yrHiDate": "08/05/26",
+        "yrLo": 154.06,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -13.045326531696697,
+        "fromLoPct": 6.218356484486554
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "Nikkei 225",
+      "kind": "index",
+      "symbol": ".N225",
+      "price": 60384.88,
+      "prev": 59765.96,
+      "change": 618.9199999999983,
+      "changePct": 1.035572757469299,
+      "asOf": "2026-12-18T15:25:40.000+0900",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 72831.73,
+        "yrHiDate": "06/22/26",
+        "yrLo": 48643.78,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -17.08987277935043,
+        "fromLoPct": 24.136898900537744
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "Hang Seng",
+      "kind": "index",
+      "symbol": ".HSI",
+      "price": 22013.36,
+      "prev": 21872.67,
+      "change": 140.69000000000233,
+      "changePct": 0.6432227981311945,
+      "asOf": "2026-12-18T14:25:42.000+0800",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 28056.1,
+        "yrHiDate": "01/29/26",
+        "yrLo": 21714.37,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -21.53806124158382,
+        "fromLoPct": 1.3769222869463935
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "Đài Loan",
+      "kind": "index",
+      "symbol": ".TWII",
+      "price": 38437.38,
+      "prev": 38267.23,
+      "change": 170.14999999999418,
+      "changePct": 0.4446363115386041,
+      "asOf": "2026-12-18T13:33:15.000+0800",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 49968.92,
+        "yrHiDate": "10/06/26",
+        "yrLo": 27350.77,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -23.07742492733483,
+        "fromLoPct": 40.53490998608082
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "KOSPI",
+      "kind": "index",
+      "symbol": ".KS11",
+      "price": 5130.4,
+      "prev": 5153.66,
+      "change": -23.26000000000022,
+      "changePct": -0.4513297345963882,
+      "asOf": "2026-12-18T15:20:40.000+0900",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 9385.59,
+        "yrHiDate": "06/19/26",
+        "yrLo": 3997.05,
+        "yrLoDate": "12/19/25",
+        "fromHiPct": -45.337480115794534,
+        "fromLoPct": 28.354661562902628
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "DAX",
+      "kind": "index",
+      "symbol": ".GDAXI",
+      "price": 25175.51,
+      "prev": 25175.51,
+      "change": 0,
+      "changePct": 0,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 27001.67,
+        "yrHiDate": "11/12/26",
+        "yrLo": 21863.81,
+        "yrLoDate": "03/23/26",
+        "fromHiPct": -6.763137242992748,
+        "fromLoPct": 15.146948313217123
+      },
+      "ok": true
+    },
+    {
+      "g": "world",
+      "label": "FTSE 100",
+      "kind": "index",
+      "symbol": ".FTSE",
+      "price": 10596.25,
+      "prev": 10496.61,
+      "change": 99.63999999999942,
+      "changePct": 0.9492588559544407,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 11025.61,
+        "yrHiDate": "12/08/26",
+        "yrLo": 9670.46,
+        "yrLoDate": "03/23/26",
+        "fromHiPct": -3.8942063069526363,
+        "fromLoPct": 9.573381204203326
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Trái phiếu lợi suất cao",
+      "kind": "usd",
+      "symbol": "HYG",
+      "price": 76.26,
+      "prev": 76.08,
+      "change": 0.18000000000000682,
+      "changePct": 0.2365930599369175,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 28102000000,
+        "divYield": 6.18,
+        "beta": 0.4,
+        "volRatio": null,
+        "yrHi": 81.24,
+        "yrHiDate": "01/22/26",
+        "yrLo": 75.88,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -6.129985228951243,
+        "fromLoPct": 0.5007907221929491
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Trái phiếu hạng đầu tư",
+      "kind": "usd",
+      "symbol": "LQD",
+      "price": 103.45,
+      "prev": 103.65,
+      "change": -0.20000000000000284,
+      "changePct": -0.19295706705258353,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 42963000000,
+        "divYield": 4.9,
+        "beta": 0.18,
+        "volRatio": null,
+        "yrHi": 111.93,
+        "yrHiDate": "02/27/26",
+        "yrLo": 101.2,
+        "yrLoDate": "10/01/26",
+        "fromHiPct": -7.576163673724652,
+        "fromLoPct": 2.2233201581027666
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Kho bạc dài hạn",
+      "kind": "usd",
+      "symbol": "TLT",
+      "price": 80.25,
+      "prev": 81.64,
+      "change": -1.3900000000000006,
+      "changePct": -1.7025967662910344,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 9189000000,
+        "divYield": 4.86,
+        "beta": -0.32,
+        "volRatio": 0.0114,
+        "yrHi": 90.86,
+        "yrHiDate": "02/27/26",
+        "yrLo": 76.43,
+        "yrLoDate": "10/07/26",
+        "fromHiPct": -11.677305745102355,
+        "fromLoPct": 4.998037419861301
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Bán dẫn",
+      "kind": "usd",
+      "symbol": "SOXX",
+      "price": 148.78,
+      "prev": 136.84,
+      "change": 11.939999999999998,
+      "changePct": 8.725518854136215,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 1748000000,
+        "divYield": 0.32,
+        "beta": 1.24,
+        "volRatio": 0.0158,
+        "yrHi": 218.65,
+        "yrHiDate": "06/22/26",
+        "yrLo": 96.94,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -31.955179510633435,
+        "fromLoPct": 53.47637714049929
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Điện nước",
+      "kind": "usd",
+      "symbol": "XLU",
+      "price": 42.72,
+      "prev": 41.96,
+      "change": 0.759999999999998,
+      "changePct": 1.811248808388937,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 8560000000.000001,
+        "divYield": 2.84,
+        "beta": 0.36,
+        "volRatio": null,
+        "yrHi": 47.8,
+        "yrHiDate": "02/27/26",
+        "yrLo": 39.03,
+        "yrLoDate": "09/29/26",
+        "fromHiPct": -10.627615062761503,
+        "fromLoPct": 9.454265949269788
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Tiêu dùng thiết yếu",
+      "kind": "usd",
+      "symbol": "XLP",
+      "price": 88.02,
+      "prev": 87.72,
+      "change": 0.29999999999999716,
+      "changePct": 0.34199726402188463,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 19124000000,
+        "divYield": 2.5,
+        "beta": 0.58,
+        "volRatio": 0.0016,
+        "yrHi": 93.75,
+        "yrHiDate": "12/04/26",
+        "yrLo": 76.51,
+        "yrLoDate": "01/08/26",
+        "fromHiPct": -6.1120000000000045,
+        "fromLoPct": 15.04378512612729
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Cổ phiếu nhỏ",
+      "kind": "usd",
+      "symbol": "IWM",
+      "price": 264.92,
+      "prev": 258.54,
+      "change": 6.3799999999999955,
+      "changePct": 2.467703256749437,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 69475000000,
+        "divYield": 1.03,
+        "beta": 1.25,
+        "volRatio": 0.0006,
+        "yrHi": 305.18,
+        "yrHiDate": "08/14/26",
+        "yrLo": 238.69,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -13.192214430827706,
+        "fromLoPct": 10.989149105534384
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "Trung Quốc",
+      "kind": "usd",
+      "symbol": "FXI",
+      "price": 30.43,
+      "prev": 30.23,
+      "change": 0.1999999999999993,
+      "changePct": 0.6615944426066798,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 2405000000,
+        "divYield": 2.23,
+        "beta": 0.85,
+        "volRatio": 0.0038,
+        "yrHi": 41.17,
+        "yrHiDate": "01/29/26",
+        "yrLo": 30.17,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -26.086956521739136,
+        "fromLoPct": 0.8617832283725488
+      },
+      "ok": true
+    },
+    {
+      "g": "signal",
+      "label": "VIX 9 ngày",
+      "kind": "level",
+      "symbol": ".VIX9D",
+      "price": 19.48,
+      "prev": 23.25,
+      "change": -3.7699999999999996,
+      "changePct": -16.21505376344086,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 46.21,
+        "yrHiDate": "11/20/26",
+        "yrLo": 8.99,
+        "yrLoDate": "12/24/25",
+        "fromHiPct": -57.844622376109065,
+        "fromLoPct": 116.68520578420467
+      },
+      "ok": true
+    },
+    {
+      "g": "commod",
+      "label": "Ether",
+      "kind": "usd",
+      "symbol": "ETH.CM=",
+      "price": 1427.45,
+      "prev": 1489.15,
+      "change": -61.700000000000045,
+      "changePct": -4.143303226672937,
+      "asOf": "2026-12-18T01:40:41.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 3399.87,
+        "yrHiDate": "01/14/26",
+        "yrLo": 1245.55,
+        "yrLoDate": "12/05/26",
+        "fromHiPct": -58.01457114536732,
+        "fromLoPct": 14.603990205130271
+      },
+      "ok": true
+    },
+    {
+      "g": "commod",
+      "label": "Khí đốt",
+      "kind": "usd",
+      "symbol": "@NG.1",
+      "price": 3.6,
+      "prev": 3.607,
+      "change": -0.007000000000000117,
+      "changePct": -0.19406709176601378,
+      "asOf": "2026-12-18T01:30:09.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 7.83,
+        "yrHiDate": "01/28/26",
+        "yrLo": 0,
+        "yrLoDate": "04/28/26",
+        "fromHiPct": -54.02298850574713,
+        "fromLoPct": null
+      },
+      "ok": true
+    },
+    {
+      "g": "commod",
+      "label": "Đồng",
+      "kind": "usd",
+      "symbol": "@HG.1",
+      "price": 5.4535,
+      "prev": 5.481,
+      "change": -0.027499999999999858,
+      "changePct": -0.5017332603539475,
+      "asOf": "2026-12-18T01:30:00.000-0500",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": null,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 6.93,
+        "yrHiDate": "09/22/26",
+        "yrLo": 5.22,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -21.305916305916302,
+        "fromLoPct": 4.473180076628358
+      },
+      "ok": true
+    }
+  ],
+  "signals": [
+    {
+      "id": "curve",
+      "label": "Đường cong 2–10 năm",
+      "value": "+18 bp",
+      "delta": "+0 bp",
+      "dir": "flat",
+      "state": "phẳng",
+      "tone": "watch",
+      "note": "Chênh lệch 18bp, gần như không đổi so với phiên trước.",
+      "inputs": "10 năm 4.979% − 2 năm 4.798%"
+    },
+    {
+      "id": "vixterm",
+      "label": "Cấu trúc biến động",
+      "value": "-0.90",
+      "delta": null,
+      "dir": "down",
+      "state": "trung tính",
+      "tone": "watch",
+      "note": "Không có dấu hiệu phòng hộ dồn vào ngắn hạn.",
+      "inputs": "VIX 9 ngày 19.48 − VIX 20.38"
+    },
+    {
+      "id": "defensive",
+      "label": "Phòng thủ vs thị trường",
+      "value": "-2.11 đpt",
+      "delta": null,
+      "dir": "down",
+      "state": "chấp nhận rủi ro",
+      "tone": "calm",
+      "note": "Nhóm phòng thủ tụt lại — nhà đầu tư vẫn ưu tiên tài sản rủi ro.",
+      "inputs": "(Điện nước 1.81% + Thiết yếu 0.34%) / 2 − S&P 500 3.19%"
+    },
+    {
+      "id": "semis",
+      "label": "Bán dẫn vs S&P 500",
+      "value": "+5.53 đpt",
+      "delta": null,
+      "dir": "up",
+      "state": "dẫn dắt",
+      "tone": "calm",
+      "note": "Bán dẫn vượt chỉ số chung — kỳ vọng chu kỳ và chi tiêu AI còn được giữ.",
+      "inputs": "SOXX − S&P 500"
+    },
+    {
+      "id": "breadth",
+      "label": "Cổ phiếu nhỏ vs S&P 500",
+      "value": "-0.72 đpt",
+      "delta": null,
+      "dir": "down",
+      "state": "hẹp",
+      "tone": "alert",
+      "note": "Cổ phiếu nhỏ tụt lại đáng kể — đà thị trường phụ thuộc vào một nhóm hẹp.",
+      "inputs": "Cổ phiếu nhỏ − S&P 500"
+    },
+    {
+      "id": "credit",
+      "label": "Tín dụng rủi ro cao vs hạng đầu tư",
+      "value": "+0.43 đpt",
+      "delta": null,
+      "dir": "up",
+      "state": "thuận lợi",
+      "tone": "calm",
+      "note": "Trái phiếu rủi ro cao vượt hạng đầu tư — khẩu vị rủi ro tín dụng còn tốt.",
+      "inputs": "HYG − LQD"
+    }
+  ],
+  "tickerGroups": [
+    {
+      "id": "fut",
+      "label": "Hợp đồng tương lai",
+      "sortByChange": false
+    },
+    {
+      "id": "mega",
+      "label": "Cổ phiếu vốn hoá lớn",
+      "sortByChange": true
+    },
+    {
+      "id": "sector",
+      "label": "Nhóm ngành",
+      "sortByChange": true
+    },
+    {
+      "id": "world",
+      "label": "Thị trường thế giới",
+      "sortByChange": false
+    },
+    {
+      "id": "rates",
+      "label": "Lợi suất & hàng hoá khác",
+      "sortByChange": false,
+      "merge": [
+        "commod"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "fed",
+      "label": "Fed & Vĩ mô"
+    },
+    {
+      "id": "policy",
+      "label": "Chính sách & Địa chính trị"
+    },
+    {
+      "id": "earnings",
+      "label": "Doanh nghiệp & Earnings"
+    },
+    {
+      "id": "tech",
+      "label": "Big Tech & AI"
+    },
+    {
+      "id": "commod",
+      "label": "Hàng hoá & Tiền tệ"
+    },
+    {
+      "id": "markets",
+      "label": "Thị trường chung"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "summary": "",
+      "date": "2026-12-17T20:30:00.000Z",
+      "source": "Federal Reserve",
+      "sources": [
+        "Federal Reserve"
+      ],
+      "category": "fed",
+      "keywords": [
+        "federal reserve"
+      ],
+      "score": 29,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+      "summary": "",
+      "date": "2026-12-17T10:22:58.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "category": "fed",
+      "keywords": [
+        "rate hike",
+        "crude",
+        "fed"
+      ],
+      "score": 28,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "summary": "",
+      "date": "2026-12-17T16:00:00.000Z",
+      "source": "Federal Reserve",
+      "sources": [
+        "Federal Reserve"
+      ],
+      "category": "fed",
+      "keywords": [
+        "federal reserve"
+      ],
+      "score": 27,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "summary": "",
+      "date": "2026-12-17T16:00:00.000Z",
+      "source": "Federal Reserve",
+      "sources": [
+        "Federal Reserve"
+      ],
+      "category": "fed",
+      "keywords": [
+        "federal reserve"
+      ],
+      "score": 27,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "New York passes bill targeting Amazon delivery model",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckxGQTE1Rm1ZT2RxVjZNUjduNXd6T2hzM2VjNlpNejJMVEJSeHIwWTVGWjk0OWs2dW82N1BPTVlNTXVMb200ZHJXcEJRejlsallDczdnaVA4Ykpsb3pKXzNja0paNUJGWkhjd0t6ckUxb3M4VnRYbDhYRDBFeTloRE5zYks?oc=5",
+      "summary": "New York passes bill targeting Amazon delivery model Financial Times",
+      "date": "2026-12-17T21:25:11.000Z",
+      "source": "Financial Times",
+      "sources": [
+        "CNBC",
+        "CNBC Tech",
+        "Financial Times"
+      ],
+      "category": "tech",
+      "keywords": [
+        "amazon"
+      ],
+      "score": 24,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "Indian Shares Modestly Lower In Early Trade",
+      "link": "https://www.nasdaq.com/articles/indian-shares-modestly-lower-early-trade-2",
+      "summary": "Indian shares were slightly lower in early trade on Friday due to concerns over rising crude oil prices, increased prospects of more Federal Reserve interest-rate hikes and revived optimism over the artificial intelligence trade in global markets.",
+      "date": "2026-12-18T04:18:05.000Z",
+      "source": "Nasdaq",
+      "sources": [
+        "Nasdaq"
+      ],
+      "category": "fed",
+      "keywords": [
+        "federal reserve",
+        "oil price"
+      ],
+      "score": 24,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+      "summary": "",
+      "date": "2026-12-17T22:16:06.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "category": "fed",
+      "keywords": [
+        "rate cut",
+        "fed"
+      ],
+      "score": 24,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
+      "summary": "",
+      "date": "2026-12-17T21:19:00.000Z",
+      "source": "WSJ",
+      "sources": [
+        "WSJ"
+      ],
+      "category": "fed",
+      "keywords": [
+        "treasury yield",
+        "bond yield",
+        "yields"
+      ],
+      "score": 24,
+      "impact": "high",
+      "afterClose": false
+    },
+    {
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+      "date": "2026-12-17T21:15:30.000Z",
+      "source": "CNBC",
+      "sources": [
+        "CNBC",
+        "CNBC Tech",
+        "CNBC Politics"
+      ],
+      "category": "policy",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 23,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
+      "date": "2026-12-17T18:54:19.000Z",
+      "source": "CNBC Tech",
+      "sources": [
+        "CNBC Tech",
+        "CNBC Politics"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia",
+        "export control"
+      ],
+      "score": 23,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
+      "summary": "",
+      "date": "2026-12-17T22:07:00.000Z",
+      "source": "Barron's",
+      "sources": [
+        "Barron's"
+      ],
+      "category": "policy",
+      "keywords": [
+        "trade war",
+        "nvidia"
+      ],
+      "score": 22,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Bonds could have a ‘sneakily good year’ in 2027. Where to invest now.",
+      "link": "https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html",
+      "summary": "Higher bond yields are setting the stage for a solid year in 2027. Where to find value and how to invest.",
+      "date": "2026-12-17T20:58:23.000Z",
+      "source": "CNBC",
+      "sources": [
+        "CNBC",
+        "CNBC Investing"
+      ],
+      "category": "markets",
+      "keywords": [
+        "bond yield",
+        "bonds"
+      ],
+      "score": 19,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Lutnick Blames Fellow Trump Cabinet Members in Nvidia Scandal",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU54Ums4S1BYRTliczNLQUxIMXE3TktwemJBRG1ZNkdIbkx4ZnZjendPU1JOVEVCMDgtdjZORXFweWI1aHBFd2tUVWNVUmtLU055dmhjcjl5cXFmaXBjUHJXdVl0UUR0Sm9fOXMzWnBsVDFlQjBQdW8xaDl4ZV9TdjZCYnJDd05BTUxhN0NpMUNRbWo1bHN0TmJWS0s5amlKRFZiMmRiY0tvcG5pXzREeFFoNUZZUEhmWm5LN0RNNFYweEl0bnZN?oc=5",
+      "summary": "",
+      "date": "2026-12-17T23:28:51.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg",
+        "Financial Times"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 19,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
+      "summary": "",
+      "date": "2026-12-17T19:29:00.000Z",
+      "source": "Barron's",
+      "sources": [
+        "CNBC Tech",
+        "Barron's"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 18,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "COMMENTARY: TRADING DAY Nvidia supercharges Wall Street surge",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcG15d3ZHazZ2ZHpLaE5PbXVxOWViYlptcHVKdS0zdnZfMmdPN1kyTDNlcXZqaEZOMmhqN2N3U2d1UzJaMnBwZ3NPMzF1TS1La1VXQWs2Q0c4MTVLMjNUYmxEczloWkNFRzlCUFU5QmtWU2ZqeDBSaDh3d1hOa1h2cmlSSmszQkE5N3QtUFZMenhkZ1JSajE3MWRVYmRpcDItVTlYeFhR?oc=5",
+      "summary": "",
+      "date": "2026-12-17T22:04:40.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia",
+        "wall street"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Mexico central bank holds rate at 6.25%, suggests rates will remain steady",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnBJelQxT0k2clBHZ2J6NnJLa0JaU2VZd281QXhoWmZvXzFPcFR3YnFWNFkzemthT0FjOWVtNnJrSjM2Q2ZoYld0bFRpc2VyaVIxeFhMNGU2VFRYR09DLW1iZVBSS0tHWHdEY3JxTHV1ZWFJbmNPQnRndlhwUjBUTnpvQ3lBZTNVSE1xc2pZTC1UdGxRMmIyQUpncFBpbnkxM3FDSVk2UTkxemV5MVNaUTVydXhiOGFYLVZZ?oc=5",
+      "summary": "",
+      "date": "2026-12-17T20:16:10.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters",
+        "Financial Times"
+      ],
+      "category": "markets",
+      "keywords": [
+        "central bank"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5",
+      "summary": "",
+      "date": "2026-12-17T11:49:38.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters",
+        "Barron's"
+      ],
+      "category": "policy",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5",
+      "summary": "",
+      "date": "2026-12-17T21:34:29.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia",
+        "stocks"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Howard Lutnick Is Moving More Stocks Than Just Nvidia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTBQUjMxTEJsYndDNGFIZUdabFZNRjI4eDY2MGtueUVITi1Tb2x3TEtMbUZ4alNkbUI4YklveFBUdW40SGZIUm9oTEp3bXc2aFZxUHh4VmdoN2RlR0IzWnFNX0hZSmJ0aWZLU0ttUEdfX2JkX1ltV1pxaE5NRUFucVNNd0dONHhnM09jUHlqeVg?oc=5",
+      "summary": "",
+      "date": "2026-12-17T19:13:00.000Z",
+      "source": "Barron's",
+      "sources": [
+        "Barron's"
+      ],
+      "category": "tech",
+      "keywords": [
+        "nvidia",
+        "stocks"
+      ],
+      "score": 16,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "link": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech-driven rally lifted the major averages on Thursday.",
+      "date": "2026-12-17T23:53:32.000Z",
+      "source": "CNBC",
+      "sources": [
+        "CNBC",
+        "CNBC Investing"
+      ],
+      "category": "markets",
+      "keywords": [
+        "nasdaq"
+      ],
+      "score": 15,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+      "date": "2026-12-17T19:53:03.000Z",
+      "source": "CNBC Tech",
+      "sources": [
+        "CNBC Tech"
+      ],
+      "category": "earnings",
+      "keywords": [
+        "openai",
+        "investor"
+      ],
+      "score": 15,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "summary": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "date": "2026-12-17T10:30:01.000Z",
+      "source": "CNBC Tech",
+      "sources": [
+        "CNBC Tech",
+        "CNBC Politics"
+      ],
+      "category": "policy",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 15,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "WTO panel to examine additional US tariffs on Brazilian goods",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU96QjBKcGsxMm9IN0RheGMzUS1lUHV2dHkyRUdpS1dvNnhXQ2J0aDRMUHdJZjhHNVU0ZWV4bV95c2xZUUNkMTVHYW5jZ2M5RU1LSmFmN1VNczFfbGpET0Z6V2FQTU1YeDJQZHljejZWbktZRVJYOFgwNjFwM3JXVHBXQ2ZrNHcxSTVseFNxLW5hTzBDTzVUcmZYRXk1TC04Q0FIMVBmZFlxdw?oc=5",
+      "summary": "",
+      "date": "2026-12-17T17:17:24.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "category": "policy",
+      "keywords": [
+        "tariff"
+      ],
+      "score": 15,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "China signals extension of US trade war truce",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
+      "summary": "China signals extension of US trade war truce Financial Times",
+      "date": "2026-12-17T10:04:44.000Z",
+      "source": "Financial Times",
+      "sources": [
+        "Financial Times"
+      ],
+      "category": "policy",
+      "keywords": [
+        "trade war"
+      ],
+      "score": 15,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+      "date": "2026-12-17T01:22:57.000Z",
+      "source": "CNBC Tech",
+      "sources": [
+        "CNBC Tech",
+        "CNBC Politics"
+      ],
+      "category": "policy",
+      "keywords": [
+        "microsoft"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0wxTF9ZVnNKOXF5V3puOW9fWE13NmIxTWt3cVU4ZjhUblFEeVBfX2pORzlPbDVFR1NTRWR3QndHcl9MQnQ5VWdLVTF5UzY1RTFyby1XY0ZqYTU4dm1pTWxEQVN6RW5HbzdfTm1VYmJIRHZDdndmaG9wX0RzX2NxMzBLeFJPa0tva1BESFdIT1VwRUNKYkpZSTF1SEM5LTBnQXctX3ZLTm9nR3dCTUFMMW1aWUFCU1pMbllmME9oaFFvUQ?oc=5",
+      "summary": "",
+      "date": "2026-12-17T17:16:51.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "category": "markets",
+      "keywords": [
+        "investor"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Indian shares open muted as elevated crude prices to weigh",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
+      "summary": "",
+      "date": "2026-12-18T04:16:18.000Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "category": "commod",
+      "keywords": [
+        "crude"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "afterClose": false
+    },
+    {
+      "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
+      "summary": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers Bloomberg.com",
+      "date": "2026-12-17T19:07:53.000Z",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "category": "earnings",
+      "keywords": [
+        "nvidia"
+      ],
+      "score": 14,
+      "impact": "medium",
+      "afterClose": false
+    }
+  ],
+  "watch": [
+    {
+      "sym": "NVDA",
+      "label": "Nvidia",
+      "stories": [
+        {
+          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+          "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+          "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+          "date": "2026-12-17T21:15:30.000Z",
+          "source": "CNBC",
+          "sources": [
+            "CNBC",
+            "CNBC Tech",
+            "CNBC Politics"
+          ],
+          "category": "policy",
+          "keywords": [
+            "nvidia"
+          ],
+          "score": 23,
+          "impact": "medium"
+        },
+        {
+          "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+          "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+          "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
+          "date": "2026-12-17T18:54:19.000Z",
+          "source": "CNBC Tech",
+          "sources": [
+            "CNBC Tech",
+            "CNBC Politics"
+          ],
+          "category": "tech",
+          "keywords": [
+            "nvidia",
+            "export control"
+          ],
+          "score": 23,
+          "impact": "medium"
+        },
+        {
+          "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
+          "summary": "",
+          "date": "2026-12-17T22:07:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "policy",
+          "keywords": [
+            "trade war",
+            "nvidia"
+          ],
+          "score": 22,
+          "impact": "medium"
+        }
+      ],
+      "grp": "semi",
+      "price": 137.77,
+      "prev": 123.28000000000002,
+      "change": 14.489999999999995,
+      "changePct": 11.753731343283578,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 14.8,
+        "fpe": 9.54,
+        "eps": 9.31,
+        "feps": 14.44,
+        "revenueTtm": 361807000000,
+        "marketCap": 3306000000000,
+        "divYield": 0.73,
+        "beta": 2.43,
+        "volRatio": 0.0158,
+        "yrHi": 243.37,
+        "yrHiDate": "10/06/26",
+        "yrLo": 118.25,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -43.390721946008135,
+        "fromLoPct": 16.50739957716703
+      },
+      "ok": true
+    },
+    {
+      "sym": "TSLA",
+      "label": "Tesla",
+      "stories": [
+        {
+          "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5",
+          "summary": "",
+          "date": "2026-12-17T19:21:00.000Z",
+          "source": "WSJ",
+          "sources": [
+            "WSJ"
+          ],
+          "category": "tech",
+          "keywords": [
+            "tesla"
+          ],
+          "score": 14,
+          "impact": null
+        },
+        {
+          "title": "Tesla Stock Gets a Needed Boost From the Tech Rally",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRnBoeG1fNFVNbmpLVzJpa1IyRzlza25MV0FQbTZ2N0hORV9qNGlUeTA0RFgwdDR6NVExNWZrcFY5aEpLaGZUa3F6amVHVTRjUnFpVGZDeVRybVh4djNOdXMzNUxnRVA4Um5vTEdLM3dyQ0U?oc=5",
+          "summary": "",
+          "date": "2026-12-17T13:06:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "tesla",
+            "rally"
+          ],
+          "score": 14,
+          "impact": null
+        }
+      ],
+      "grp": "consumer",
+      "price": 376.03,
+      "prev": 363.55999999999995,
+      "change": 12.470000000000027,
+      "changePct": 3.429970293761698,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 451.96,
+        "fpe": 207.98,
+        "eps": 0.83,
+        "feps": 1.81,
+        "revenueTtm": 103909000000,
+        "marketCap": 1486000000000,
+        "divYield": null,
+        "beta": 1.78,
+        "volRatio": 0.0034,
+        "yrHi": 498.83,
+        "yrHiDate": "12/22/25",
+        "yrLo": 297.38,
+        "yrLoDate": "07/29/26",
+        "fromHiPct": -24.617605196159015,
+        "fromLoPct": 26.447642746654104
+      },
+      "ok": true
+    },
+    {
+      "sym": "MSFT",
+      "label": "Microsoft",
+      "stories": [
+        {
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+          "date": "2026-12-17T01:22:57.000Z",
+          "source": "CNBC Tech",
+          "sources": [
+            "CNBC Tech",
+            "CNBC Politics"
+          ],
+          "category": "policy",
+          "keywords": [
+            "microsoft"
+          ],
+          "score": 14,
+          "impact": "medium"
+        },
+        {
+          "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+          "summary": "Microsoft and Meta Platforms were recommended by the bank, while chipmaker Broadcom also made a list of top picks.",
+          "date": "2026-12-17T17:09:26.000Z",
+          "source": "CNBC Investing",
+          "sources": [
+            "CNBC Investing"
+          ],
+          "category": "tech",
+          "keywords": [
+            "nvidia",
+            "stocks"
+          ],
+          "score": 13,
+          "impact": null
+        },
+        {
+          "title": "Microsoft Stock Is Morgan Stanley’s Top Software Pick for 2027 and It’s a Bold Choice",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29mTTZKREtHbGt1ekFaRnhBeDFNbU1aZWc4SjNpVi1mWWRqNUJSSUU1UkZuemFFdThaSjNHRl9CejYwd3NOcVREWWhRQmk3d1YzbnFLSVVlVi1YbUVNczAtSVJHbVBFVTY1OXVKWjFscW9rSHN3Qkl2bFZPLUR6dE9XOEVfWVA5R0hqWko2TlpXeC1Q?oc=5",
+          "summary": "",
+          "date": "2026-12-17T15:13:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "microsoft"
+          ],
+          "score": 11,
+          "impact": null
+        }
+      ],
+      "grp": "bigtech",
+      "price": 439.2,
+      "prev": 422.28999999999996,
+      "change": 16.910000000000025,
+      "changePct": 4.004357195292341,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 22.94,
+        "fpe": 21.16,
+        "eps": 19.15,
+        "feps": 20.76,
+        "revenueTtm": 346445000000,
+        "marketCap": 3262000000000,
+        "divYield": 0.89,
+        "beta": 1.1,
+        "volRatio": 0.0019,
+        "yrHi": 559.15,
+        "yrHiDate": "11/04/26",
+        "yrLo": 349.2,
+        "yrLoDate": "06/25/26",
+        "fromHiPct": -21.452204238576407,
+        "fromLoPct": 25.773195876288664
+      },
+      "ok": true
+    },
+    {
+      "sym": "AAPL",
+      "label": "Apple",
+      "stories": [
+        {
+          "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RUU90ZnB4VThRanlEUldOUFhOSm5WLUl6dlloTk1iaGQzRmpIWDJGaDdtWGF5UEd5NUQ3Zi1QQm5mRkRKSFhja2dTN19YOUNza0V0TzVMcDVuMmNua2JmOTY4VFB6TWR0cTNGd2ozRXJxMnR4eWMzUXJR?oc=5",
+          "summary": "",
+          "date": "2026-12-17T22:57:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 7,
+          "impact": null
+        }
+      ],
+      "grp": "bigtech",
+      "price": 328.73,
+      "prev": 326.57,
+      "change": 2.160000000000025,
+      "changePct": 0.6614202161864302,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 36.63,
+        "fpe": 35.31,
+        "eps": 8.97,
+        "feps": 9.31,
+        "revenueTtm": 478834000000,
+        "marketCap": 4777000000000,
+        "divYield": 0.33,
+        "beta": 1.08,
+        "volRatio": 0.0017,
+        "yrHi": 360.83,
+        "yrHiDate": "11/13/26",
+        "yrLo": 243.42,
+        "yrLoDate": "01/20/26",
+        "fromHiPct": -8.896156084582758,
+        "fromLoPct": 35.04642182236466
+      },
+      "ok": true
+    },
+    {
+      "sym": "AMZN",
+      "label": "Amazon",
+      "stories": [
+        {
+          "title": "New York passes bill targeting Amazon delivery model",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckxGQTE1Rm1ZT2RxVjZNUjduNXd6T2hzM2VjNlpNejJMVEJSeHIwWTVGWjk0OWs2dW82N1BPTVlNTXVMb200ZHJXcEJRejlsallDczdnaVA4Ykpsb3pKXzNja0paNUJGWkhjd0t6ckUxb3M4VnRYbDhYRDBFeTloRE5zYks?oc=5",
+          "summary": "New York passes bill targeting Amazon delivery model Financial Times",
+          "date": "2026-12-17T21:25:11.000Z",
+          "source": "Financial Times",
+          "sources": [
+            "CNBC",
+            "CNBC Tech",
+            "Financial Times"
+          ],
+          "category": "tech",
+          "keywords": [
+            "amazon"
+          ],
+          "score": 24,
+          "impact": "high"
+        },
+        {
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+          "date": "2026-12-17T01:22:57.000Z",
+          "source": "CNBC Tech",
+          "sources": [
+            "CNBC Tech",
+            "CNBC Politics"
+          ],
+          "category": "policy",
+          "keywords": [
+            "microsoft"
+          ],
+          "score": 14,
+          "impact": "medium"
+        },
+        {
+          "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYjVHMnJBck5PXzZfTDZQZUdDUGVIRGI4SnhiczgwWkt2eklsVlB3Zi1ycFZWd1BqYUJZOGQ2aUJMaVdfNDJOaFMtZzFhRGo4N1QwM2JGT3F1clJ5MDMzendHRzBEMXBVU20xZGllUGpxWmo2Y2lmUUg1ZEpEdmNGM3UzZTlRWDZ4UEhDNzZHc25JQkZWblZRVkNCMzBYRThvSUFxbkVSMDhUU3F3UHc?oc=5",
+          "summary": "",
+          "date": "2026-12-17T22:19:00.000Z",
+          "source": "WSJ",
+          "sources": [
+            "WSJ"
+          ],
+          "category": "tech",
+          "keywords": [
+            "amazon"
+          ],
+          "score": 14,
+          "impact": null
+        }
+      ],
+      "grp": "bigtech",
+      "price": 259.43,
+      "prev": 250.29000000000002,
+      "change": 9.139999999999986,
+      "changePct": 3.6517639538135707,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 20.97,
+        "fpe": 26.27,
+        "eps": 12.37,
+        "feps": 9.88,
+        "revenueTtm": 797455000000,
+        "marketCap": 2805000000000,
+        "divYield": null,
+        "beta": 1.47,
+        "volRatio": 0.0019,
+        "yrHi": 287.2,
+        "yrHiDate": "08/03/26",
+        "yrLo": 196,
+        "yrLoDate": "02/17/26",
+        "fromHiPct": -9.669220055710301,
+        "fromLoPct": 32.36224489795919
+      },
+      "ok": true
+    },
+    {
+      "sym": "GOOGL",
+      "label": "Alphabet",
+      "stories": [
+        {
+          "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5",
+          "summary": "",
+          "date": "2026-12-17T21:22:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "nvidia",
+            "stocks"
+          ],
+          "score": 16,
+          "impact": null
+        },
+        {
+          "title": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5",
+          "summary": "",
+          "date": "2026-12-17T18:29:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "alphabet"
+          ],
+          "score": 11,
+          "impact": null
+        }
+      ],
+      "grp": "bigtech",
+      "price": 279.92,
+      "prev": 266,
+      "change": 13.920000000000016,
+      "changePct": 5.233082706766924,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 14.61,
+        "fpe": 20.39,
+        "eps": 19.15,
+        "feps": 13.73,
+        "revenueTtm": 471098000000,
+        "marketCap": 3353000000000,
+        "divYield": 0.31,
+        "beta": 1.23,
+        "volRatio": 0.007,
+        "yrHi": 408.61,
+        "yrHiDate": "05/18/26",
+        "yrLo": 259,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -31.494579183084113,
+        "fromLoPct": 8.077220077220083
+      },
+      "ok": true
+    },
+    {
+      "sym": "ASML",
+      "label": "ASML",
+      "stories": [
+        {
+          "title": "ASML Is at the Heart of the U.S.-China Chip War. Why the Stock Is a Winner Anyway.",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWdYTE5MMEZfV0JwUS1VdVltbG9UdEtnYjNORE1RREZaUVpmS3ZEZlo5YUxLcXJHZEF4NVBtQ0tHWjI3VzI1aUZCNF9rZVkzUmlBcDJtYVVuQ2UzcXJjRTZadjBkcFFkUjRPbU9IWkpVWWgzY1JTZDhlbmxvNFhZMzY2emo2bUx1dHhPMUpEMUc?oc=5",
+          "summary": "",
+          "date": "2026-12-17T10:15:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "policy",
+          "keywords": [],
+          "score": 5,
+          "impact": null
+        }
+      ],
+      "grp": "semi",
+      "price": 1396.2,
+      "prev": 1329.46,
+      "change": 66.74000000000001,
+      "changePct": 5.020083342108827,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 35.99,
+        "fpe": 22.68,
+        "eps": 38.8,
+        "feps": 61.57,
+        "revenueTtm": 42102000000,
+        "marketCap": 541932000000,
+        "divYield": 0.67,
+        "beta": 1.81,
+        "volRatio": 0.0047,
+        "yrHi": 1999.96,
+        "yrHiDate": "06/30/26",
+        "yrLo": 1035.15,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -30.18860377207544,
+        "fromLoPct": 34.87900304303723
+      },
+      "ok": true
+    },
+    {
+      "sym": "CRM",
+      "label": "Salesforce",
+      "stories": [
+        {
+          "title": "Wrapped Salesforce Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ibnV2LVZHR1JZSTdSMXdxeURYckdlWk9yeTZFUnYyZUJBYV9qYUlCdXpNbUx6Q3lMemVoTmRRZVRjVWhjZ0JTU1Vkd3hMNHRHSXlFb2dMNllnTkpmVUFsRnhmd1BMQlZib0Qyd1pnYlVlTmN6MzdhZQ?oc=5",
+          "summary": "Wrapped Salesforce Tokenized Stock (xStock): Funding, Investors, Team and Key Events CryptoRank",
+          "date": "2026-12-18T01:44:08.000Z",
+          "source": "CryptoRank",
+          "sources": [
+            "CryptoRank"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVhiSWJMMXRRQmZPY0ZVUjZrSWtWZzBzUVlpSkFpalNMNWVFd0NjXzdyQkk1QWVLanVpSUxnRUhaYnlTWDlPUlhrSGN6YjA5OUlibm8wNEZldjhaTmEzTVVtN0NMZlp6dW0xSzk2c19mVTdvSTdZWWlnUmJKdVVkUEZwMXY5M0VDcGdBc2xDTkhNeXB6QVJ2eE1oTF83N0FfZWc?oc=5",
+          "summary": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta Yahoo Finance",
+          "date": "2026-12-18T01:30:00.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Wells Fargo maintains Equal-Weight on Salesforce, cuts target to $200",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXdtbDdPSnRURUNTakl1ZDZqbXpOUWYzSkh3X0pCcjFBZFhQRllwSEwyajAzWjZNRGlxcjJObFgzRWVtWWVKSXhJVnN5MjFUV29KRHdzSEEwUkFUcXFsVUJUbG9QMU9TeXF1emV4X3dSQTRXYVZMSTJjZXZQREV0eTA0U1NiaFlKcmRuQ3gxXzE3R1ktVTZnY0x2NWJ2WTlOcFc4a3JEMHpRdUpWOVFnRVhzRUVuVDN4dFE?oc=5",
+          "summary": "Wells Fargo maintains Equal-Weight on Salesforce, cuts target to $200 scanx.trade",
+          "date": "2026-12-17T20:37:09.000Z",
+          "source": "scanx.trade",
+          "sources": [
+            "scanx.trade"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        }
+      ],
+      "grp": "bigtech",
+      "price": 159.24,
+      "prev": 156.33,
+      "change": 2.9099999999999966,
+      "changePct": 1.861446939167144,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 14.15,
+        "fpe": 10.44,
+        "eps": 11.26,
+        "feps": 15.26,
+        "revenueTtm": 45309000000,
+        "marketCap": 126755000000,
+        "divYield": 1.11,
+        "beta": 1.37,
+        "volRatio": 0.0005,
+        "yrHi": 269.11,
+        "yrHiDate": "12/29/25",
+        "yrLo": 146.32,
+        "yrLoDate": "06/22/26",
+        "fromHiPct": -40.82717104529746,
+        "fromLoPct": 8.829961727720077
+      },
+      "ok": true
+    },
+    {
+      "sym": "DIS",
+      "label": "Disney",
+      "stories": [
+        {
+          "title": "Disney Approved to License Tech Behind Chatbot Said to Harm Kids",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXBYTk13NFdxWTFpQThfV19Uc2NLV3FHSnFGY3A2MlowVkdDSExhWG1WZzRLTVJlXzNBNThxRy1ST1ZiSEF3TUNpd3g1MmZ3WWQyX2NNdGRiNUc5eGVXNGNqWXlWaGxRMXBCdjN6Y1h0RFlGcGVsaThZSzVBNktEX295cVpsUmxlX3d4X3RLTXdXLTRLdzRacjFvZTlmNXpkRXlRcm8wbUk2SDYwY0kySjlPRHNtUQ?oc=5",
+          "summary": "",
+          "date": "2026-12-17T19:46:57.000Z",
+          "source": "Bloomberg",
+          "sources": [
+            "Bloomberg"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 8,
+          "impact": null
+        },
+        {
+          "title": "‘Dunesday’ Showdown Reveals What’s at Stake for Disney and Skydance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEwzRkE5eEFMTWx5b0xqdGZjSWhGckROVGtOa1M5VmpVUEZiczE1S0pOMVdvQUhOeDJmakJ2WGpybktiYVBRUTJ5bktSMGUwSkUyYWI0d3l0T19oZnljd0QzaFJYdHE0SGhXX0Fjdm9QWkhVT0NHZXlnY0lJclZRYkItZ3JFSFdtM1pVd21VdTNLRzJaYlBn?oc=5",
+          "summary": "",
+          "date": "2026-12-17T19:48:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 7,
+          "impact": null
+        },
+        {
+          "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+          "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+          "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+          "date": "2026-12-17T19:03:51.000Z",
+          "source": "CNBC Business",
+          "sources": [
+            "CNBC Business"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 6,
+          "impact": null
+        }
+      ],
+      "grp": "consumer",
+      "price": 126.37,
+      "prev": 126.24000000000001,
+      "change": 0.12999999999999545,
+      "changePct": 0.10297845373890639,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 22.44,
+        "fpe": 16.47,
+        "eps": 5.63,
+        "feps": 7.67,
+        "revenueTtm": 102344000000,
+        "marketCap": 215844000000,
+        "divYield": 1.58,
+        "beta": 1.32,
+        "volRatio": 0.0002,
+        "yrHi": 134.39,
+        "yrHiDate": "12/15/26",
+        "yrLo": 92.19,
+        "yrLoDate": "03/27/26",
+        "fromHiPct": -5.9677059305007685,
+        "fromLoPct": 37.075604729363285
+      },
+      "ok": true
+    },
+    {
+      "sym": "GS",
+      "label": "Goldman Sachs",
+      "stories": [
+        {
+          "title": "Goldman Sachs names three airline stocks to buy for 2027 as fuel costs ease",
+          "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-names-three-airline-stocks-to-buy-for-2027-as-fuel-costs-ease-5094260",
+          "summary": "",
+          "date": "2026-12-17T21:31:57.000Z",
+          "source": "Investing.com",
+          "sources": [
+            "Investing.com"
+          ],
+          "category": "markets",
+          "keywords": [
+            "stocks"
+          ],
+          "score": 8,
+          "impact": null
+        },
+        {
+          "title": "Cleveland-Cliffs Insiders Load Up on Battered Stock as Goldman Bets on a Comeback",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01c1pPSDN1SF85aUVoTUtnZkxMNnZHT0ZUcUxjTF94Z2ZyQWtwc21qcUhXblJfN3BFN3I0bXVRcEtrTFNnaHFZY0w3WjNpYkU0dFNKVURSbTR5dmN6dk5WMGZrLWxtcHpEc3ZtY2dPaVlPa3BBVnV2Wlo2Nk9ZUQ?oc=5",
+          "summary": "",
+          "date": "2026-12-17T20:41:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 7,
+          "impact": null
+        }
+      ],
+      "grp": "finance",
+      "price": 814.51,
+      "prev": 792.9399999999999,
+      "change": 21.57000000000005,
+      "changePct": 2.720256261507813,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 11.71,
+        "fpe": 11.34,
+        "eps": 69.56,
+        "feps": 71.8,
+        "revenueTtm": 140567000000,
+        "marketCap": 234933000000,
+        "divYield": 2.46,
+        "beta": 1.29,
+        "volRatio": 0.0005,
+        "yrHi": 1153.99,
+        "yrHiDate": "07/15/26",
+        "yrLo": 770.09,
+        "yrLoDate": "12/15/26",
+        "fromHiPct": -29.417932564406975,
+        "fromLoPct": 5.768156968665995
+      },
+      "ok": true
+    },
+    {
+      "sym": "JPM",
+      "label": "JPMorgan",
+      "stories": [
+        {
+          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+          "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+          "date": "2026-12-17T14:30:01.000Z",
+          "source": "CNBC Markets",
+          "sources": [
+            "CNBC Markets",
+            "CNBC Tech",
+            "CNBC Business"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 15,
+          "impact": null
+        },
+        {
+          "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+          "summary": "Microsoft and Meta Platforms were recommended by the bank, while chipmaker Broadcom also made a list of top picks.",
+          "date": "2026-12-17T17:09:26.000Z",
+          "source": "CNBC Investing",
+          "sources": [
+            "CNBC Investing"
+          ],
+          "category": "tech",
+          "keywords": [
+            "nvidia",
+            "stocks"
+          ],
+          "score": 13,
+          "impact": null
+        },
+        {
+          "title": "Dimon pushes JPMorgan toward post-quantum encryption by July: Reuters",
+          "link": "https://seekingalpha.com/news/4684203-dimon-pushes-jpmorgan-toward-post-quantum-encryption-by-july-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "summary": "",
+          "date": "2026-12-18T06:07:29.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Investing.com",
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 11,
+          "impact": null
+        }
+      ],
+      "grp": "finance",
+      "price": 300.9,
+      "prev": 292.01,
+      "change": 8.889999999999986,
+      "changePct": 3.0444162871134504,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 12.62,
+        "fpe": 12.12,
+        "eps": 23.84,
+        "feps": 24.82,
+        "revenueTtm": 201679000000,
+        "marketCap": 799073000000,
+        "divYield": 2.19,
+        "beta": 1.06,
+        "volRatio": 0.0004,
+        "yrHi": 366.5,
+        "yrHiDate": "08/13/26",
+        "yrLo": 279.1,
+        "yrLoDate": "03/12/26",
+        "fromHiPct": -17.899045020463852,
+        "fromLoPct": 7.810820494446418
+      },
+      "ok": true
+    },
+    {
+      "sym": "MS",
+      "label": "Morgan Stanley",
+      "stories": [
+        {
+          "title": "Microsoft Stock Is Morgan Stanley’s Top Software Pick for 2027 and It’s a Bold Choice",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29mTTZKREtHbGt1ekFaRnhBeDFNbU1aZWc4SjNpVi1mWWRqNUJSSUU1UkZuemFFdThaSjNHRl9CejYwd3NOcVREWWhRQmk3d1YzbnFLSVVlVi1YbUVNczAtSVJHbVBFVTY1OXVKWjFscW9rSHN3Qkl2bFZPLUR6dE9XOEVfWVA5R0hqWko2TlpXeC1Q?oc=5",
+          "summary": "",
+          "date": "2026-12-17T15:13:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "microsoft"
+          ],
+          "score": 11,
+          "impact": null
+        },
+        {
+          "title": "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1aVVc4YnI5ak1GMmhZQW80T1poeG9DSjQzVE9pZ0FCX0dJVllmV0gzVE5GT28zdkloTnBOaHAxYnYwV1lxTm5LUTZLMGQxRmpVUUpoRnQ4UVRFLXJHZmxENTFqbE02UHMwX3owZHRVVFRRWDE2dTU2anQtdTdvSlFSX0tlQUd2dVYwTFl1Y3NlZ2xBUEYzM3VsWm1pQVRTV1hycjAxZ2p0Zw?oc=5",
+          "summary": "",
+          "date": "2026-12-17T21:16:51.000Z",
+          "source": "Bloomberg",
+          "sources": [
+            "Bloomberg"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 8,
+          "impact": null
+        },
+        {
+          "title": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
+          "link": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+          "summary": "Array Technologies is poised to rally as it positions itself to benefit from several tailwinds for the solar industry in 2027, according to Morgan Stanley.",
+          "date": "2026-12-17T12:01:45.000Z",
+          "source": "CNBC Investing",
+          "sources": [
+            "CNBC Investing"
+          ],
+          "category": "markets",
+          "keywords": [
+            "rally"
+          ],
+          "score": 7,
+          "impact": null
+        }
+      ],
+      "grp": "finance",
+      "price": 167.8,
+      "prev": 161.36,
+      "change": 6.439999999999998,
+      "changePct": 3.9910758552305388,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 13.31,
+        "fpe": 12.73,
+        "eps": 12.61,
+        "feps": 13.19,
+        "revenueTtm": 130884999999.99998,
+        "marketCap": 262279000000,
+        "divYield": 2.74,
+        "beta": 1.24,
+        "volRatio": 0.0001,
+        "yrHi": 232.25,
+        "yrHiDate": "07/15/26",
+        "yrLo": 152.8,
+        "yrLoDate": "03/12/26",
+        "fromHiPct": -27.750269106566193,
+        "fromLoPct": 9.816753926701569
+      },
+      "ok": true
+    },
+    {
+      "sym": "BAC",
+      "label": "Bank of America",
+      "stories": [
+        {
+          "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYndEdVBqMjFUNDhUaC1RM0Nxa3o4RzB0bGFzZ3dZNWZ1ZG5IS08xeHVCZDNuRmhWUEFWTDYtbVdlNXR2TVFiUVAteHF4VDNSMWZZUENlY2hvSmxoM0dYVnc2LTVnS2JjNTBNR3RzMXR5cm9FOHN3QndJblpNb3k1SGw4X3BucDVTNmR1ZzJvNjNJUVJoMXJF?oc=5",
+          "summary": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift? Yahoo Finance",
+          "date": "2026-12-18T03:23:00.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Down 39% in the Past 6 Months, Bank of America Says It’s Time to Buy the Dip in Marvell Stock",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX0FoYzZWQmU5cXdzSTlaM0RxN1VOZTBKRFVKNXUzVHhhRVI2LUFqOXZobUwtcm84Vmk2dTYxYXhoZnRLeHY0VmxfRGFMc2twb2Vxbzh1Rm5US2pXNGJvci1QVWVvN3JoMHpmTUx5OXhNQzFsd3Y0a3p5Y0w2TXdSNThzU1VuUHJvbmlDLUtkYl9ncFM3M180VDZ1eEJKaXNuNlhXNjNIcXdqeVRMamJGN1ltRTFENmgyN3Z6b2xLTkZUMmpmN1kzc1k4dW9yZVk?oc=5",
+          "summary": "Down 39% in the Past 6 Months, Bank of America Says It’s Time to Buy the Dip in Marvell Stock Barchart.com",
+          "date": "2026-12-17T22:35:07.000Z",
+          "source": "Barchart.com",
+          "sources": [
+            "Barchart.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Bank of America (BAC): Structured note tied to Palo Alto Networks stock, principal at risk",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPXzNZYzFsdWRZRV9DYmZtREVXcGN3S2dfWkJfM2c2SUdPal9OcXh3M2o4LWpMc3J4N2ZjT203N01hYkswSy1ESXR4Q2M4UkNRVTRlMHlXQkF3TDZGb2NMbEVoV1VtSXJCRlBsYTdYMFlBVnFjYlBFdGVpc3hEWk1NM2Y4N0hqRWF4bGsyOHhZVXBuOVRJUm13?oc=5",
+          "summary": "Bank of America (BAC): Structured note tied to Palo Alto Networks stock, principal at risk Quantisnow",
+          "date": "2026-12-17T15:04:18.000Z",
+          "source": "Quantisnow",
+          "sources": [
+            "Quantisnow"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "finance",
+      "price": 46.11,
+      "prev": 44.78,
+      "change": 1.3299999999999983,
+      "changePct": 2.970075926753011,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 11.06,
+        "fpe": 9.4,
+        "eps": 4.17,
+        "feps": 4.9,
+        "revenueTtm": 135709000000,
+        "marketCap": 318169000000,
+        "divYield": 2.78,
+        "beta": 1.21,
+        "volRatio": 0.0003,
+        "yrHi": 65.23,
+        "yrHiDate": "08/17/26",
+        "yrLo": 43.55,
+        "yrLoDate": "12/16/26",
+        "fromHiPct": -29.311666411160513,
+        "fromLoPct": 5.878300803673944
+      },
+      "ok": true
+    },
+    {
+      "sym": "GD",
+      "label": "General Dynamics",
+      "stories": [
+        {
+          "title": "General Dynamics unit wins $11.36M Navy launcher system contract",
+          "link": "https://seekingalpha.com/news/4684189-general-dynamics-unit-wins-1136m-navy-launcher-system-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "summary": "",
+          "date": "2026-12-18T06:23:12.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 6,
+          "impact": null
+        }
+      ],
+      "grp": "defense",
+      "price": 359.28,
+      "prev": 358.97999999999996,
+      "change": 0.30000000000001137,
+      "changePct": 0.08357011532676233,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 21.14,
+        "fpe": 19.5,
+        "eps": 17,
+        "feps": 18.43,
+        "revenueTtm": 56520000000,
+        "marketCap": 97086000000,
+        "divYield": 1.77,
+        "beta": 0.28,
+        "volRatio": null,
+        "yrHi": 400,
+        "yrHiDate": "07/29/26",
+        "yrLo": 306.77,
+        "yrLoDate": "04/28/26",
+        "fromHiPct": -10.180000000000007,
+        "fromLoPct": 17.117058382501547
+      },
+      "ok": true
+    },
+    {
+      "sym": "RTX",
+      "label": "RTX",
+      "stories": [
+        {
+          "title": "RTX’s Raytheon wins $1.9B Patriot air defense contract for Germany (RTX)",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzhzQy05N212RW5pb0JWc1pNZjVycndVSzRWVjR6UUh3RF9CVGROY1dMSHBkNVdITHQ4X3BWQ3pJV2hfUmx4Z0NvSkJwOGhET0pUVTdlSmFBSXp2RWsxOGNUWTVUSWFRYW1kYjRvNjVMZnY5eThGdWd2VHVkV3hBUjA4UEJ5dFVTUEZRVnRsdmhnZ3ZPOUNCNkZIQnlaY01SR1FzSHB3?oc=5",
+          "summary": "RTX’s Raytheon wins $1.9B Patriot air defense contract for Germany (RTX) Seeking Alpha",
+          "date": "2026-12-17T15:13:29.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "RTX Dec 2026 170.000 put (RTX261231P00170000) interactive stock chart",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DVXMwZDk2WUJkREJaMi13YjByQ1RNa3JtZDJ3MmhiaW1yWGRtYzI0WEsxNnV0c3RKZEVQVktacENYWmlPaWZtdTUwdW0yd2ZuOE9pOWw3Y2pldWR4SVZFOFEwVXJlTm13azZhUg?oc=5",
+          "summary": "RTX Dec 2026 170.000 put (RTX261231P00170000) interactive stock chart Yahoo Finance UK",
+          "date": "2026-12-17T07:27:54.000Z",
+          "source": "Yahoo Finance UK",
+          "sources": [
+            "Yahoo Finance UK"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Nvidia RTX 50 series surpasses 10 percent Steam share one year after launch",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yQ0Q2WjlqN3NYNVBCZ2dySU5jcnZOV0d2OEhVSVhUXzU5N25JbzBBR0VhZ3hUU3BTWmo1NzRyWUVRRG0zbk9rcTJKb092QmdFWXJVRDBqNEFmcWZX?oc=5",
+          "summary": "Nvidia RTX 50 series surpasses 10 percent Steam share one year after launch 게임메카",
+          "date": "2026-12-17T03:50:11.000Z",
+          "source": "게임메카",
+          "sources": [
+            "게임메카"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "defense",
+      "price": 196.59,
+      "prev": 196.61,
+      "change": -0.020000000000010232,
+      "changePct": -0.010172422562438447,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 31.94,
+        "fpe": 25.25,
+        "eps": 6.16,
+        "feps": 7.79,
+        "revenueTtm": 95987000000,
+        "marketCap": 265286999999.99997,
+        "divYield": 1.49,
+        "beta": 0.28,
+        "volRatio": 0.0003,
+        "yrHi": 226.88,
+        "yrHiDate": "08/10/26",
+        "yrLo": 170.78,
+        "yrLoDate": "05/15/26",
+        "fromHiPct": -13.35066995768688,
+        "fromLoPct": 15.113010891205061
+      },
+      "ok": true
+    },
+    {
+      "sym": "LMT",
+      "label": "Lockheed Martin",
+      "stories": [
+        {
+          "title": "Lockheed Martin Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVGJUb3g2U2tKdGVYa2p0UEZwU2dzMzlZQUdadk9YZl94Qjltd1otczhIS2ZXZGN1Y1NGZFJIbzRoYlo4MDllY3ItTlhObTRDaW5kV29vQVJieDR3djJVVlNhU3BpZEtXaE1OSUJGLXduYnI0LXhPcXBZYVVseTZZZmFzUGJOdw?oc=5",
+          "summary": "Lockheed Martin Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events CryptoRank",
+          "date": "2026-12-18T03:53:44.000Z",
+          "source": "CryptoRank",
+          "sources": [
+            "CryptoRank"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Lockheed Martin Advances PAC-3 Edge Missile With Seeker Test",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWm9IMS1RbWlEbExTQUg0NFk5NUN0bnFRZl96c1ZsYXBPVmVqeGJ1eF9xcmlXdlEyaGcyQnF4c25DQ1FydjB4U081MDk0NnRNaVR4YlFwRzdnLUJOemM4REYzdVFKUXlhQmMyTnRfek5TRXVNNXdPWllPdlU0dVhLVkRMeUpwOUtDMDNCQkEyekZBMm5HbnZCODAtUlBQWWFyMmh4d3JDNVo3LWJiWmIxYkFkRQ?oc=5",
+          "summary": "Lockheed Martin Advances PAC-3 Edge Missile With Seeker Test marketscreener.com",
+          "date": "2026-12-17T17:11:30.000Z",
+          "source": "marketscreener.com",
+          "sources": [
+            "marketscreener.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Lockheed Martin Corporation (LOM.DE) stock price, news, quote and history",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHVFFvd2V5SkZ5ZjlZQ3dxQ3Q1MlJ3eXRqUVhXMDJvbElJeXhJeEhyMWplaE1jdU9xeGZBWHowOFZBcjlwX3I0c0xOaUFsSjhGLXIwTg?oc=5",
+          "summary": "Lockheed Martin Corporation (LOM.DE) stock price, news, quote and history Yahoo Finance UK",
+          "date": "2026-12-17T13:57:17.000Z",
+          "source": "Yahoo Finance UK",
+          "sources": [
+            "Yahoo Finance UK"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "defense",
+      "price": 582.65,
+      "prev": 578.3,
+      "change": 4.350000000000023,
+      "changePct": 0.7522047380252505,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 20.7,
+        "fpe": 18.22,
+        "eps": 28.15,
+        "feps": 31.98,
+        "revenueTtm": 79116000000,
+        "marketCap": 134595000000,
+        "divYield": 2.47,
+        "beta": 0.11,
+        "volRatio": 0.001,
+        "yrHi": 692,
+        "yrHiDate": "03/02/26",
+        "yrLo": 464.88,
+        "yrLoDate": "12/19/25",
+        "fromHiPct": -15.802023121387288,
+        "fromLoPct": 25.333419377043537
+      },
+      "ok": true
+    },
+    {
+      "sym": "GLW",
+      "label": "Corning",
+      "stories": [
+        {
+          "title": "Corning Inc. stock outperforms competitors on strong trading day",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1h6SnJRZnV4RDl2RVpwVUZCeG84T3hMTVdyQWNCRlpJLUtFMUtYdjZsZ3hIV1haOXpuZkV4MTR0MU04bmZVOXZtLXIwWElsbmdscHNmSzJsbDJLN3BPZHEtRzhCY0ZiQ0N3OUNNZkZzbU00ODhtY0ZWV1V0MzJEZ0JLRHFlZ0c0ZW40cFp6MmZxNXBfLUZFSmZSMjB3LW9DX1JnUGgzQVB6Z0RDbnMwbVQ4UXBQUlA1RVdhTlEyQXU?oc=5",
+          "summary": "Corning Inc. stock outperforms competitors on strong trading day MarketWatch",
+          "date": "2026-12-17T21:30:00.000Z",
+          "source": "MarketWatch",
+          "sources": [
+            "MarketWatch"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Corning Officer Verkleeren Proposes to Sell 24,060 Shares | GLW SEC Filing - Form 144",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbUgtaExRSW1sWTE5Z3YtS1lvMU1JcktDTU54WnpuSHZ4OU93Yno2SS1ueERQVm51QmNYUDZrcWV4SkpyVG5SSlV0MDVPOFVHNU50MXZFd1dvUGFVR0RKVWR4bkxBcDVEbE1BUXdLYjFGanVSR282bXBMU01nbERqX0ZQdWd5aGFualZaaVdxVHZnaVd3?oc=5",
+          "summary": "Corning Officer Verkleeren Proposes to Sell 24,060 Shares | GLW SEC Filing - Form 144 StockTitan",
+          "date": "2026-12-17T21:01:30.000Z",
+          "source": "StockTitan",
+          "sources": [
+            "StockTitan"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Corning climbs 6% amid broad market rally (GLW)",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzlwWXMyRHZBc2MyZjh3RDkzV1pIZ3BSU1EyV1hOZ3dvbEJBOS01VTB5c2oyWlZ6MGFzUW1HU0R6d3lzd0FOYzN6MXk1S01kVmpRcGR1ZGppTEprcG1RU1BNVXRLdEJCVnNxdnpYdWlnTktBUzFtZ2Z0Zzh2amJKRExFeWQxN243N0lIUkpZTQ?oc=5",
+          "summary": "Corning climbs 6% amid broad market rally (GLW) Seeking Alpha",
+          "date": "2026-12-17T17:56:35.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "semi",
+      "price": 111.99,
+      "prev": 105.58999999999999,
+      "change": 6.400000000000006,
+      "changePct": 6.061180035988262,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 45.46,
+        "fpe": 26.65,
+        "eps": 2.46,
+        "feps": 4.2,
+        "revenueTtm": 17719000000,
+        "marketCap": 96468000000,
+        "divYield": 1,
+        "beta": 1.27,
+        "volRatio": 0.0087,
+        "yrHi": 271.78,
+        "yrHiDate": "06/30/26",
+        "yrLo": 83.95,
+        "yrLoDate": "01/08/26",
+        "fromHiPct": -58.7938774008389,
+        "fromLoPct": 33.400833829660506
+      },
+      "ok": true
+    },
+    {
+      "sym": "LITE",
+      "label": "Lumentum",
+      "stories": [
+        {
+          "title": "B. Riley lowers Lumentum Holdings price target to $659, keeps neutral rating",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFYwMmRDQWdJLUVVaDQyc1RVSDdac1N2ZndnWF9hSFoyTVpqMmxBaHp6a19LYmJScnBRTW4ySVcxSmw0NExLVWsxeVNhMGU3NnBjbUx2eC1kYXN6cGVyUDFJS2R1aDB3YUI1ODY0MjVKRk9lanZRLVRrcUlxM3dJSmJNN2dRU1hjYnVHS0drT3BLc3BtdnEtelFwYUxHMjk2UF9PZ3h1SzJ5TC1Eb0hYMHMxRVFvb3k4SlVIMkhPZW4?oc=5",
+          "summary": "B. Riley lowers Lumentum Holdings price target to $659, keeps neutral rating scanx.trade",
+          "date": "2026-12-17T19:33:36.000Z",
+          "source": "scanx.trade",
+          "sources": [
+            "scanx.trade"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Lumentum Stocks Climb 8.89% as AI Optics Suppliers Rally",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNVBVUm1CUVdBZ2RqemxRRVNOTFk3QzVIWDRaZ1hKY3Rkb2NtV0htM1hoS3F4R1o3X09uVkVmZ0tWaVB3UFctb0RMM0xhTjRzeGU0czJwLWstc1VMS2VsSlhSSnV0YjlGMGNLSGNOUTNLM3A5NVViTm5FaExPYUJMeGJPZ1hTdWZ6TGQxSXdQRVV5NGpZUkNUZzFFUTNmbG9maVM0YTAyaTNTbVdzdTBzZHNzaWY1UQ?oc=5",
+          "summary": "Lumentum Stocks Climb 8.89% as AI Optics Suppliers Rally TradingView",
+          "date": "2026-12-17T17:51:46.000Z",
+          "source": "TradingView",
+          "sources": [
+            "TradingView"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Lumentum CEO defends $115 billion Marvell deal amid stock selloff",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUpXTU93UFRqYVlvazNqZVFyS09TNmNtRHRmakk3OHVxeEhoNmN0TmZ0UjZXd1NRbmFkbkNrUFhMb0ZHS1pvc0xIT3Ywc2FEUm5VZlpGSVV2STlDU3NjQVhUVUFocV9GOE1LMERWOFV4N3F2U3plc0NWOEpvX0Jrc3c2bmdvb2NzX0t2YURHcTJ0Y1FyckVrdzZTV1hsTXA4RXJNOXVRZ05QamZOb3ZVag?oc=5",
+          "summary": "Lumentum CEO defends $115 billion Marvell deal amid stock selloff scanx.trade",
+          "date": "2026-12-17T17:10:59.000Z",
+          "source": "scanx.trade",
+          "sources": [
+            "scanx.trade"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "semi",
+      "price": 699.42,
+      "prev": 630.4399999999999,
+      "change": 68.98000000000002,
+      "changePct": 10.941564621534171,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": -8.97,
+        "fpe": 23.84,
+        "eps": -77.94,
+        "feps": 29.34,
+        "revenueTtm": 3743000000,
+        "marketCap": 63437000000,
+        "divYield": null,
+        "beta": 1.63,
+        "volRatio": 0.0064,
+        "yrHi": 1143,
+        "yrHiDate": "10/09/26",
+        "yrLo": 317.44,
+        "yrLoDate": "01/16/26",
+        "fromHiPct": -38.80839895013124,
+        "fromLoPct": 120.33140120967741
+      },
+      "ok": true
+    },
+    {
+      "sym": "COHR",
+      "label": "Coherent",
+      "stories": [
+        {
+          "title": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVJTjRJYTQzVVVuUjhycG03NUVScXFIYzgzQ3NLWHdnRHFEdFkxcHNyMVRrMHdNVnpoUWdJQll2TDhhUkJJMVpJcnhWcFFtQVlqZncxMHZYNHpmVFgtUng0c0VLRmtudVBrWTQzNEJzS3FZMjRVaE91S2VKa1hkMHo2SHJ1RFZFLW9aSmFRM3gxbm5KWHpWTXFwaWVlQjF0b2loVDNPOGJMTWZ6?oc=5",
+          "summary": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears TIKR.com",
+          "date": "2026-12-17T23:26:34.000Z",
+          "source": "TIKR.com",
+          "sources": [
+            "TIKR.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Coherent Chief Strategy & Legal Officer Beard Sells 1,000 Shares",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd3JlVWJtalZEdUJPcXdJN0k1dUtFaVdEYk5CUTZnTEVkOTJkbHFlSXVQcHV3TU5vZlFoT2ljQTlvdDk4c2g4OWxiT3Njbmk3cnk1UHRFcEJ0RnpIR201MnRYWHpuYmZjWklBTE5ISFIyaHBMVVBkbDBJYVY3RHdrNVVqczVkMWJDT3pySTVrNTR4ZGNMT0U4NzY2bktfeUJUNUIwRkcxSjRCc28?oc=5",
+          "summary": "Coherent Chief Strategy & Legal Officer Beard Sells 1,000 Shares StockTitan",
+          "date": "2026-12-17T21:34:35.000Z",
+          "source": "StockTitan",
+          "sources": [
+            "StockTitan"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Coherent CFO Luther Sells 2,608 Common Shares",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQi05eTEzSjA5YmZ5ZDNJc3I1SkR6T2t3U0xid3NGSUtsLXJuR3pvSXNvbWROaTJmZFFUQzBURk9iUnkzaGYwMEZzZGhFb05iN0g3U3JYS3dVWUVoSEZMUzVTejFEaEFEZGhLeXA1bFJxMGEtT3NnS3UwbVZOaDV2dFlaWVpEX0lEeTBaZGxJZ2hGRmUxc3o0YzUyOG0zUk1FcHBTR0RsMThXMUk?oc=5",
+          "summary": "Coherent CFO Luther Sells 2,608 Common Shares StockTitan",
+          "date": "2026-12-17T21:32:42.000Z",
+          "source": "StockTitan",
+          "sources": [
+            "StockTitan"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        }
+      ],
+      "grp": "semi",
+      "price": 287.37,
+      "prev": 258.98,
+      "change": 28.389999999999986,
+      "changePct": 10.962236466136375,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 59.41,
+        "fpe": 24.6,
+        "eps": 4.84,
+        "feps": 11.68,
+        "revenueTtm": 7907000000,
+        "marketCap": 56600000000,
+        "divYield": null,
+        "beta": 2.09,
+        "volRatio": 0.0084,
+        "yrHi": 440,
+        "yrHiDate": "06/03/26",
+        "yrLo": 160.23,
+        "yrLoDate": "11/05/26",
+        "fromHiPct": -34.68863636363636,
+        "fromLoPct": 79.34843662235538
+      },
+      "ok": true
+    },
+    {
+      "sym": "ESTC",
+      "label": "Elastic",
+      "stories": [
+        {
+          "title": "Elastic N.V. (ESTC) Stock Price and Data",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3ZkhLdG1PaVZBR29XMXJqczFHVHdJUVp5Wm9VU0FzR3g0ajZBR0JIbzV0ZEhRSF9sdmI0RTg2ZVFCM0xwU2J0UGpfblp5cUpKeUY1R2JvUDZVNkNNMEZZSHBWc1BlbXRT?oc=5",
+          "summary": "Elastic N.V. (ESTC) Stock Price and Data Business Insider",
+          "date": "2026-12-17T00:15:00.000Z",
+          "source": "Business Insider",
+          "sources": [
+            "Business Insider"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Elastic CEO Ashutosh Kulkarni Sells 40,000 Shares",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGZfSXA4N3VGcDZKdUtHV2xPcFIzN29JZDZ3bHc5c3JNWGVZUFdteWx2WWpJOHRLaVRrRm00bTVfY1NjWFZRZGlvU1NiYkNjUUFjaXZYSjZGdC1vZHFzU2RyeW5LUDZEckNlMWRmMTk0RDFTTDhGZ2JXeF9tX1FxMTJTRXZQa1FBdUJuUVg0cmlmZHZ6d3FpS3phekVhV2FyaVg5ZzZMTTk?oc=5",
+          "summary": "Elastic CEO Ashutosh Kulkarni Sells 40,000 Shares StockTitan",
+          "date": "2026-12-16T22:01:29.000Z",
+          "source": "StockTitan",
+          "sources": [
+            "StockTitan"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Elastic Officer Kulkarni Proposes Sale of 10,000 Shares | ESTC SEC Filing - Form 144",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3RxOWpwMjAyV3REdVFpOFdCaW9NUG55VzlBaEE2bXF6NFpYdnNHOXphWmtKZDIzWXVQQXBUSjd5WjhWYUYxUW14eUcyeFE5Y3ZmZHpRTGVMVHl1SVpuNEJjbFo5VnFTcWRKVkpqQVBmUVBvdGVCUWp4V3Y2QTFwdk9JNFU2YjkwaXpMOHl6ZWlJdw?oc=5",
+          "summary": "Elastic Officer Kulkarni Proposes Sale of 10,000 Shares | ESTC SEC Filing - Form 144 StockTitan",
+          "date": "2026-12-16T21:14:34.000Z",
+          "source": "StockTitan",
+          "sources": [
+            "StockTitan"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "bigtech",
+      "price": 76.61,
+      "prev": 79.61,
+      "change": -3,
+      "changePct": -3.768370807687477,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 20.09,
+        "fpe": 21.13,
+        "eps": 3.81,
+        "feps": 3.63,
+        "revenueTtm": 1875000000,
+        "marketCap": 8098000000.000001,
+        "divYield": null,
+        "beta": 1.07,
+        "volRatio": null,
+        "yrHi": 108,
+        "yrHiDate": "08/28/26",
+        "yrLo": 42.05,
+        "yrLoDate": "04/10/26",
+        "fromHiPct": -29.064814814814817,
+        "fromLoPct": 82.18787158145066
+      },
+      "ok": true
+    },
+    {
+      "sym": "FUTU",
+      "label": "Futu",
+      "stories": [
+        {
+          "title": "FUTU Dec 2026 94.000 put (FUTU261231P00094000) Interactive Stock Chart - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NbkhvWGZkUEZtNTA1bU5fYURPaW1MQktwLUV1YWl2WEw0SUV6QzVGRk1XSmtYT2dYbl8tOXNWNm1OX2k1RmhhMGxNeVE1bTRWQnk5aDJqT283QXZzaWxDYnFsSkpqdzVmeWs0TmxB?oc=5",
+          "summary": "FUTU Dec 2026 94.000 put (FUTU261231P00094000) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+          "date": "2026-12-18T01:35:49.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "FUTU Dec 2026 84.000 put (FUTU261231P00084000) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lR2pWUUZhZi1mU1ZiRUhOTUtsS3JUMy1EcDBTZWRpWGlpbUQyQzVPVnRaQmZ2WGluMHFINXJLRUhLWFU2M2xPZnhhTXFXNk1MdXNueThNWEFZSWl6YnN6Q1hqNTdPUQ?oc=5",
+          "summary": "FUTU Dec 2026 84.000 put (FUTU261231P00084000) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-17T22:24:00.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "UP Fintech Holding Limited (TIGR) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLVNTckFBMVNpY0ZORFdiZm1HTU5zbUdkWUg3RHpha1FJX1o3OHpGcmRabnpuRmZRY0lXZ050aXpEZkxVZFUxTS1YQmx2WUItcXc?oc=5",
+          "summary": "UP Fintech Holding Limited (TIGR) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-17T20:01:55.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        }
+      ],
+      "grp": "finance",
+      "price": 89.81,
+      "prev": 87.26,
+      "change": 2.549999999999997,
+      "changePct": 2.9223011689204643,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 8.9,
+        "fpe": 0.84,
+        "eps": 10.09,
+        "feps": 106.37,
+        "revenueTtm": 3342000000,
+        "marketCap": 12591000000,
+        "divYield": 2.9,
+        "beta": 0.76,
+        "volRatio": 0.0063,
+        "yrHi": 189.38,
+        "yrHiDate": "01/12/26",
+        "yrLo": 80.5,
+        "yrLoDate": "05/22/26",
+        "fromHiPct": -52.57682965466258,
+        "fromLoPct": 11.565217391304351
+      },
+      "ok": true
+    },
+    {
+      "sym": "GAP",
+      "label": "Gap",
+      "stories": [],
+      "grp": "consumer",
+      "price": 19.76,
+      "prev": 19.85,
+      "change": -0.08999999999999986,
+      "changePct": -0.45340050377833685,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": 5.51,
+        "fpe": 8.02,
+        "eps": 3.58,
+        "feps": 2.47,
+        "revenueTtm": 15395000000,
+        "marketCap": 6959000000,
+        "divYield": 3.54,
+        "beta": 2.05,
+        "volRatio": 0.0005,
+        "yrHi": 29.36,
+        "yrHiDate": "02/20/26",
+        "yrLo": 18.11,
+        "yrLoDate": "06/30/26",
+        "fromHiPct": -32.6975476839237,
+        "fromLoPct": 9.11098840419659
+      },
+      "ok": true
+    },
+    {
+      "sym": "SFTBY",
+      "label": "SoftBank",
+      "stories": [
+        {
+          "title": "Key facts: SoftBank reports quarterly loss; OpenAI weighs IPO; chip rebound lifts shares",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX2ZrQUJKSmhqcVd4UUw3X2lxYWw0OE1yTWp6TGM3d1AwNDFvd2pnaHZvR2lXaXRBTmFKUTVWVzEyX1VZZ0xfVVpkNnF3cEgtVU95SEh5dDdfTFp2dUFXZ3NMdlYzd3NaNHRCVXhkMWlkdzR6NjVaZVZxZktMLTRjLVBURlNyUEF4Z3lDcU9IY3RySzluRWhob0FMWjRkUXF6cWhwbmNmVXk1OWJuUGtEVmRkU3FCeDRWYmU4MDFKajhSdUdLaHJZVHduRnJvamNMa1c3Zl9kdUVPdElTN0ZCUA?oc=5",
+          "summary": "Key facts: SoftBank reports quarterly loss; OpenAI weighs IPO; chip rebound lifts shares TradingView",
+          "date": "2026-12-18T00:00:00.000Z",
+          "source": "TradingView",
+          "sources": [
+            "TradingView"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Nikkei 225 Surges to 59,765.96 as SoftBank Jumps 11% and Chip Stocks Rally Ahead of the Bank of Japan Decision",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWEVhQ3lxZFF6OHhSZVJCRmx3ZVlJY2xfY1daRXRUWVNybU84MHZ6RkVvSlRfX2lhSUhZSWpyS2piYldJZjRQZF9BVDFaZkMyRkNsQXRpbldQRHU3dGpmM1lqTXFNVGdXdVEwX3ZDSnliNUpkaHpXZmNDc0FlSWd3SEhMR1RLYlVqVGlablU1QU1EZURrcVN4RDEtdVRPeEFRR3JJRjdFcGRianR5Sk9DQzZwSTVuZGZQRl9MSUk2MFd1X2pZNlROMFU1OGhFZlAzVjZ2cXd2NHlkRVl0b0N0R19aTQ?oc=5",
+          "summary": "Nikkei 225 Surges to 59,765.96 as SoftBank Jumps 11% and Chip Stocks Rally Ahead of the Bank of Japan Decision BBN Times",
+          "date": "2026-12-17T22:13:56.000Z",
+          "source": "BBN Times",
+          "sources": [
+            "BBN Times"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "ETFs Investing in SoftBank Group Corp. Unsponsored ADR Stocks",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMjNRbC0xVjQ5dGo1dGZsQzhBTTBkNXFGVGtIYlhpNDRKN2MzOXlsUzliSTlvTUpxMzdqVmpoeWg5RERkd2toQzJXcmhtei1YSXUwQTlWMk9LZlZQTnhFMlNqYw?oc=5",
+          "summary": "ETFs Investing in SoftBank Group Corp. Unsponsored ADR Stocks TradingView",
+          "date": "2026-12-17T18:08:11.000Z",
+          "source": "TradingView",
+          "sources": [
+            "TradingView"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        }
+      ],
+      "grp": "semi",
+      "price": 13.5,
+      "prev": 12,
+      "change": 1.5,
+      "changePct": 12.5,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": 0.25,
+        "beta": null,
+        "volRatio": null,
+        "yrHi": 28.97,
+        "yrHiDate": "06/01/26",
+        "yrLo": 7.85,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -53.40006903693476,
+        "fromLoPct": 71.97452229299364
+      },
+      "ok": true
+    },
+    {
+      "sym": "SPCX",
+      "label": "SpaceX",
+      "stories": [
+        {
+          "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+          "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+          "summary": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+          "date": "2026-12-17T21:40:31.000Z",
+          "source": "CNBC",
+          "sources": [
+            "CNBC",
+            "CNBC Tech",
+            "CNBC Politics"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 17,
+          "impact": null
+        },
+        {
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+          "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+          "date": "2026-12-17T23:33:36.000Z",
+          "source": "CNBC",
+          "sources": [
+            "CNBC",
+            "CNBC Tech"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 12,
+          "impact": null
+        },
+        {
+          "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVlvcUNoaTI4dU5hSVVQaG5YZTgzMm9Gd0RESW9fRGF4ZTVoY0FwNDlEbEhpMlFZSDVyQjhYRlNUdEhMa3BUTElLMkJtckI5WDM1M2JnZ1o2RHE2S0Q2R1g1VTdnNGp3b3B0NFhvMnNURGJkY1RqWDlrQ3BaZExUOHZPVTM?oc=5",
+          "summary": "",
+          "date": "2026-12-17T11:02:00.000Z",
+          "source": "Barron's",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "tech",
+          "keywords": [
+            "nvidia"
+          ],
+          "score": 11,
+          "impact": null
+        }
+      ],
+      "grp": "defense",
+      "price": 152.41,
+      "prev": 147.21,
+      "change": 5.199999999999989,
+      "changePct": 3.532368724950743,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": -619.8,
+        "fpe": null,
+        "eps": -0.25,
+        "feps": null,
+        "revenueTtm": 32043000000,
+        "marketCap": 2069999999999.9998,
+        "divYield": null,
+        "beta": null,
+        "volRatio": 0.0048,
+        "yrHi": 225.64,
+        "yrHiDate": "06/16/26",
+        "yrLo": 104.83,
+        "yrLoDate": "08/03/26",
+        "fromHiPct": -32.454352065236655,
+        "fromLoPct": 45.38777067633311
+      },
+      "ok": true
+    },
+    {
+      "sym": "SPY",
+      "label": "S&P 500 ETF",
+      "stories": [
+        {
+          "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObzR1THI3Ri1ENGNOYm5QY3NOdWlCMDRSSUdiUWFod0M3N0YtUXdwUkhacEF5T04zeGRVdmtieUtiLUVDVmJmUV9zOUs3LU5CLUJrVDBjTmJOUEx2RUY1aTFlUEV2anV1WHJNSk8zdENsTXI1TGtXdXZOM0tUVmFLckUxSWF5SktUNERXaWxKbUVuUnE2bTVjZjJGLW5iUngtS1J2YVp1S3MyUTdwWk5GOUFpU045RDhiVzZfZzZGc00yVm5DazBUajBmRzEyZXJTQ2J3VHY2dXFRNlNnS0twWGFaUXVCUWpwWnAyZ2d3VVdBQXpzWVdB?oc=5",
+          "summary": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 The Globe and Mail",
+          "date": "2026-12-18T04:20:50.000Z",
+          "source": "The Globe and Mail",
+          "sources": [
+            "The Globe and Mail"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcHgzWVZQREp5SXRzWGFhbzExeGVlN3pfSnp2S3I3OE5SZEp2NlZ4eFVMQzFEYWV6RFBaOUZVRjA5YmNBcXFlUzYtSHVCNFFrOXdtREJObzdWbFBwZHlqejBLWUZqVjJhbS0wTUtUTWpPd3hIbjVaNF9BWFBOOFJSWS1oWnZBOUZ1RzRad3pucw?oc=5",
+          "summary": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today Yahoo Finance",
+          "date": "2026-12-18T03:50:00.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "Joel Greenblatt Wrote ‘The Little Book That Beats the Market.’ His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDBoQXItT0tDLU12WFhadFBSb3ZuUjZuQmtxLWJJaFR0TGFqNk9yZ1l5eW5RVzFON1VHeU5uVzVkQ09NSGQ2UTZzb0tVSGxpNTIwNndhVFFaakdaQURBcklNbmhFcklEdmNNbjlZWVZPUHpISnRjVExYWEwxOUNIdFQwa1FIc2RYNWFyUGUzb1ZvcG1ydnA0bWxRTlRQOFk?oc=5",
+          "summary": "Joel Greenblatt Wrote ‘The Little Book That Beats the Market.’ His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020 Yahoo Finance",
+          "date": "2026-12-17T21:33:25.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        }
+      ],
+      "grp": "index",
+      "price": 719.14,
+      "prev": 696.15,
+      "change": 22.99000000000001,
+      "changePct": 3.3024491848021276,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 632902000000,
+        "divYield": 1.05,
+        "beta": 1.01,
+        "volRatio": 0.0054,
+        "yrHi": 781.62,
+        "yrHiDate": "10/06/26",
+        "yrLo": 629.28,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -7.99365420536834,
+        "fromLoPct": 14.279811848461737
+      },
+      "ok": true
+    },
+    {
+      "sym": "QQQ",
+      "label": "Nasdaq 100 ETF",
+      "stories": [
+        {
+          "title": "Nvidia Stock (NVDA) Rises 11.8% on Reports of Anthropic Deal (Dec 17)",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3BJdDZaSU5aSDRNMFJDbUk1V3FXNFM2bjZnc0lSTVV4QkFub2NHS18zb0J1TUJGWE5rRUtaYzk0QlhFOXlMSy1KUWlRclpFc09KYkZQR3lWeElZbF9jcTlUcDNkaUhZV1dkbnhQazFMUlJJNTZRSTdPT0JkVXJMag?oc=5",
+          "summary": "Nvidia Stock (NVDA) Rises 11.8% on Reports of Anthropic Deal (Dec 17) Gotrade",
+          "date": "2026-12-18T03:00:00.000Z",
+          "source": "Gotrade",
+          "sources": [
+            "Gotrade"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "These 3 ETFs Have More than 13% Upside, According to the AI Analyst",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbl9uN0ZxTkZrcmt6WEo4RXlfTU9aWEJpaWFEVFZvTFpNanZDS29xbFBVNWhjNVk0ZUtFRVVOSjNPVnZSc2VSVWhMaXVITDZscUVqS0lvUTgweW9PUC1WdnNnbHVXQm5Ga0wtZWoyV0tGZkdPYVo3Qy1XeE1LQk83ZTFxNjJOWTNMWDZWWUMwSW1tV2ZaY0ZtSWR2OA?oc=5",
+          "summary": "These 3 ETFs Have More than 13% Upside, According to the AI Analyst TipRanks",
+          "date": "2026-12-18T01:57:43.000Z",
+          "source": "TipRanks",
+          "sources": [
+            "TipRanks"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "iShares NASDAQ 100 ETF Shs Cert Deposito Arg Repr 0.333333 Shs Financial Statements – BCBA:ILITC",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLS2FrWGd4NVdXN3hnOGhsMENlVVRaMnlZTmFCSjNFRzJ2S1V0ajBCVmtuNTV6R1ltRlpsX1BVNGxEeEZMekNoR3BDWmVRM0VqUnAtQTVYc1VtRlBoZTZXeDR2UEtTQjRCcmdrWGRKYzZKMk9CQUE?oc=5",
+          "summary": "iShares NASDAQ 100 ETF Shs Cert Deposito Arg Repr 0.333333 Shs Financial Statements – BCBA:ILITC TradingView",
+          "date": "2026-12-17T19:33:53.000Z",
+          "source": "TradingView",
+          "sources": [
+            "TradingView"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        }
+      ],
+      "grp": "index",
+      "price": 667.39,
+      "prev": 638.9399999999999,
+      "change": 28.450000000000045,
+      "changePct": 4.452687263279815,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 317210000000,
+        "divYield": 0.46,
+        "beta": 1.06,
+        "volRatio": 0.0093,
+        "yrHi": 762.86,
+        "yrHiDate": "10/06/26",
+        "yrLo": 555.6,
+        "yrLoDate": "03/30/26",
+        "fromHiPct": -12.51474713577852,
+        "fromLoPct": 20.12059035277177
+      },
+      "ok": true
+    },
+    {
+      "sym": "SOXL",
+      "label": "Bán dẫn 3x",
+      "stories": [],
+      "grp": "semi",
+      "price": 45.1,
+      "prev": 35.96,
+      "change": 9.14,
+      "changePct": 25.417130144605117,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": null,
+        "divYield": 0.21,
+        "beta": null,
+        "volRatio": 0.0579,
+        "yrHi": 302,
+        "yrHiDate": "06/22/26",
+        "yrLo": 24.61,
+        "yrLoDate": "11/25/26",
+        "fromHiPct": -85.0662251655629,
+        "fromLoPct": 83.25883787078425
+      },
+      "ok": true
+    },
+    {
+      "sym": "XLF",
+      "label": "Tài chính ETF",
+      "stories": [],
+      "grp": "finance",
+      "price": 54.25,
+      "prev": 53.17,
+      "change": 1.0799999999999983,
+      "changePct": 2.0312206131277004,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 39361000000,
+        "divYield": 1.52,
+        "beta": 1.16,
+        "volRatio": 0.0002,
+        "yrHi": 60.04,
+        "yrHiDate": "11/05/26",
+        "yrLo": 47.67,
+        "yrLoDate": "03/27/26",
+        "fromHiPct": -9.6435709526982,
+        "fromLoPct": 13.803230543318644
+      },
+      "ok": true
+    },
+    {
+      "sym": "ITA",
+      "label": "Quốc phòng ETF",
+      "stories": [],
+      "grp": "defense",
+      "price": 71.5,
+      "prev": 70.12,
+      "change": 1.3799999999999955,
+      "changePct": 1.9680547632629712,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 1223000000,
+        "divYield": 0.4,
+        "beta": 1.18,
+        "volRatio": null,
+        "yrHi": 85.53,
+        "yrHiDate": "08/06/26",
+        "yrLo": 65.79,
+        "yrLoDate": "10/23/26",
+        "fromHiPct": -16.403601075645973,
+        "fromLoPct": 8.679130566955454
+      },
+      "ok": true
+    },
+    {
+      "sym": "USO",
+      "label": "Dầu ETF",
+      "stories": [],
+      "grp": "index",
+      "price": 136.02,
+      "prev": 132.34,
+      "change": 3.680000000000007,
+      "changePct": 2.7807163367084833,
+      "asOf": "2026-12-17",
+      "src": "cnbc",
+      "fund": {
+        "pe": null,
+        "fpe": null,
+        "eps": null,
+        "feps": null,
+        "revenueTtm": null,
+        "marketCap": 9185000000,
+        "divYield": null,
+        "beta": 1.35,
+        "volRatio": 0.0042,
+        "yrHi": 171.82,
+        "yrHiDate": "10/30/26",
+        "yrLo": 67.1,
+        "yrLoDate": "12/18/25",
+        "fromHiPct": -20.835758351763463,
+        "fromLoPct": 102.71236959761553
+      },
+      "ok": true
+    }
+  ],
+  "meta": {
+    "feeds": 24,
+    "scanned": 852,
+    "inWindow": 586,
+    "clusters": 523,
+    "relevant": 91,
+    "published": 28,
+    "llm": null,
+    "llmError": null,
+    "marketOk": 48
+  }
+}

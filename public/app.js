@@ -369,7 +369,7 @@ function hotNow(d, compact) {
   ].filter(Boolean);
   if (!boxes.length) return "";
 
-  return `<section class="hotnow"><h2 class="sec">Điểm nóng hôm nay<span class="n">quét ${mv.scanned} mã S&amp;P 500 · ${esc(mv.session || "")}</span></h2>
+  return `<section class="hotnow"><h2 class="sec">Điểm nóng hôm nay<span class="n">quét ${mv.scanned} mã toàn thị trường Mỹ · ${esc(mv.session || "")}</span></h2>
     <div class="hot-grid">${boxes.join("")}</div></section>`;
 }
 

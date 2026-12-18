@@ -88,7 +88,7 @@ async function main() {
   const groupNews = Object.fromEntries(WATCH_GROUPS.map(g => [g.id, matchThemes(news.allClusters, g.themes)]));
   console.log(`  tin ngành: ${WATCH_GROUPS.map(g => `${g.id} ${groupNews[g.id].length}`).join(", ")}`);
 
-  console.log("• Quét điểm nóng toàn S&P 500…");
+  console.log("• Quét điểm nóng toàn thị trường Mỹ…");
   let movers = await getMovers().catch(e => (console.warn(`  ! điểm nóng: ${e.message}`), null));
   if (movers) {
     // Gộp bốn nhóm, khử trùng mã, rồi khớp tin — một mã có thể vừa tăng mạnh vừa đột biến khối lượng.

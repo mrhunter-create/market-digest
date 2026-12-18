@@ -372,6 +372,11 @@ function moversPrompt(movers, session) {
     const px = [`${m.changePct >= 0 ? "+" : ""}${m.changePct}%`];
     if (m.extPct != null) px.push(`${m.extPct >= 0 ? "+" : ""}${m.extPct}% ${m.extType}`);
     if (m.volRatio != null && m.volRatio >= 1.5) px.push(`khối lượng ${m.volRatio.toFixed(1)}x trung bình`);
+    if (m.gapPct != null && Math.abs(m.gapPct) >= 3) px.push(`mở cửa nhảy ${m.gapPct >= 0 ? "+" : ""}${m.gapPct.toFixed(1)}%`);
+    if (m.peakPct != null && m.changePct != null && m.peakPct - m.changePct >= 5)
+      px.push(`đỉnh trong phiên +${m.peakPct.toFixed(1)}% rồi tụt về mức đóng cửa`);
+    if (m.troughPct != null && m.changePct != null && m.changePct - m.troughPct >= 5)
+      px.push(`đáy trong phiên ${m.troughPct.toFixed(1)}% rồi hồi lại`);
     const news = (m.stories || []).map(s => `      - ${s.title}`).join("\n");
     return `[${i}] ${m.sym} ${m.name} (${m.sector})  ${px.join(", ")}\n${news || "      - (không có tin trong ngày)"}`;
   }).join("\n\n");
@@ -385,7 +390,7 @@ Với MỖI mã, trả về DUY NHẤT một object JSON:
 { "m": [
   { "id": 0,
     "why": "1-2 câu: vì sao mã này biến động mạnh. Có tin thì bám vào tin. Không có tin thì nói rõ là không có tin riêng và nêu khả năng từ bối cảnh ngành — mở đầu bằng (nền) nếu dựa vào kiến thức nền.",
-    "spread": "1 câu: biến động này là chuyện riêng của công ty hay cả nhóm ngành đang chạy cùng chiều" } ] }
+    "spread": "1 câu: biến động này là chuyện riêng của công ty hay cả nhóm ngành đang chạy cùng chiều. Nếu mã vọt lên rồi tụt lại (hoặc ngược lại), nói rõ điều đó nghĩa là gì." } ] }
 Phải có đúng một mục cho mỗi id từ 0 đến ${movers.length - 1}. Không khuyến nghị mua bán.`;
 }
 

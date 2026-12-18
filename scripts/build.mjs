@@ -95,7 +95,8 @@ async function main() {
     const seen = new Set();
     const pick = [];
     for (const [kind, rows] of [["gainer", movers.gainers], ["loser", movers.losers],
-                                ["volume", movers.volume], ["extended", movers.extended]]) {
+                                ["swing", movers.swing], ["volume", movers.volume],
+                                ["extended", movers.extended]]) {
       for (const r of rows) {
         if (seen.has(r.sym)) continue;
         seen.add(r.sym);
@@ -106,7 +107,8 @@ async function main() {
     const bySym = new Map(withNews.map(m => [m.sym, m]));
     const attach = rows => rows.map(r => bySym.get(r.sym) || r);
     movers = { ...movers, gainers: attach(movers.gainers), losers: attach(movers.losers),
-               volume: attach(movers.volume), extended: attach(movers.extended), picked: withNews };
+               swing: attach(movers.swing), volume: attach(movers.volume),
+               extended: attach(movers.extended), picked: withNews };
     console.log(`  ${movers.scanned} mã • ${movers.session} • ${withNews.length} điểm nóng • ${withNews.filter(m => m.stories.length).length} có tin`);
   }
 
@@ -137,11 +139,11 @@ async function main() {
     if (movers && prevFull.movers) {
       // Giá điểm nóng là của lần này; phần giải thích lấy lại của lần full.
       const prevWhy = new Map();
-      for (const k of ["gainers", "losers", "volume", "extended"])
+      for (const k of ["gainers", "losers", "swing", "volume", "extended"])
         for (const r of (prevFull.movers[k] || [])) if (r.why) prevWhy.set(r.sym, { why: r.why, spread: r.spread });
       const add = rows => rows.map(r => ({ ...r, ...(prevWhy.get(r.sym) || {}) }));
       movers = { ...movers, gainers: add(movers.gainers), losers: add(movers.losers),
-                 volume: add(movers.volume), extended: add(movers.extended) };
+                 swing: add(movers.swing), volume: add(movers.volume), extended: add(movers.extended) };
     }
     const prevBySym = new Map((prevFull.watch || []).map(w => [w.sym, w]));
     edited.watch = edited.watch.map(w => {
@@ -160,7 +162,7 @@ async function main() {
       const bySym = new Map(movers.picked.map((m, i) => [m.sym, why.get(i)]).filter(([, v]) => v));
       const add = rows => rows.map(r => ({ ...r, ...(bySym.get(r.sym) || {}) }));
       movers = { ...movers, gainers: add(movers.gainers), losers: add(movers.losers),
-                 volume: add(movers.volume), extended: add(movers.extended) };
+                 swing: add(movers.swing), volume: add(movers.volume), extended: add(movers.extended) };
       console.log(`  ${why.size}/${movers.picked.length} điểm nóng có phân tích`);
     }
     if (mErr.length) edited.llmError = [edited.llmError, ...mErr].filter(Boolean).join(" | ").slice(0, 600);

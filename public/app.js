@@ -343,6 +343,10 @@ function hotNow(d, compact) {
     const meta = [];
     if (kind === "extended" && m.changePct != null) meta.push(`phiên trước ${pct(m.changePct)}`);
     if (kind === "volume" && m.volRatio) meta.push(`khối lượng ${nf(1, 1).format(m.volRatio)}× trung bình`);
+    // Mã vọt lên rồi tụt lại là chuyện đáng kể mà mức đóng cửa giấu mất.
+    if (m.gapPct != null && Math.abs(m.gapPct) >= 3) meta.push(`mở cửa ${pct(m.gapPct)}`);
+    if (m.peakPct != null && m.changePct != null && m.peakPct - m.changePct >= 3) meta.push(`đỉnh ${pct(m.peakPct)}`);
+    if (m.troughPct != null && m.changePct != null && m.changePct - m.troughPct >= 3) meta.push(`đáy ${pct(m.troughPct)}`);
     if (m.sector) meta.push(m.sector);
     return `<div class="mv"><div class="r">
         <span class="s">${esc(m.sym)}</span><span class="n">${esc(m.name)}</span>
@@ -360,6 +364,7 @@ function hotNow(d, compact) {
     box("Tăng mạnh nhất", "gainer", mv.gainers, "up"),
     box("Giảm sâu nhất", "loser", mv.losers, "down"),
     box(`Biến động ${esc(mv.session || "ngoài giờ")}`, "extended", mv.extended, "ext"),
+    box("Dao động dữ dội trong phiên", "swing", mv.swing, "sw"),
     box("Khối lượng đột biến", "volume", mv.volume, "vol"),
   ].filter(Boolean);
   if (!boxes.length) return "";

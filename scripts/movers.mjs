@@ -51,7 +51,7 @@ async function quoteBatch(symbols) {
  * - volume: khối lượng vượt trung bình 10 phiên nhiều nhất (dấu hiệu "đột biến")
  * - extended: biến động mạnh nhất NGOÀI GIỜ (phiên đêm / trước giờ mở cửa)
  */
-export async function getMovers({ top = 6 } = {}) {
+export async function getMovers({ top = 8 } = {}) {
   let list;
   try { list = await universe(); }
   catch (e) { console.warn(`  ! danh sách S&P 500: ${e.message}`); return null; }
@@ -70,9 +70,19 @@ export async function getMovers({ top = 6 } = {}) {
   const shaped = rows.filter(q => q.code === 0).map(q => {
     const u = byName.get(q.symbol) || {};
     const ext = q.ExtendedMktQuote || null;
+    // Chỉ so giá đóng cửa là bỏ sót phần kịch tính nhất: Moderna 17/12 nhảy gap +18,7%
+    // lúc mở cửa, chạm +27,9% trong phiên, rồi đóng +9,6% — xếp hạng 7 nên rớt top 6.
+    // Trước giờ mở cửa CNBC trả open/high/low = 0.00 (phiên chưa chạy). Coi 0 là KHÔNG CÓ,
+    // nếu không công thức ra -100% và lọt vào prompt thành "mở cửa nhảy -100%".
+    const prev = num(q.previous_day_closing);
+    const pos = v => (v != null && v > 0 ? v : null);
+    const rel = v => (prev && pos(v) != null ? ((v - prev) / prev) * 100 : null);
+    const peakPct = rel(num(q.high)), troughPct = rel(num(q.low)), gapPct = rel(num(q.open));
     return {
       sym: q.symbol, name: u.name || q.shortName || q.symbol, sector: u.sector || "",
       price: num(q.last), changePct: num(q.change_pct), change: num(q.change),
+      gapPct, peakPct, troughPct,
+      swing: peakPct != null && troughPct != null ? peakPct - troughPct : null,
       // pcttendayvol của CNBC KHÔNG phải tỷ lệ (trả 2.0E-4 khi volume/TB = 0,65) -> tự tính
       volRatio: (() => { const v = bulk(q.volume), a = bulk(q.tendayavgvol); return v && a ? v / a : null; })(),
       volume: q.volume_alt || null, avgVolume: q.tendayavgvol || null,
@@ -93,6 +103,15 @@ export async function getMovers({ top = 6 } = {}) {
   const byExt = shaped.filter(r => r.extPct != null && Math.abs(r.extPct) >= 1)
     .sort((a, b) => Math.abs(b.extPct) - Math.abs(a.extPct));
 
+  // Dao động dữ dội: biên độ đỉnh-đáy lớn, và cách xa mức đóng cửa — tức mã đã vọt lên
+  // hoặc rơi sâu rồi quay đầu. Loại mã nào đã nằm trong top tăng/giảm để khỏi trùng.
+  const topSyms = new Set([...byPct.slice(0, top), ...byPct.slice(-top)].map(r => r.sym));
+  const bySwing = !regularOpen ? [] : shaped
+    .filter(r => r.swing != null && r.swing >= 8 && !topSyms.has(r.sym))
+    .filter(r => Math.max(Math.abs((r.peakPct ?? 0) - (r.changePct ?? 0)),
+                          Math.abs((r.troughPct ?? 0) - (r.changePct ?? 0))) >= 5)
+    .sort((a, b) => b.swing - a.swing);
+
   return {
     marketStatus: status,
     session: SESSION[status] || null,
@@ -101,5 +120,6 @@ export async function getMovers({ top = 6 } = {}) {
     losers: byPct.slice(-top).reverse(),
     volume: byVol.slice(0, top),
     extended: byExt.slice(0, top),
+    swing: bySwing.slice(0, top),
   };
 }

@@ -427,6 +427,7 @@ details.deep .dg div.w b{color:var(--calm)} details.deep .dg div.l b{color:var(-
 .hb h4 span{font-family:var(--mono); font-weight:400; letter-spacing:0; color:var(--ink-3); text-transform:none}
 .hb.up h4{color:var(--up)} .hb.down h4{color:var(--down)}
 .hb.vol h4{color:var(--watch)} .hb.ext h4{color:var(--accent)}
+.hb.sw h4{color:var(--ink-2)}
 .mv{padding:9px 0; border-bottom:1px solid var(--rule-2)}
 .mv:last-child{border-bottom:0}
 .mv .r{display:flex; align-items:baseline; gap:9px}

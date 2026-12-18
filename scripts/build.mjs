@@ -2,10 +2,11 @@ import { writeFile, readFile, mkdir, readdir, rm } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { getMarket, getWatchQuotes } from "./market.mjs";
-import { getNews, matchWatchlist, fetchTickerNews, matchThemes } from "./news.mjs";
+import { getNews, matchWatchlist, fetchTickerNews, matchThemes, matchMovers } from "./news.mjs";
+import { getMovers } from "./movers.mjs";
 import { getCalendar } from "./calendar.mjs";
 import { computeSignals } from "./signals.mjs";
-import { editorialize, llmEnabled } from "./llm.mjs";
+import { editorialize, analyseMovers, llmEnabled } from "./llm.mjs";
 import { CATEGORIES, FEEDS, TICKER_GROUPS, WATCHLIST, WATCH_GROUPS } from "./sources.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -87,6 +88,28 @@ async function main() {
   const groupNews = Object.fromEntries(WATCH_GROUPS.map(g => [g.id, matchThemes(news.allClusters, g.themes)]));
   console.log(`  tin ngành: ${WATCH_GROUPS.map(g => `${g.id} ${groupNews[g.id].length}`).join(", ")}`);
 
+  console.log("• Quét điểm nóng toàn S&P 500…");
+  let movers = await getMovers().catch(e => (console.warn(`  ! điểm nóng: ${e.message}`), null));
+  if (movers) {
+    // Gộp bốn nhóm, khử trùng mã, rồi khớp tin — một mã có thể vừa tăng mạnh vừa đột biến khối lượng.
+    const seen = new Set();
+    const pick = [];
+    for (const [kind, rows] of [["gainer", movers.gainers], ["loser", movers.losers],
+                                ["volume", movers.volume], ["extended", movers.extended]]) {
+      for (const r of rows) {
+        if (seen.has(r.sym)) continue;
+        seen.add(r.sym);
+        pick.push({ ...r, kind });
+      }
+    }
+    const withNews = matchMovers(news.allClusters, pick);
+    const bySym = new Map(withNews.map(m => [m.sym, m]));
+    const attach = rows => rows.map(r => bySym.get(r.sym) || r);
+    movers = { ...movers, gainers: attach(movers.gainers), losers: attach(movers.losers),
+               volume: attach(movers.volume), extended: attach(movers.extended), picked: withNews };
+    console.log(`  ${movers.scanned} mã • ${movers.session} • ${withNews.length} điểm nóng • ${withNews.filter(m => m.stories.length).length} có tin`);
+  }
+
   console.log("• Lấy lịch phiên tới…");
   const calendar = await getCalendar(now).catch(e => (console.warn(`  ! lịch: ${e.message}`), null));
   console.log(calendar
@@ -111,6 +134,15 @@ async function main() {
     edited.feature = prevFull.feature || null;
     edited.links = prevFull.links || [];
     edited.watchGroups = prevFull.watchGroups || [];
+    if (movers && prevFull.movers) {
+      // Giá điểm nóng là của lần này; phần giải thích lấy lại của lần full.
+      const prevWhy = new Map();
+      for (const k of ["gainers", "losers", "volume", "extended"])
+        for (const r of (prevFull.movers[k] || [])) if (r.why) prevWhy.set(r.sym, { why: r.why, spread: r.spread });
+      const add = rows => rows.map(r => ({ ...r, ...(prevWhy.get(r.sym) || {}) }));
+      movers = { ...movers, gainers: add(movers.gainers), losers: add(movers.losers),
+                 volume: add(movers.volume), extended: add(movers.extended) };
+    }
     const prevBySym = new Map((prevFull.watch || []).map(w => [w.sym, w]));
     edited.watch = edited.watch.map(w => {
       const o = prevBySym.get(w.sym);
@@ -119,6 +151,19 @@ async function main() {
       const { state, whySubjective, position, valuation, risk, outlook, changeView, tone, links } = o;
       return { ...w, state, whySubjective, position, valuation, risk, outlook, changeView, tone, links };
     });
+  }
+
+  // Phân tích nhanh từng điểm nóng (một lượt LLM cho cả danh sách).
+  if (movers?.picked?.length && MODE !== "light") {
+    const { out: why, errors: mErr } = await analyseMovers(movers.picked, movers.session);
+    if (why.size) {
+      const bySym = new Map(movers.picked.map((m, i) => [m.sym, why.get(i)]).filter(([, v]) => v));
+      const add = rows => rows.map(r => ({ ...r, ...(bySym.get(r.sym) || {}) }));
+      movers = { ...movers, gainers: add(movers.gainers), losers: add(movers.losers),
+                 volume: add(movers.volume), extended: add(movers.extended) };
+      console.log(`  ${why.size}/${movers.picked.length} điểm nóng có phân tích`);
+    }
+    if (mErr.length) edited.llmError = [edited.llmError, ...mErr].filter(Boolean).join(" | ").slice(0, 600);
   }
 
   // Tin ra SAU giờ đóng cửa Mỹ (16:00 ET) chưa được phản ánh vào giá chốt phiên — đánh dấu để người đọc biết.
@@ -147,6 +192,7 @@ async function main() {
     watchGroupDefs: WATCH_GROUPS.map(({ id, label }) => ({ id, label })),
     groupNews: edited.groupNewsVi || Object.fromEntries(Object.entries(groupNews).map(([k, v]) => [k, v.map(c => ({ title: c.title, link: c.link, source: c.source, date: c.date }))])),
     calendar,
+    movers: movers ? (({ picked, ...rest }) => rest)(movers) : null,
     market,
     signals,
     tickerGroups: TICKER_GROUPS,

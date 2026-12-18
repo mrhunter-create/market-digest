@@ -182,6 +182,39 @@ Mười lượt LLM (phân tích, tin, liên kết, 6 nhóm danh mục, tin nón
 chờ khi dính 429, vì gói Groq miễn phí chỉ 8.000 token/phút. Muốn phân tích sâu
 hơn với nhiều tin hơn, đổi `LLM_BASE_URL` sang nhà cung cấp có hạn mức lớn hơn.
 
+## Điểm nóng hôm nay
+
+`scripts/movers.mjs` quét **toàn bộ S&P 500** mỗi lần chạy để tìm mã biến động mạnh nhất.
+
+Không dùng API "top gainers" của bên nào: Yahoo screener chặn IP (429), Nasdaq movers
+treo (timeout), stockanalysis trả 404. Thay vào đó lấy danh sách cổ phiếu S&P 500 từ
+[datasets/s-and-p-500-companies](https://github.com/datasets/s-and-p-500-companies) rồi
+**tự tính** bằng CNBC quote API — thứ đã chạy ổn định nhiều tháng. 501 mã chia 5 lô,
+tổng **~3 giây**.
+
+Bốn nhóm:
+
+| Nhóm | Tiêu chí |
+|---|---|
+| Tăng mạnh nhất | top 6 theo `% thay đổi` phiên chính |
+| Giảm sâu nhất | bottom 6 theo `% thay đổi` phiên chính |
+| Biến động ngoài giờ | `ExtendedMktQuote`, lọc ≥1% — phiên đêm / trước giờ mở cửa |
+| Khối lượng đột biến | khối lượng ≥1,5× trung bình 10 phiên **và** giá động ≥1% |
+
+Hai điểm cần biết khi đọc code:
+
+- `curmktstatus` cho biết đang ở `PRE_MKT` / `REG_MKT` / `POST_MKT`. Khối lượng đột biến
+  chỉ tính khi phiên chính đã chạy — trước giờ mở cửa khối lượng luôn gần 0 nên tỷ lệ vô
+  nghĩa, nhóm này sẽ rỗng.
+- `pcttendayvol` của CNBC **không phải** tỷ lệ khối lượng (trả `2.0E-4` khi tỷ lệ thật là
+  0,65). Tự tính `volume / tendayavgvol`.
+
+Mỗi điểm nóng được khớp tin (`matchMovers`, theo tên công ty đã bỏ hậu tố pháp lý) và đi
+qua một lượt LLM (`analyseMovers`) viết *vì sao biến động* và *riêng công ty hay cả ngành*.
+Bản `light` dùng lại phần giải thích của lần `full`, giá thì vẫn là của lần chạy đó.
+
+Hiện ở trang **Tổng quan** (rút gọn, 3 mã mỗi nhóm) và trang **Thị trường** (đầy đủ).
+
 ## Danh mục theo dõi — phân tích theo nhóm ngành
 
 `WATCHLIST` + `WATCH_GROUPS` trong `scripts/sources.mjs`. 30 mã chia 6 nhóm: bán dẫn &

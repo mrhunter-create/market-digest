@@ -331,6 +331,43 @@ function deepBlock(x, label) {
   </div></details>`;
 }
 
+
+/* ── điểm nóng hôm nay ── */
+function hotNow(d, compact) {
+  const mv = d.movers;
+  if (!mv) return "";
+  const pct = v => `${v > 0 ? "+" : ""}${nf(2, 2).format(v)}%`;
+  const cls = v => v > 0 ? "up" : v < 0 ? "down" : "flat";
+  const row = (m, kind) => {
+    const main = kind === "extended" ? m.extPct : m.changePct;
+    const meta = [];
+    if (kind === "extended" && m.changePct != null) meta.push(`phiên trước ${pct(m.changePct)}`);
+    if (kind === "volume" && m.volRatio) meta.push(`khối lượng ${nf(1, 1).format(m.volRatio)}× trung bình`);
+    if (m.sector) meta.push(m.sector);
+    return `<div class="mv"><div class="r">
+        <span class="s">${esc(m.sym)}</span><span class="n">${esc(m.name)}</span>
+        <span class="p ${cls(main)}">${main == null ? "—" : pct(main)}</span></div>
+      ${meta.length ? `<div class="meta">${esc(meta.join(" · "))}</div>` : ""}
+      ${!compact && m.why ? `<div class="why">${esc(m.why)}</div>` : ""}
+      ${!compact && m.spread ? `<div class="spread">${esc(m.spread)}</div>` : ""}
+      ${!compact && m.stories?.length ? `<ul>${m.stories.map(s => `<li><a href="${esc(s.link)}" target="_blank" rel="noopener noreferrer">${esc(s.titleVi || s.title)}</a></li>`).join("")}</ul>` : ""}
+    </div>`;
+  };
+  const box = (title, kind, rows, c) => rows?.length
+    ? `<div class="hb ${c}"><h4>${title}<span>${rows.length} mã</span></h4>${rows.slice(0, compact ? 3 : 99).map(m => row(m, kind)).join("")}</div>` : "";
+
+  const boxes = [
+    box("Tăng mạnh nhất", "gainer", mv.gainers, "up"),
+    box("Giảm sâu nhất", "loser", mv.losers, "down"),
+    box(`Biến động ${esc(mv.session || "ngoài giờ")}`, "extended", mv.extended, "ext"),
+    box("Khối lượng đột biến", "volume", mv.volume, "vol"),
+  ].filter(Boolean);
+  if (!boxes.length) return "";
+
+  return `<section class="hotnow"><h2 class="sec">Điểm nóng hôm nay<span class="n">quét ${mv.scanned} mã S&amp;P 500 · ${esc(mv.session || "")}</span></h2>
+    <div class="hot-grid">${boxes.join("")}</div></section>`;
+}
+
 /* ── tổng quan ── */
 function overview(d) {
   const hotList = pickHot(d.stories || []).slice(0, 4);
@@ -356,12 +393,12 @@ function overview(d) {
 
 /* ── trang ── */
 const RENDER = {
-  index: d => `${verdict(d)}${today(d)}${overview(d)}${calendar(d, false)}${chains(d)}`,
+  index: d => `${verdict(d)}${today(d)}${hotNow(d, true)}${overview(d)}${calendar(d, false)}${chains(d)}`,
   news: d => { const h = pickHot(d.stories || []); return `${hot(h)}${categories(d, new Set(h.map(s => s.link)))}` || `<div class="state">Không có tin trong phiên này.</div>`; },
   watchlist: d => watch(d) || `<div class="state">Chưa có danh mục.</div>`,
   analysis: d => `${verdict(d)}${feature(d)}${links(d)}${chains(d)}${overlooked(d)}${signals(d, false)}`
     || `<div class="state">Phiên này chưa có phân tích.</div>`,
-  market: d => `${signals(d, true)}${board(d)}${calendar(d, false)}`,
+  market: d => `${hotNow(d, false)}${signals(d, true)}${board(d)}${calendar(d, false)}`,
 };
 
 function stats(d) {

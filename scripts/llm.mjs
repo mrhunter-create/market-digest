@@ -361,6 +361,47 @@ async function translateHeadlines(titles) {
   return { out, errors };
 }
 
+/* ---------------- Lượt phụ: phân tích nhanh điểm nóng ---------------- */
+
+const MOVERS_SYSTEM = `Bạn là nhà phân tích, giải thích ngắn gọn vì sao từng mã biến động mạnh hôm nay, cho một nhà đầu tư người Việt.
+${BACKGROUND_RULE}
+${RULES}`;
+
+function moversPrompt(movers, session) {
+  const block = movers.map((m, i) => {
+    const px = [`${m.changePct >= 0 ? "+" : ""}${m.changePct}%`];
+    if (m.extPct != null) px.push(`${m.extPct >= 0 ? "+" : ""}${m.extPct}% ${m.extType}`);
+    if (m.volRatio != null && m.volRatio >= 1.5) px.push(`khối lượng ${m.volRatio.toFixed(1)}x trung bình`);
+    const news = (m.stories || []).map(s => `      - ${s.title}`).join("\n");
+    return `[${i}] ${m.sym} ${m.name} (${m.sector})  ${px.join(", ")}\n${news || "      - (không có tin trong ngày)"}`;
+  }).join("\n\n");
+
+  return `TRẠNG THÁI: ${session || "không rõ"}
+
+CÁC MÃ BIẾN ĐỘNG MẠNH NHẤT TRONG S&P 500:
+${block}
+
+Với MỖI mã, trả về DUY NHẤT một object JSON:
+{ "m": [
+  { "id": 0,
+    "why": "1-2 câu: vì sao mã này biến động mạnh. Có tin thì bám vào tin. Không có tin thì nói rõ là không có tin riêng và nêu khả năng từ bối cảnh ngành — mở đầu bằng (nền) nếu dựa vào kiến thức nền.",
+    "spread": "1 câu: biến động này là chuyện riêng của công ty hay cả nhóm ngành đang chạy cùng chiều" } ] }
+Phải có đúng một mục cho mỗi id từ 0 đến ${movers.length - 1}. Không khuyến nghị mua bán.`;
+}
+
+/** Trả về Map(id -> {why, spread}); lỗi thì Map rỗng. */
+export async function analyseMovers(movers, session) {
+  const out = new Map();
+  if (!KEY || !movers.length) return { out, errors: [], model: null };
+  await sleep(Number(process.env.LLM_GAP_MS ?? 15000));
+  const r = await callWithFallback("điểm nóng", MOVERS_SYSTEM, moversPrompt(movers, session), 3000);
+  for (const x of (r.out?.m || [])) {
+    const i = Number(x.id);
+    if (Number.isInteger(i) && i >= 0 && i < movers.length) out.set(i, { why: str(x.why), spread: str(x.spread) });
+  }
+  return { out, errors: r.errors, model: r.model };
+}
+
 /* ---------------- Hạ tầng gọi ---------------- */
 
 function extractJson(text) {

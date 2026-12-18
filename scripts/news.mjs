@@ -244,3 +244,28 @@ export function matchThemes(clusters, themes, max = 6) {
     .sort((a, b) => b.score - a.score)
     .slice(0, max);
 }
+
+/**
+ * Khớp tin cho các mã "điểm nóng" — khác matchWatchlist ở chỗ không có alias soạn tay,
+ * chỉ có tên công ty từ danh sách S&P 500. Bỏ hậu tố pháp lý rồi khớp theo biên từ,
+ * phân biệt hoa thường để "Gap"/"Apple" không dính danh từ thường.
+ */
+export function matchMovers(clusters, movers, perTicker = 2) {
+  const esc = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const core = name => String(name || "")
+    .replace(/\s*\(.*?\)/g, "")
+    .replace(/[\s,]+(Inc|Corp|Corporation|Company|Co|Ltd|Limited|plc|Holdings?|Group|Technologies|Technology|Systems|International)\.?$/gi, "")
+    .replace(/[\s,]+$/, "").trim();
+  return movers.map(m => {
+    const nm = core(m.name);
+    if (nm.length < 3) return { ...m, stories: [] };
+    const re = new RegExp(
+      "(?<![A-Za-z0-9])" + esc(nm) + "(?:'s)?(?![A-Za-z0-9])" +
+      "|\\(" + esc(m.sym) + "\\)" +
+      "|\\$" + esc(m.sym) + "(?![A-Za-z0-9])"
+    );
+    const hits = clusters.filter(c => re.test(c.title) || re.test(c.summary || ""))
+      .sort((a, b) => b.score - a.score).slice(0, perTicker);
+    return { ...m, stories: hits.map(h => ({ title: h.title, link: h.link, source: h.source, date: h.date })) };
+  });
+}

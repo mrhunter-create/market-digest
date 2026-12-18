@@ -187,10 +187,18 @@ hơn với nhiều tin hơn, đổi `LLM_BASE_URL` sang nhà cung cấp có hạ
 `scripts/movers.mjs` quét **toàn bộ S&P 500** mỗi lần chạy để tìm mã biến động mạnh nhất.
 
 Không dùng API "top gainers" của bên nào: Yahoo screener chặn IP (429), Nasdaq movers
-treo (timeout), stockanalysis trả 404. Thay vào đó lấy danh sách cổ phiếu S&P 500 từ
-[datasets/s-and-p-500-companies](https://github.com/datasets/s-and-p-500-companies) rồi
-**tự tính** bằng CNBC quote API — thứ đã chạy ổn định nhiều tháng. 501 mã chia 5 lô,
-tổng **~3 giây**.
+treo (timeout), stockanalysis trả 404. Thay vào đó lấy danh sách mã niêm yết Mỹ từ
+[rreichel3/US-Stock-Symbols](https://github.com/rreichel3/US-Stock-Symbols) (NASDAQ +
+NYSE + AMEX, ~7.300 mã) rồi **tự tính** bằng CNBC quote API — thứ đã chạy ổn định nhiều
+tháng.
+
+Lọc trước khi quét: vốn hoá ≥ 1 tỷ USD (`MOVERS_MIN_CAP`) → còn ~2.600 mã, chia 24 lô,
+tổng **~15 giây**. Lọc tiếp bằng dữ liệu live: giá ≥ 1 USD và khối lượng ≥ 100.000, nếu
+không top tăng sẽ toàn cổ phiếu hào bị bơm thổi. Nguồn rộng hỏng thì tự lui về S&P 500.
+
+Vì sao không dừng ở S&P 500: những cú tăng 30–50% hay xảy ra ở nhóm vốn hoá vừa và nhỏ.
+Lần chạy thử đầu tiên với rổ rộng bắt ngay Wolfspeed +36,7% và MillerKnoll −21,5%, cả hai
+đều ngoài S&P 500.
 
 Bốn nhóm:
 

@@ -5,7 +5,15 @@ import { fetchText } from "./lib.mjs";
 // Nasdaq treo, stockanalysis 404. Thay vào đó lấy danh sách S&P 500 rồi tự tính bằng
 // CNBC quote API, thứ đã chạy ổn định: 120 mã / request, ~0,9 giây.
 
-const UNIVERSE = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv";
+// Rổ quét: toàn bộ cổ phiếu niêm yết Mỹ (NASDAQ + NYSE + AMEX, ~7.300 mã), lọc theo vốn
+// hoá. S&P 500 là quá hẹp — Moderna lọt rổ nhưng những cú tăng 30-50% hay xảy ra ở nhóm
+// vốn hoá vừa và nhỏ, vốn nằm ngoài S&P 500.
+const EXCHANGES = ["nasdaq", "nyse", "amex"];
+const UNIVERSE = ex => `https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/main/${ex}/${ex}_full_tickers.json`;
+const FALLBACK = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv";
+const MIN_CAP = Number(process.env.MOVERS_MIN_CAP || 1e9);   // dưới 1 tỷ USD: quá mỏng, nhiễu
+const MIN_PRICE = 1;                                          // bỏ cổ phiếu hào
+const MIN_VOLUME = 100_000;                                   // bỏ mã thanh khoản quá thấp
 const BATCH = 110;
 
 /** "1.9M" / "2.99B" / "1,927,223" -> số */
@@ -25,18 +33,49 @@ const num = v => {
   return Number.isFinite(n) ? n : null;
 };
 
-/** Danh sách S&P 500 kèm tên công ty và ngành. */
-async function universe() {
-  const csv = await fetchText(UNIVERSE, { tries: 2 });
+// CNBC dùng dấu gạch ngang cho lớp cổ phiếu: BRK/B và BRK.B đều thành BRK-B.
+const normSym = s => String(s || "").trim().toUpperCase().replace(/[./]/g, "-");
+
+const cleanName = n => String(n || "")
+  .replace(/\s+(Common Stock|Class [A-Z]( Common Stock)?|American Depositary Shares?|Ordinary Shares?|Depositary Shares?)\b.*$/i, "")
+  .replace(/\s*\(.*?\)\s*$/, "").trim();
+
+/** Rổ quét chính: NASDAQ + NYSE + AMEX, lọc theo vốn hoá. */
+async function universeWide() {
+  const out = new Map();
+  for (const ex of EXCHANGES) {
+    let rows;
+    try { rows = JSON.parse(await fetchText(UNIVERSE(ex), { tries: 2, timeout: 40000 })); }
+    catch (e) { console.warn(`  ! danh sách ${ex}: ${e.message}`); continue; }
+    for (const r of rows) {
+      const cap = parseFloat(r.marketCap);
+      if (!Number.isFinite(cap) || cap < MIN_CAP) continue;
+      const sym = normSym(r.symbol);
+      if (!sym || out.has(sym)) continue;
+      out.set(sym, { sym, name: cleanName(r.name) || sym, sector: r.sector || "", listCap: cap });
+    }
+  }
+  return [...out.values()];
+}
+
+/** Dự phòng khi nguồn rộng hỏng: S&P 500. */
+async function universeSP500() {
+  const csv = await fetchText(FALLBACK, { tries: 2 });
   const [head, ...lines] = csv.trim().split("\n");
   const cols = head.split(",");
   const iSym = cols.indexOf("Symbol"), iName = cols.indexOf("Security"), iSec = cols.indexOf("GICS Sector");
   return lines.map(l => {
-    // CSV có dấu phẩy trong ngoặc kép -> tách thủ công
     const cells = l.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map(c => c.replace(/,$/, "").replace(/^"|"$/g, ""));
     const sym = cells[iSym];
-    return sym ? { sym: sym.replace(/\./g, "-"), name: cells[iName] || sym, sector: cells[iSec] || "" } : null;
+    return sym ? { sym: normSym(sym), name: cells[iName] || sym, sector: cells[iSec] || "" } : null;
   }).filter(Boolean);
+}
+
+async function universe() {
+  const wide = await universeWide();
+  if (wide.length >= 500) return wide;
+  console.warn(`  ! rổ rộng chỉ có ${wide.length} mã — lui về S&P 500`);
+  return universeSP500();
 }
 
 async function quoteBatch(symbols) {
@@ -92,21 +131,25 @@ export async function getMovers({ top = 8 } = {}) {
     };
   });
 
-  const withPct = shaped.filter(r => r.changePct != null);
+  // Lọc thanh khoản bằng dữ liệu LIVE (vốn hoá trong danh sách có thể cũ): bỏ cổ phiếu
+  // hào và mã khớp lệnh quá mỏng, nếu không top tăng sẽ toàn mã bơm thổi.
+  const liquid = shaped.filter(r =>
+    (r.price ?? 0) >= MIN_PRICE && (bulk(r.volume) ?? 0) >= MIN_VOLUME);
+  const withPct = liquid.filter(r => r.changePct != null);
   const byPct = [...withPct].sort((a, b) => b.changePct - a.changePct);
   // Khối lượng đột biến: chỉ có nghĩa khi phiên chính đã chạy — trước giờ mở cửa thì
   // khối lượng luôn gần 0 nên tỷ lệ vô dụng. Lọc thêm mã phải nhúc nhích đáng kể.
   const regularOpen = status === "REG_MKT" || status === "POST_MKT" || status === "CLOSED";
-  const byVol = !regularOpen ? [] : shaped
+  const byVol = !regularOpen ? [] : liquid
     .filter(r => r.volRatio != null && r.volRatio >= 1.5 && Math.abs(r.changePct ?? 0) >= 1)
     .sort((a, b) => b.volRatio - a.volRatio);
-  const byExt = shaped.filter(r => r.extPct != null && Math.abs(r.extPct) >= 1)
+  const byExt = liquid.filter(r => r.extPct != null && Math.abs(r.extPct) >= 1)
     .sort((a, b) => Math.abs(b.extPct) - Math.abs(a.extPct));
 
   // Dao động dữ dội: biên độ đỉnh-đáy lớn, và cách xa mức đóng cửa — tức mã đã vọt lên
   // hoặc rơi sâu rồi quay đầu. Loại mã nào đã nằm trong top tăng/giảm để khỏi trùng.
   const topSyms = new Set([...byPct.slice(0, top), ...byPct.slice(-top)].map(r => r.sym));
-  const bySwing = !regularOpen ? [] : shaped
+  const bySwing = !regularOpen ? [] : liquid
     .filter(r => r.swing != null && r.swing >= 8 && !topSyms.has(r.sym))
     .filter(r => Math.max(Math.abs((r.peakPct ?? 0) - (r.changePct ?? 0)),
                           Math.abs((r.troughPct ?? 0) - (r.changePct ?? 0))) >= 5)
@@ -116,6 +159,7 @@ export async function getMovers({ top = 8 } = {}) {
     marketStatus: status,
     session: SESSION[status] || null,
     scanned: shaped.length,
+    liquid: liquid.length,
     gainers: byPct.slice(0, top),
     losers: byPct.slice(-top).reverse(),
     volume: byVol.slice(0, top),

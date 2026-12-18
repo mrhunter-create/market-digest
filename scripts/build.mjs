@@ -145,7 +145,7 @@ async function main() {
     ahead: edited.ahead,
     watchGroups: edited.watchGroups,
     watchGroupDefs: WATCH_GROUPS.map(({ id, label }) => ({ id, label })),
-    groupNews: Object.fromEntries(Object.entries(groupNews).map(([k, v]) => [k, v.map(c => ({ title: c.title, link: c.link, source: c.source, date: c.date }))])),
+    groupNews: edited.groupNewsVi || Object.fromEntries(Object.entries(groupNews).map(([k, v]) => [k, v.map(c => ({ title: c.title, link: c.link, source: c.source, date: c.date }))])),
     calendar,
     market,
     signals,

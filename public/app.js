@@ -269,7 +269,7 @@ function watch(d) {
     const withNews = members.filter(w => w.stories?.some(s => !s.recent)).length;
     const sector = (d.groupNews?.[def.id] || []);
     const sectorHtml = sector.length ? `<div class="ga gn"><h4 class="blk-h">Tin ngành hôm nay đẩy cả nhóm</h4><ul>${sector.map(c =>
-      `<li><a href="${esc(c.link)}" target="_blank" rel="noopener noreferrer">${esc(c.title)}</a><span class="s">${esc(c.source)}</span></li>`).join("")}</ul></div>` : "";
+      `<li><a href="${esc(c.link)}" target="_blank" rel="noopener noreferrer">${esc(c.titleVi || c.title)}</a><span class="s">${esc(c.source)}</span></li>`).join("")}</ul></div>` : "";
     return `<section class="wg"><h2 class="sec">${esc(def.label)}<span class="n">${members.length} mã · ${withNews} có tin riêng · ${sector.length} tin ngành</span></h2>
       ${analysis}${sectorHtml}<div class="w-grid">${members.map(w => watchCard(d, w)).join("")}</div></section>`;
   }).filter(Boolean);

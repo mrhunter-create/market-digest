@@ -216,6 +216,10 @@ ngắn chỉ nhận `(GS)` / `$GS`; ETF `aliases: []`.
 nguồn (`BLOCK_TITLE`, `BLOCK_SOURCE`), khử trùng lặp, lấy 3 bài mới nhất — có ghi "N ngày
 trước" để phân biệt với tin hôm nay.
 
+Tiêu đề tin ngành được dịch bằng một lượt riêng (`translateHeadlines`, lô 20 tiêu đề),
+vì chúng không đi qua lượt biên tập tin chính. Lỗi lượt này chỉ làm tiêu đề giữ nguyên
+tiếng Anh, không ảnh hưởng phần còn lại.
+
 **Tin ngành** (`themes` trong `WATCH_GROUPS`): quốc phòng không có tin công ty nhưng có tin
 chiến tranh; bán dẫn có tin kiểm soát xuất khẩu. Mỗi nhóm lấy tối đa 6 tin ngành từ cụm
 trong ngày, nạp vào phân tích cấp nhóm và hiện dưới khối phân tích nhóm.

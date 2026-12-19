@@ -560,11 +560,11 @@ export async function editorialize({ market, stories, calendar = null, signals =
   const bare = { verdict: null, chains: [], overlooked: [], ahead: null, stories, watch, watchGroups: [], links: [], feature: null, llm: null, llmError: null };
   if (!KEY) return bare;
 
-  const mainLinks = new Set(stories.map(s => s.link));
-  const extra = [], seen = new Set();
-  for (const w of watch) for (const st of w.stories)
-    if (!mainLinks.has(st.link) && !seen.has(st.link)) { seen.add(st.link); extra.push(st); }
-  const toTranslate = [...stories, ...extra];
+  // Trước đây tin danh mục cũng đi qua lượt biên tập, chỉ để lấy mỗi tiêu đề tiếng Việt:
+  // 85 bài / 9 lô, trong khi chỉ 28 bài lên mục Tin. Hai phần ba token của lượt này chi
+  // cho dịch tiêu đề — đúng thứ đã quyết thay bằng nguồn tiếng Trung. Bỏ đi để dành hạn
+  // mức cho phân tích danh mục và điểm nóng, hai phần vẫn đang bị cắt vì cạn token.
+  const toTranslate = [...stories];
   const withNews = watch.filter(w => w.stories.length);
   // Gói miễn phí giới hạn 8k token/phút -> một lượt ~40 bài vượt hạn (HTTP 413).
   // Chia thành lô nhỏ; lô nào lỗi thì chỉ mất lô đó.

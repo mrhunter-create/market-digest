@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-20",
+    "generatedAt": "2026-12-20T12:00:23.348Z",
+    "headline": "Fed quyết tâm tiếp tục tăng lãi, gây lo lắng cho các tổ chức tài chính",
+    "count": 21
+  },
+  {
     "id": "2026-12-19",
     "generatedAt": "2026-12-19T23:01:13.227Z",
     "headline": "Cổ phiếu bán dẫn tăng mạnh, Nvidia lên gần 12% sau giờ giao dịch",
@@ -172,11 +178,5 @@
     "generatedAt": "2026-11-19T03:59:42.139Z",
     "headline": "Biên bản Fed cho thấy hầu hết quan chức dự kiến tăng lãi suất thêm",
     "count": 18
-  },
-  {
-    "id": "2026-11-17",
-    "generatedAt": "2026-11-18T04:03:33.592Z",
-    "headline": "Fed Musalem dự báo cần nhiều đợt tăng lãi suất trước mùa xuân 2027",
-    "count": 19
   }
 ]

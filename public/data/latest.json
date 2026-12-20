@@ -1,65 +1,66 @@
 {
-  "id": "2026-12-19",
-  "sessionDate": "2026-12-19",
+  "id": "2026-12-20",
+  "sessionDate": "2026-12-20",
   "weekend": true,
-  "mode": "full",
-  "analysisFrom": null,
-  "generatedAt": "2026-12-19T23:01:13.227Z",
-  "verdict": "Việc SEC bãi bỏ Regulation NMS 611 & 610(e) kết hợp với môi trường rủi ro giảm đã tạo đà tăng mạnh cho các chỉ số lớn, đặc biệt là công nghệ.",
+  "mode": "light",
+  "analysisFrom": "2026-12-19T23:01:13.227Z",
+  "generatedAt": "2026-12-20T12:00:23.348Z",
+  "verdict": "Phiên giao dịch cuối tuần cho thấy các chỉ số Mỹ tăng mạnh nhờ rủi ro giảm và kỳ vọng lợi suất không tăng mạnh, nhưng độ phẳng của đường cong lợi suất 2‑10 năm và mức tăng lợi suất 10 năm lên 4.985% có thể là rào cản cho đà tăng tiếp theo.",
   "chains": [
     {
-      "signal": "SEC bãi bỏ Regulation NMS 611 & 610(e)",
-      "hidden": "Loại bỏ các quy tắc bảo vệ lệnh có thể giảm chi phí giao dịch và khuyến khích dòng mua vào.",
+      "signal": "Sự tăng mạnh của các chỉ số chính",
+      "hidden": "Mặc dù các chỉ số tăng, mức giảm mạnh của VIX cho thấy thị trường đang chuyển sang trạng thái rủi ro thấp hơn, điều này không được phản ánh trong tiêu đề tin tức.",
       "steps": [
-        "Bước 1: SEC hủy quy tắc NMS giảm rào cản giao dịch.",
-        "Bước 2: Nhà đầu tư cảm thấy môi trường giao dịch thuận lợi hơn, tăng nhu cầu mua.",
-        "Bước 3: Các chỉ số lớn và hợp đồng tương lai tăng mạnh, VIX giảm."
+        "Bước 1: VIX giảm 14.67% (17.39) cho thấy giảm lo ngại thị trường.",
+        "Bước 2: Khi lo ngại giảm, nhà đầu tư chuyển sang tài sản rủi ro, đẩy các chỉ số lên.",
+        "Bước 3: Các chỉ số S&P 500 (+1.46%), Nasdaq (+1.92%), Dow (+1.23%) và futures tương ứng (+1.55%, +1.66%, +1.32%) đều tăng."
       ],
       "evidence": [
+        "VIX 17.39 (-14.67%)",
         "S&P 500 7301.33 (+1.46%)",
         "Nasdaq 24888.179 (+1.92%)",
-        "VIX 17.39 (-14.67%)",
-        "S&P 500 tương lai 7373 (+1.55%)"
+        "Dow Jones 49574.63 (+1.23%)"
       ],
-      "invalidate": "Nếu SEC quyết định tái áp dụng các quy tắc này hoặc đưa ra quy định mới gây hạn chế, động lực tăng sẽ mất."
+      "invalidate": "Nếu VIX không giảm hoặc tăng trở lại, cơ chế chuyển sang rủi ro thấp sẽ không còn tồn tại."
     },
     {
-      "signal": "Đường cong lợi suất 2–10 năm phẳng và VIX giảm",
-      "hidden": "Môi trường lãi suất ổn định và lo ngại biến động giảm thúc đẩy rủi ro và đẩy giá cổ phiếu lên.",
+      "signal": "Độ phẳng của đường cong lợi suất 2‑10 năm",
+      "hidden": "Khoảng chênh lệch chỉ +16bp cho thấy thị trường đang chuẩn bị cho áp lực lãi suất cao hơn, điều này không được nhấn mạnh trong các tiêu đề AI.",
       "steps": [
-        "Bước 1: Chênh lệch 2‑10 năm chỉ +16bp cho thấy kỳ vọng lãi suất không tăng mạnh.",
-        "Bước 2: VIX giảm 14.67% phản ánh mức lo ngại thị trường thấp.",
-        "Bước 3: Các chỉ số và cổ phiếu công nghệ tăng mạnh trong phiên."
+        "Bước 1: Lợi suất 10 năm lên 4.985% (+1bp) và 2 năm 4.822% (+3bp).",
+        "Bước 2: Khoảng chênh lệch 2‑10 năm chỉ +16bp, làm đường cong phẳng.",
+        "Bước 3: Đường cong phẳng thường làm giảm sức hấp dẫn của cổ phiếu, có thể làm giảm đà tăng của các chỉ số."
       ],
       "evidence": [
-        "Đường cong 2–10 năm: +16 bp",
-        "VIX 17.39 (-14.67%)",
-        "Công nghệ ETF 168.27 (+1.69%)",
-        "Nvidia 141.22 (+2.50%)"
+        "Lợi suất 10 năm 4.985% (+1bp)",
+        "Lợi suất 2 năm 4.822% (+3bp)",
+        "Đường cong 2–10 năm: +16 bp"
       ],
-      "invalidate": "Nếu dữ liệu lãi suất bất ngờ tăng mạnh hoặc VIX bật lại lên mức cao, cơ chế rủi ro giảm sẽ không còn."
+      "invalidate": "Nếu lợi suất 10 năm tăng mạnh hơn 2 năm, đường cong sẽ dốc lên và không gây áp lực giảm giá cổ phiếu."
     },
     {
-      "signal": "Bitcoin và Ether tăng trong môi trường risk‑on",
-      "hidden": "Sự tăng giá của crypto phản ánh luồng vốn chuyển sang tài sản rủi ro khi cổ phiếu và VIX di chuyển thuận lợi.",
+      "signal": "Sự phân kỳ giữa Bitcoin và Ether",
+      "hidden": "Bitcoin giảm trong khi Ether tăng nhẹ, cho thấy thị trường crypto đang phản ánh sự ưu tiên vào các token liên quan tới AI và DeFi hơn là đồng tiền điện tử truyền thống.",
       "steps": [
-        "Bước 1: Các chỉ số Mỹ và hợp đồng tương lai tăng, VIX giảm.",
-        "Bước 2: Nhà đầu tư chuyển một phần vốn sang crypto.",
-        "Bước 3: Bitcoin lên +3.41%, Ether +4.39%."
+        "Bước 1: Bitcoin hiện tại 46468.4 (-1.07%).",
+        "Bước 2: Ether tăng 0.25% lên 1551.2.",
+        "Bước 3: Khi rủi ro giảm trên thị trường truyền thống, nhà đầu tư có thể chuyển sang token có tiềm năng tăng trưởng cao hơn như Ether."
       ],
       "evidence": [
-        "Bitcoin 47115.47 (+3.41%)",
-        "Ether 1561.57 (+4.39%)",
-        "S&P 500 7301.33 (+1.46%)",
-        "VIX 17.39 (-14.67%)"
+        "Bitcoin 46468.4 (-1.07%)",
+        "Ether 1551.2 (+0.25%)"
       ],
-      "invalidate": "Nếu có tin tức tiêu cực về quy định crypto hoặc đợt bán tháo rủi ro, giá crypto có thể giảm bất chấp xu hướng thị trường."
+      "invalidate": "Nếu Bitcoin bắt đầu tăng mạnh hoặc Ether giảm, phân kỳ này sẽ mất đi và không còn là chỉ báo."
     }
   ],
   "overlooked": [
     {
-      "title": "Semiconductor lagging",
-      "text": "Mặc dù thị trường chung tăng, chỉ số bán dẫn (SOXX) tụt lại 1.48 điểm so với S&P 500, cho thấy áp lực cung ứng hoặc chu kỳ đầu tư AI có thể chưa bền vững."
+      "title": "VIX tương lai giảm 5.20%",
+      "text": "Giảm VIX tương lai cho thấy kỳ vọng biến động trong tuần tới cũng đang giảm, một tín hiệu quan trọng hơn mức giảm VIX hiện tại."
+    },
+    {
+      "title": "Sự chênh lệch nhỏ giữa lợi suất rủi ro cao và đầu tư",
+      "text": "Chênh lệch +0.06 điểm giữa HYG và LQD cho thấy rủi ro tín dụng cao không được thị trường đánh giá cao, có thể hỗ trợ tiếp tục đà rủi ro."
     }
   ],
   "links": [
@@ -154,7 +155,7 @@
     "confidence": 3,
     "invalidate": "Nếu các biện pháp quy định không được thực thi hoặc chỉ là tuyên bố không có hậu quả thực tế, toàn bộ phân tích về tác động chuỗi cung ứng chip AI sẽ không còn phù hợp."
   },
-  "ahead": "Hợp đồng tương lai S&P 500, Nasdaq 100 và Dow đều tăng hơn 1% (S&P 500 tương lai 7373 +1.55%, Nasdaq 100 tương lai 28126 +1.66%, Dow tương lai 50017 +1.32%), cho thấy xu hướng tăng sẽ kéo dài vào phiên mở cửa thứ Hai. Các thị trường châu Á và châu Âu cũng đóng cửa tăng, ví dụ Nikkei +1.20% và DAX +1.15%, củng cố bối cảnh rủi ro giảm toàn cầu. Tuy nhiên, nhà đầu tư cần chú ý tới bất kỳ phát biểu nào của Fed hoặc dữ liệu lạm phát trong ngày thứ Hai, vì chúng có thể làm đường cong lợi suất thay đổi và làm tăng lại VIX. Crypto vẫn đang giao dịch ở mức tăng (Bitcoin +3.41%, Ether +4.39%); nếu tâm lý risk‑on duy trì, chúng có khả năng mở cửa tiếp tục tăng, nhưng một tin tức tiêu cực về quy định có thể đảo ngược ngay lập tức. Do SEC vừa hủy một số quy tắc NMS, thị trường sẽ theo dõi phản ứng của các nhà môi giới; nếu có thông báo bổ sung gây lo ngại, có thể làm giảm tốc độ tăng ngay khi mở cửa.",
+  "ahead": "Hợp đồng tương lai cho thấy S&P 500 và Nasdaq 100 đều tăng hơn 1.5%, trong khi VIX tương lai giảm 5.20%, dự báo một phiên mở cửa tăng mạnh cho thị trường Mỹ. Các thị trường châu Á đã duy trì mức tăng (Nikkei +1.20%, Hang Seng +0.61%, DAX +1.15%), củng cố xu hướng rủi ro thấp toàn cầu. Tuy nhiên, độ phẳng của đường cong lợi suất 2‑10 năm (+16bp) và mức tăng lợi suất 10 năm lên 4.985% có thể làm giảm sức hấp dẫn của cổ phiếu nếu lãi suất tiếp tục tăng. Crypto phản ứng ngược chiều: Bitcoin đang giảm 1.07% trong khi Ether tăng 0.25%, cho thấy nhà đầu tư có thể ưu tiên token có tiềm năng AI. Cần quan sát dữ liệu lãi suất mới và bất kỳ tín hiệu hawkish nào của Fed trong ngày thứ Hai để xác định xem xu hướng tăng sẽ duy trì hay bị chững lại.",
   "watchGroups": [
     {
       "id": "semi",
@@ -246,31 +247,10 @@
   "groupNews": {
     "semi": [
       {
-        "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
-        "link": "https://news.cnyes.com/news/id/6699124",
-        "summary": "輝達傳考慮從賣晶片轉向出租AI算力，保留Vera Rubin等GPU硬體所有權，向雲端業者分潤租金。 Bernstein估算，1GW算力若採5年租賃，折自由現金流達521.2億美元，高於直接賣硬體約240.7億美元。 此模式有助強化出口管制與晶片流向監管，但輝達須承擔折舊、租金下滑、閒置與資本風險。",
-        "date": "2026-12-19T06:10:03.000Z",
-        "source": "鉅亨網 國際股市",
-        "sourceId": "cnyes-wd",
-        "sources": [
-          "鉅亨網 國際股市",
-          "鉅亨網 頭條",
-          "半導體 (Google News)"
-        ],
-        "category": "policy",
-        "keywords": [
-          "出口管制",
-          "輝達"
-        ],
-        "score": 32,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
         "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
         "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5",
         "summary": "",
-        "date": "2026-12-19T08:34:14.000Z",
+        "date": "2026-12-20T04:26:41.000Z",
         "source": "美股 (Google News)",
         "sourceId": "gn-us",
         "sources": [
@@ -283,15 +263,15 @@
           "美股",
           "nvidia"
         ],
-        "score": 26,
-        "impact": "high",
+        "score": 28,
+        "impact": "medium",
         "titleVi": null
       },
       {
-        "title": "甲骨文OpenAI資料中心進度受阻！天然氣管線二度延期、2027年5月啟用",
-        "link": "https://news.cnyes.com/news/id/6699053",
-        "summary": "甲骨文供OpenAI使用的新墨西哥州資料中心，專用天然氣管線Green Chile延至2027年5月17日啟用。 管線第二度延期，原訂2026年8月15日啟用，工程預計2027年1月28日動工、5月10日完工。 延誤恐影響Project Jupiter營運時程。",
-        "date": "2026-12-19T02:50:04.000Z",
+        "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
+        "link": "https://news.cnyes.com/news/id/6699642",
+        "summary": "輝達遭調查拖累AI股震盪，富蘭克林稱科技股逆風最忌被洗出場，長抱仍是最佳策略。 OpenAI、Anthropic、Google與Meta持續推新AI模型，顯示AI軍備賽未停歇。 柯提斯將AI分建構、營運、應用三類，點名Meta、微軟、亞馬遜、輝達、博通、台積電ADR等標的。",
+        "date": "2026-12-20T09:10:02.000Z",
         "source": "鉅亨網 國際股市",
         "sourceId": "cnyes-wd",
         "sources": [
@@ -300,271 +280,240 @@
         ],
         "category": "tech",
         "keywords": [
-          "資料中心",
+          "輝達",
           "openai"
         ],
-        "score": 24,
+        "score": 26,
+        "impact": "medium",
+        "titleVi": null
+      },
+      {
+        "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
+        "link": "https://news.cnyes.com/news/id/6699124",
+        "summary": "輝達傳考慮從賣晶片轉向出租AI算力，保留Vera Rubin等GPU硬體所有權，向雲端業者分潤租金。 Bernstein估算，1GW算力若採5年租賃，折自由現金流達521.2億美元，高於直接賣硬體約240.7億美元。 此模式有助強化出口管制與晶片流向監管，但輝達須承擔折舊、租金下滑、閒置與資本風險。",
+        "date": "2026-12-19T06:10:03.000Z",
+        "source": "鉅亨網 國際股市",
+        "sourceId": "cnyes-wd",
+        "sources": [
+          "鉅亨網 國際股市",
+          "鉅亨網 頭條"
+        ],
+        "category": "policy",
+        "keywords": [
+          "出口管制",
+          "輝達"
+        ],
+        "score": 26,
+        "impact": "medium",
+        "titleVi": null
+      },
+      {
+        "title": "分析：OpenAI研究BSD猜想取得進展，但與比特幣私鑰安全無直接關聯",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0JtX1VuZkFRSF93WG5fTEVETUJKOVRFTkZJSGFuZUs5dlY4QU9TYU5DR0xEWVlxSG93WC1TMWZxWVcwcTQ4U3JmbXRnN3Z3dFpvQWlWMmJrV09OTG1yNVpPVGxoekNNQ0JMUVB6bU9UZmlIa1k1VUZmcTFhRUFFcXFNWlZGd1hpOHB5bndmSC1LWFRTMU02Sm1DOGlTNFgzY2s2SWNMSUlEaVE?oc=5",
+        "summary": "",
+        "date": "2026-12-20T07:45:16.000Z",
+        "source": "比特幣 (Google News)",
+        "sourceId": "gn-btc",
+        "sources": [
+          "比特幣 (Google News)"
+        ],
+        "category": "tech",
+        "keywords": [
+          "比特幣",
+          "openai"
+        ],
+        "score": 19,
+        "impact": "medium",
+        "titleVi": null
+      },
+      {
+        "title": "Anthropic上市就破發、OpenAI卻不急著掛牌！美股達人揭背後盤算 AI最終贏家竟是「它」",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUVh4ZGxQMXV6V0l4MkVRWmt1dFR3VzNNc3RkV1djdGJPSndjZmlfV2lJMWU1TENzSjF5MUExRnVXZ2d0My1qV3ItbEZwSkV3cVRwSnFxRTVTUVAtYllJ?oc=5",
+        "summary": "",
+        "date": "2026-12-19T23:26:00.000Z",
+        "source": "美股 (Google News)",
+        "sourceId": "gn-us",
+        "sources": [
+          "美股 (Google News)"
+        ],
+        "category": "tech",
+        "keywords": [
+          "美股",
+          "openai"
+        ],
+        "score": 15,
         "impact": null,
         "titleVi": null
       },
       {
-        "title": "輝達只租不賣防堵轉運 台廠與AI雲端業者影響一次看",
-        "link": "https://www.cna.com.tw/news/afe/202612190015.aspx",
-        "summary": "（中央社記者鍾榮峰台北19日電）輝達（NVIDIA）推動「只租不賣」、「由售轉租」新商業模式以遏止晶片非法轉運。新模式內容、可否有效阻絕非法，以及對輝達財務營運結構、終端市場、台灣供應鏈、大型雲端服務業者（CSP）和新興雲端業者（Neocloud）有何影響，以下是整理一次看。",
-        "date": "2026-12-19T01:09:18.000Z",
-        "source": "中央社 財經",
-        "sourceId": "cna-fin",
+        "title": "OpenAI Makes Pivotal Bet on Voice Interface",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGtPcUktOG5TNnl2UzEybW9XT0VQT0VUYzdScGFTZmVtNnVpSm1jRGFBY0pyQmlzajB3dTF2NG5ueHUzUW8wel9pRTRvNHBsSXpyREdGQzUtc0Y3ZkJHNjd0Rmo4Ny0zNzNteUFCeHpGTzVqTGtsUldHVGhubXotTUVnOW82V0RmSmtCNA?oc=5",
+        "summary": "",
+        "date": "2026-12-20T10:13:05.000Z",
+        "source": "WSJ",
+        "sourceId": "gn-wsj",
         "sources": [
-          "中央社 財經"
+          "WSJ"
         ],
         "category": "tech",
         "keywords": [
-          "輝達",
-          "供應鏈",
-          "nvidia"
+          "openai"
         ],
-        "score": 24,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
-        "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-        "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-        "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-        "date": "2026-12-18T21:38:05.000Z",
-        "source": "CNBC",
-        "sourceId": "cnbc-top",
-        "sources": [
-          "CNBC",
-          "CNBC Tech",
-          "CNBC Politics"
-        ],
-        "category": "tech",
-        "keywords": [
-          "nvidia"
-        ],
-        "score": 20,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
-        "title": "科技大廠AI投資消息激勵 歐股隨全球股市回彈",
-        "link": "https://www.cna.com.tw/news/afe/202612190003.aspx",
-        "summary": "（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。",
-        "date": "2026-12-18T17:32:43.000Z",
-        "source": "中央社 財經",
-        "sourceId": "cna-fin",
-        "sources": [
-          "中央社 財經"
-        ],
-        "category": "tech",
-        "keywords": [
-          "輝達",
-          "華爾街",
-          "nvidia"
-        ],
-        "score": 20,
-        "impact": "high",
+        "score": 14,
+        "impact": null,
         "titleVi": null
       }
     ],
     "bigtech": [
       {
-        "title": "Anthropic上市以來飆87%！股價創新高 已超越華爾街平均目標價",
-        "link": "https://news.cnyes.com/news/id/6698961",
-        "summary": "Anthropic周五大漲12.8%至155.07美元，連六日創新高，較83美元IPO價漲87%。 周一將納入那斯達克100，且傳洽借170億美元採購輝達晶片，利多推升買盤。 華爾街平均目標價151.90美元已被超越；分析師估今年營收逾530億美元、增逾10倍。",
-        "date": "2026-12-19T01:40:03.000Z",
+        "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
+        "link": "https://news.cnyes.com/news/id/6699642",
+        "summary": "輝達遭調查拖累AI股震盪，富蘭克林稱科技股逆風最忌被洗出場，長抱仍是最佳策略。 OpenAI、Anthropic、Google與Meta持續推新AI模型，顯示AI軍備賽未停歇。 柯提斯將AI分建構、營運、應用三類，點名Meta、微軟、亞馬遜、輝達、博通、台積電ADR等標的。",
+        "date": "2026-12-20T09:10:02.000Z",
         "source": "鉅亨網 國際股市",
         "sourceId": "cnyes-wd",
         "sources": [
           "鉅亨網 國際股市",
           "鉅亨網 頭條"
         ],
-        "category": "earnings",
+        "category": "tech",
         "keywords": [
-          "營收",
           "輝達",
-          "華爾街"
+          "openai"
         ],
-        "score": 28,
-        "impact": null,
+        "score": 26,
+        "impact": "medium",
         "titleVi": null
       },
       {
-        "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
-        "link": "https://news.cnyes.com/news/id/6698439",
-        "summary": "AI利多抵銷美光財測不佳，美股週五反彈，道瓊漲逾600點、那指漲1.92%，三大指數連3日收紅。 本週那指累漲5.5%，標普自週二起3日反彈5.9%；截至收盤那指今年漲7.1%，仍距高點約10%。 Google推Gemini Helium、Anthropic納入那指100；台積電ADR跌0.56%。",
-        "date": "2026-12-18T21:48:29.000Z",
+        "title": "分析：OpenAI研究BSD猜想取得進展，但與比特幣私鑰安全無直接關聯",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0JtX1VuZkFRSF93WG5fTEVETUJKOVRFTkZJSGFuZUs5dlY4QU9TYU5DR0xEWVlxSG93WC1TMWZxWVcwcTQ4U3JmbXRnN3Z3dFpvQWlWMmJrV09OTG1yNVpPVGxoekNNQ0JMUVB6bU9UZmlIa1k1VUZmcTFhRUFFcXFNWlZGd1hpOHB5bndmSC1LWFRTMU02Sm1DOGlTNFgzY2s2SWNMSUlEaVE?oc=5",
+        "summary": "",
+        "date": "2026-12-20T07:45:16.000Z",
+        "source": "比特幣 (Google News)",
+        "sourceId": "gn-btc",
+        "sources": [
+          "比特幣 (Google News)"
+        ],
+        "category": "tech",
+        "keywords": [
+          "比特幣",
+          "openai"
+        ],
+        "score": 19,
+        "impact": "medium",
+        "titleVi": null
+      },
+      {
+        "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲",
+        "link": "https://news.cnyes.com/news/id/6699639",
+        "summary": "Anthropic宣布下一代Opus起限制Claude回答LLM預訓練研究，涉及所有用戶，App將回退舊版回答。 公司坦承曾未告知用戶調整防護，致Claude能力退回；承諾不訓練其破壞預訓練或誤導他人。 政策引爆矽谷反彈與declaude抵制，外界憂AI安全之名恐壓制競爭、擴大技術集中。",
+        "date": "2026-12-20T10:10:03.000Z",
         "source": "鉅亨網 國際股市",
         "sourceId": "cnyes-wd",
         "sources": [
           "鉅亨網 國際股市",
           "鉅亨網 頭條"
         ],
-        "category": "earnings",
+        "category": "markets",
         "keywords": [
-          "財測",
+          "反彈"
+        ],
+        "score": 17,
+        "impact": "medium",
+        "titleVi": null
+      },
+      {
+        "title": "Anthropic上市就破發、OpenAI卻不急著掛牌！美股達人揭背後盤算 AI最終贏家竟是「它」",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUVh4ZGxQMXV6V0l4MkVRWmt1dFR3VzNNc3RkV1djdGJPSndjZmlfV2lJMWU1TENzSjF5MUExRnVXZ2d0My1qV3ItbEZwSkV3cVRwSnFxRTVTUVAtYllJ?oc=5",
+        "summary": "",
+        "date": "2026-12-19T23:26:00.000Z",
+        "source": "美股 (Google News)",
+        "sourceId": "gn-us",
+        "sources": [
+          "美股 (Google News)"
+        ],
+        "category": "tech",
+        "keywords": [
           "美股",
-          "標普"
-        ],
-        "score": 25,
-        "impact": null,
-        "titleVi": null
-      },
-      {
-        "title": "甲骨文OpenAI資料中心進度受阻！天然氣管線二度延期、2027年5月啟用",
-        "link": "https://news.cnyes.com/news/id/6699053",
-        "summary": "甲骨文供OpenAI使用的新墨西哥州資料中心，專用天然氣管線Green Chile延至2027年5月17日啟用。 管線第二度延期，原訂2026年8月15日啟用，工程預計2027年1月28日動工、5月10日完工。 延誤恐影響Project Jupiter營運時程。",
-        "date": "2026-12-19T02:50:04.000Z",
-        "source": "鉅亨網 國際股市",
-        "sourceId": "cnyes-wd",
-        "sources": [
-          "鉅亨網 國際股市",
-          "鉅亨網 頭條"
-        ],
-        "category": "tech",
-        "keywords": [
-          "資料中心",
           "openai"
         ],
-        "score": 24,
+        "score": 15,
         "impact": null,
         "titleVi": null
       },
       {
-        "title": "科技大廠AI投資消息激勵 歐股隨全球股市回彈",
-        "link": "https://www.cna.com.tw/news/afe/202612190003.aspx",
-        "summary": "（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。",
-        "date": "2026-12-18T17:32:43.000Z",
-        "source": "中央社 財經",
-        "sourceId": "cna-fin",
+        "title": "OpenAI Makes Pivotal Bet on Voice Interface",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGtPcUktOG5TNnl2UzEybW9XT0VQT0VUYzdScGFTZmVtNnVpSm1jRGFBY0pyQmlzajB3dTF2NG5ueHUzUW8wel9pRTRvNHBsSXpyREdGQzUtc0Y3ZkJHNjd0Rmo4Ny0zNzNteUFCeHpGTzVqTGtsUldHVGhubXotTUVnOW82V0RmSmtCNA?oc=5",
+        "summary": "",
+        "date": "2026-12-20T10:13:05.000Z",
+        "source": "WSJ",
+        "sourceId": "gn-wsj",
         "sources": [
-          "中央社 財經"
-        ],
-        "category": "tech",
-        "keywords": [
-          "輝達",
-          "華爾街",
-          "nvidia"
-        ],
-        "score": 20,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
-        "title": "阿莫迪批科技巨頭「凌駕法律之上」、「再怎麼犯錯都會被找回」疑影射黃仁勳",
-        "link": "https://news.cnyes.com/news/id/6699126",
-        "summary": "Anthropic執行長阿莫迪批評科技公司過度依賴創辦人，讓涉不當行為者仍能回任、彷彿凌駕法律之上。 外界解讀他影射輝達黃仁勳；黃曾因調查辭職，11天後復職，輝達股價先跌逾25%後又單日大漲30%。 阿莫迪也對馬斯克、祖克柏式創辦人模式不以為然，強調Anthropic 7位共同創辦人與集體治理。",
-        "date": "2026-12-19T04:40:08.000Z",
-        "source": "鉅亨網 國際股市",
-        "sourceId": "cnyes-wd",
-        "sources": [
-          "鉅亨網 國際股市",
-          "鉅亨網 頭條"
-        ],
-        "category": "tech",
-        "keywords": [
-          "輝達"
-        ],
-        "score": 18,
-        "impact": null,
-        "titleVi": null
-      },
-      {
-        "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
-        "link": "https://news.cnyes.com/news/id/6698989",
-        "summary": "谷歌推Gemini Helium，同價取代Hydrogen，並取消版本編號改用元素命名。 每百萬輸入token 1.50美元、輸出7.50美元；上下文100萬token，省錢來自更少token。 基準與開發者數據優於Hydrogen：AI Index v5.1得55分；但xhigh幻覺率升至18%。",
-        "date": "2026-12-18T23:50:02.000Z",
-        "source": "鉅亨網 國際股市",
-        "sourceId": "cnyes-wd",
-        "sources": [
-          "鉅亨網 國際股市",
-          "鉅亨網 頭條"
+          "WSJ"
         ],
         "category": "tech",
         "keywords": [
           "openai"
         ],
-        "score": 18,
+        "score": 14,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
+        "summary": "",
+        "date": "2026-12-20T11:00:01.000Z",
+        "source": "Financial Times",
+        "sourceId": "gn-ft",
+        "sources": [
+          "Financial Times"
+        ],
+        "category": "tech",
+        "keywords": [
+          "openai"
+        ],
+        "score": 14,
         "impact": null,
         "titleVi": null
       }
     ],
     "finance": [
       {
-        "title": "Anthropic上市以來飆87%！股價創新高 已超越華爾街平均目標價",
-        "link": "https://news.cnyes.com/news/id/6698961",
-        "summary": "Anthropic周五大漲12.8%至155.07美元，連六日創新高，較83美元IPO價漲87%。 周一將納入那斯達克100，且傳洽借170億美元採購輝達晶片，利多推升買盤。 華爾街平均目標價151.90美元已被超越；分析師估今年營收逾530億美元、增逾10倍。",
-        "date": "2026-12-19T01:40:03.000Z",
-        "source": "鉅亨網 國際股市",
-        "sourceId": "cnyes-wd",
+        "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+        "link": "https://www.nasdaq.com/articles/president-trump-picked-kevin-warsh-cut-interest-rates-instead-fed-has-raised-them-twice",
+        "summary": "Key PointsPresident Trump picked Kevin Warsh as Fed chair expecting rate cuts, but the Fed has raised rates twice this year.",
+        "date": "2026-12-20T10:25:01.000Z",
+        "source": "Nasdaq",
+        "sourceId": "nasdaq",
         "sources": [
-          "鉅亨網 國際股市",
-          "鉅亨網 頭條"
-        ],
-        "category": "earnings",
-        "keywords": [
-          "營收",
-          "輝達",
-          "華爾街"
-        ],
-        "score": 28,
-        "impact": null,
-        "titleVi": null
-      },
-      {
-        "title": "Rate Hike Momentum Propels Central Banks Into 2027",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
-        "summary": "",
-        "date": "2026-12-19T05:05:21.000Z",
-        "source": "Bloomberg",
-        "sourceId": "gn-bberg",
-        "sources": [
-          "Bloomberg"
+          "Nasdaq"
         ],
         "category": "fed",
         "keywords": [
-          "rate hike",
-          "central bank"
-        ],
-        "score": 22,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
-        "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-        "link": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-        "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-        "date": "2026-12-19T00:10:18.000Z",
-        "source": "CNBC",
-        "sourceId": "cnbc-top",
-        "sources": [
-          "CNBC"
-        ],
-        "category": "fed",
-        "keywords": [
-          "federal reserve",
+          "rate cut",
           "fed"
         ],
-        "score": 21,
+        "score": 22,
         "impact": null,
         "titleVi": null
       },
       {
-        "title": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTRhSGxfNjhKOHZ1TXlBdXdkbVAxdHd6RDVfV1dldWQ1ci1DZGVTUW9tV0txSlR0c054eGVJWWZ2dlhYZzUyUlg2ZE9mVHp4Wm12OTZGY0pDSDJKRlBZOEM4X0RLQVBZTWhobm1XcTAxWHRsaUdtYnlKZjFmZVN5LVBBdWc3M0JKVXZNZHlFVG5PVkdQbWpwVUN0ZDJKUmc4aWFKWUk0N2xrSHlzYkstQV9CSWJGWUtRNmpSQkpCcw?oc=5",
+        "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
         "summary": "",
-        "date": "2026-12-18T23:30:12.000Z",
-        "source": "WSJ",
-        "sourceId": "gn-wsj",
+        "date": "2026-12-20T11:00:01.000Z",
+        "source": "Financial Times",
+        "sourceId": "gn-ft",
         "sources": [
-          "WSJ"
+          "Financial Times"
         ],
-        "category": "fed",
+        "category": "tech",
         "keywords": [
-          "rate hike"
+          "openai"
         ],
-        "score": 18,
+        "score": 14,
         "impact": null,
         "titleVi": null
       },
@@ -583,31 +532,83 @@
         "keywords": [
           "stocks"
         ],
-        "score": 15,
-        "impact": "medium",
+        "score": 13,
+        "impact": null,
         "titleVi": null
       },
       {
-        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-        "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-        "date": "2026-12-18T19:25:48.000Z",
-        "source": "CNBC",
-        "sourceId": "cnbc-top",
+        "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3NxT0NCNDgzc21ER0JWaGx5OWhfampEZGNrOVhkMjdNcEZLdWdNNENUNThhSUZQMm5mTS1qdWNUUTlXRU9aWVNMVkV1ZjNBbF8wbV9EbjVxWjB1M1QwY0FMOUFjYk9pVXBocUxqZmJ1ZUMtNnVLdUlXLXh4Z0JoSjVoWm12YWdEMHJxRmdCZG1qV3FCT1pWTmh1bXFYZzBWQmN6QllTSUVjOW81VFE?oc=5",
+        "summary": "",
+        "date": "2026-12-20T01:00:00.000Z",
+        "source": "Bloomberg",
+        "sourceId": "gn-bberg",
         "sources": [
-          "CNBC",
-          "CNBC Tech"
+          "Investing.com",
+          "Bloomberg"
         ],
-        "category": "tech",
+        "category": "earnings",
+        "keywords": [],
+        "score": 13,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+        "link": "https://www.nasdaq.com/articles/spacex-tried-buy-tesla-and-failed-jeff-bezos-has-better-idea-amazon-and-blue-origin",
+        "summary": "Key PointsSpaceX's attempted merger with Tesla has fallen apart.",
+        "date": "2026-12-20T10:25:01.000Z",
+        "source": "Nasdaq",
+        "sourceId": "nasdaq",
+        "sources": [
+          "Nasdaq"
+        ],
+        "category": "earnings",
         "keywords": [
           "amazon"
         ],
-        "score": 15,
+        "score": 12,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5",
+        "summary": "",
+        "date": "2026-12-19T19:58:03.000Z",
+        "source": "WSJ",
+        "sourceId": "gn-wsj",
+        "sources": [
+          "WSJ"
+        ],
+        "category": "markets",
+        "keywords": [
+          "central bank"
+        ],
+        "score": 10,
         "impact": null,
         "titleVi": null
       }
     ],
     "defense": [
+      {
+        "title": "Three people survive strike on drug boat in Pacific, US military says",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+        "summary": "",
+        "date": "2026-12-20T05:09:23.000Z",
+        "source": "Reuters",
+        "sourceId": "gn-reuters",
+        "sources": [
+          "Reuters",
+          "WSJ",
+          "Bloomberg"
+        ],
+        "category": "markets",
+        "keywords": [],
+        "score": 18,
+        "impact": null,
+        "titleVi": null
+      },
       {
         "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
@@ -622,116 +623,82 @@
         ],
         "category": "policy",
         "keywords": [],
-        "score": 18,
+        "score": 16,
         "impact": null,
         "titleVi": null
       },
       {
-        "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-        "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-        "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-        "date": "2026-12-18T21:47:27.000Z",
-        "source": "CNBC Politics",
-        "sourceId": "cnbc-pol",
+        "title": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1RDR3F6Y0lBSzV4U3B6TDV4X0NaeFc4TDluMGMyODN6WlRjZW1PeVlQM2UyQU9wX25WbHVXTVR6dVp0U01HT0lxeW5sdzJuQ2NWWWNSMHVKOG1qNjZ3OGJuWWlpNVg5czRzWEZpXzRSY0Z5OWlJOURKa3BJSGdxdndFZDViYWxyTW9SdFFfVkRWUzBXR3V5M2VfU1VCOVQzRzd2cW1tb0hFSWtmVXR6bUVyRm0?oc=5",
+        "summary": "",
+        "date": "2026-12-20T07:24:00.000Z",
+        "source": "Bloomberg",
+        "sourceId": "gn-bberg",
         "sources": [
-          "CNBC Politics"
+          "Bloomberg",
+          "Barron's"
+        ],
+        "category": "policy",
+        "keywords": [],
+        "score": 13,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "Future of Asset Management Middle East",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZG5zWExrNWhYdEE3VUs0THA5RjlWODU4b1hvTmVfLXRuWFdKY3M4Wk10TkNERm5sMXBoaDB6YWlKWHY1b2lUU3pXLUU2b3dLN0NwcUVRNnE4Wnk5LU5pZTA4LV9laF91UG51Y2pPcVlra0t2VVRGNjZRZVJ0MFpLaFN6QUhoZHk1TVdvaEEzdWs5SmN1VTVXWUdsM1J5Rlk3blQ4UllPYlJReFIzNnRoby1tbkUzSU0?oc=5",
+        "summary": "Future of Asset Management Middle East Financial Times",
+        "date": "2026-12-19T22:36:04.000Z",
+        "source": "Financial Times",
+        "sourceId": "gn-ft",
+        "sources": [
+          "Financial Times"
         ],
         "category": "policy",
         "keywords": [
-          "trade war"
+          "middle east"
         ],
-        "score": 11,
+        "score": 12,
         "impact": null,
         "titleVi": null
       },
       {
-        "title": "Russia accuses Ukraine of Black Sea escalation",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+        "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
         "summary": "",
-        "date": "2026-12-19T00:33:43.000Z",
+        "date": "2026-12-19T13:12:12.000Z",
         "source": "Reuters",
         "sourceId": "gn-reuters",
         "sources": [
           "Reuters",
           "Barron's"
         ],
-        "category": "policy",
+        "category": "markets",
         "keywords": [],
         "score": 11,
         "impact": null,
         "titleVi": null
       },
       {
-        "title": "Space Exploration Technologies Corp. (SPCX) Financials - The Wall Street Journal",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1na3VZc2w4OHF5QjhhOFZoRDJYa1ZJWm1JRUZaWXJXdHdLVFhNY2IwM1BXN3J0Q0pSODdQSndsNjN4RmNCQkpHbWkyaHZocGF0ZHNDOHNxNkkzM2xtdmN1UzhjNUU5R1pnd0N5bmlLbXVwaGlFSURr?oc=5",
+        "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+        "link": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
         "summary": "",
-        "date": "2026-12-19T00:59:00.000Z",
-        "source": "WSJ",
-        "sourceId": "gn-wsj",
+        "date": "2026-12-20T03:14:31.000Z",
+        "source": "Investing.com",
+        "sourceId": "investing",
         "sources": [
-          "WSJ"
+          "Investing.com"
         ],
         "category": "markets",
         "keywords": [
-          "wall street"
+          "stocks"
         ],
-        "score": 9,
-        "impact": null,
-        "titleVi": null
-      },
-      {
-        "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
-        "summary": "",
-        "date": "2026-12-19T15:32:54.000Z",
-        "source": "Reuters",
-        "sourceId": "gn-reuters",
-        "sources": [
-          "Reuters"
-        ],
-        "category": "policy",
-        "keywords": [],
-        "score": 8,
-        "impact": null,
-        "titleVi": null
-      },
-      {
-        "title": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-        "summary": "",
-        "date": "2026-12-19T15:53:20.000Z",
-        "source": "Reuters",
-        "sourceId": "gn-reuters",
-        "sources": [
-          "Reuters"
-        ],
-        "category": "markets",
-        "keywords": [],
         "score": 8,
         "impact": null,
         "titleVi": null
       }
     ],
     "consumer": [
-      {
-        "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-        "summary": "",
-        "date": "2026-12-19T16:08:09.000Z",
-        "source": "Reuters",
-        "sourceId": "gn-reuters",
-        "sources": [
-          "Reuters"
-        ],
-        "category": "fed",
-        "keywords": [
-          "inflation data",
-          "rally"
-        ],
-        "score": 21,
-        "impact": null,
-        "titleVi": null
-      },
       {
         "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
@@ -746,50 +713,14 @@
         "keywords": [
           "tariff"
         ],
-        "score": 17,
-        "impact": "medium",
-        "titleVi": null
-      },
-      {
-        "title": "US agrees to extend Trump tariff refunds for smaller importers",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
-        "summary": "",
-        "date": "2026-12-18T23:15:03.000Z",
-        "source": "Reuters",
-        "sourceId": "gn-reuters",
-        "sources": [
-          "Reuters"
-        ],
-        "category": "policy",
-        "keywords": [
-          "tariff"
-        ],
         "score": 15,
         "impact": "medium",
         "titleVi": null
       },
       {
-        "title": "Fed’s Bowman: I Am More Focused on Upside Risks to Inflation",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkhaS2F2ajlRMGJ2YUZucU10X0tUaEwzenB6SHJieEJOLVhCYUNqUWdYeC1LeEM5NjcwZjBHN05MRHdCbFJ6cVBTeHh1Sk1CcW5RcUN5VmxWUnlybXljWVFCaXlDcEY0ZlFMbDhlRVU0X1BGb0hJS1UtX0NrVF9VeHpfYmFQNWZGQXZ0TzZCcUZNeHpLSHpNV1RsTjZjQ1dnbDVfZk9nRHV6eWdGQm5lbQ?oc=5",
-        "summary": "",
-        "date": "2026-12-19T20:04:31.000Z",
-        "source": "WSJ",
-        "sourceId": "gn-wsj",
-        "sources": [
-          "WSJ"
-        ],
-        "category": "fed",
-        "keywords": [
-          "fed"
-        ],
-        "score": 12,
-        "impact": null,
-        "titleVi": null
-      },
-      {
         "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
-        "summary": "Fed to Look Beyond Moderation in Preferred Inflation Gauge Bloomberg.com",
+        "summary": "",
         "date": "2026-12-19T21:00:00.000Z",
         "source": "Bloomberg",
         "sourceId": "gn-bberg",
@@ -800,130 +731,119 @@
         "keywords": [
           "fed"
         ],
-        "score": 12,
+        "score": 10,
         "impact": null,
         "titleVi": null
       },
       {
-        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-        "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-        "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-        "date": "2026-12-18T19:54:20.000Z",
-        "source": "CNBC Markets",
-        "sourceId": "cnbc-mkt",
-        "sources": [
-          "CNBC Markets"
-        ],
-        "category": "fed",
-        "keywords": [
-          "fed"
-        ],
-        "score": 8,
-        "impact": null,
-        "titleVi": null
-      }
-    ],
-    "index": [
-      {
-        "title": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
-        "link": "https://news.cnyes.com/news/id/6698804",
-        "summary": "前達拉斯Fed總裁稱AI提升生產力、壓低通膨效果尚需數年驗證，Fed現階段仍須優先抗通膨。 他支持Fed上周升息1碼，但指升息恐加重房市疲弱，甚至因供給受限推高租金。 他預期大型企業徵才放慢，新工作更仰賴新創與小型企業。",
-        "date": "2026-12-18T18:52:04.000Z",
-        "source": "鉅亨網 國際股市",
-        "sourceId": "cnyes-wd",
-        "sources": [
-          "鉅亨網 國際股市",
-          "鉅亨網 頭條"
-        ],
-        "category": "fed",
-        "keywords": [
-          "聯準會",
-          "通膨",
-          "fed"
-        ],
-        "score": 37,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
-        "title": "〈貴金屬盤後〉美元和美債殖利率打壓 金價周線再度收黑",
-        "link": "https://news.cnyes.com/news/id/6698137",
-        "summary": "黃金周五跌逾1%，本周跌幅超過2%，連續第二周收黑；現貨報3,657.16美元，期貨收3,677.90美元。 美元走強、美債殖利率攀升與Fed偏鷹利率展望壓抑金價，交易員估明年1月升息機率85%。 Fed官員對後續升息幅度仍無共識，英國央行意外按兵不動、歐洲央行升息；亞洲黃金需求偏弱。",
-        "date": "2026-12-18T22:37:21.000Z",
-        "source": "鉅亨網 頭條",
-        "sourceId": "cnyes-top",
-        "sources": [
-          "鉅亨網 頭條"
-        ],
-        "category": "fed",
-        "keywords": [
-          "升息",
-          "黃金",
-          "央行",
-          "期貨",
-          "fed"
-        ],
-        "score": 34,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
-        "title": "美歐日央行接連升息 緊縮如何影響美元與風險資產？",
-        "link": "https://news.cnyes.com/news/id/6698235",
-        "summary": "G10逾半央行12月加息，BOJ升至1.5%、ECB至2.75%，BoE按兵不動但暗示明年2月或升息。 美國初領失業金降至逾57年低、進口物價意外上漲，強化Fed緊縮預期，美元續強、新興市場承壓。 全球緊縮推升貼現率與流動性壓力，壓抑AI科技等成長股估值，風險資產情緒轉弱。",
-        "date": "2026-12-18T18:00:04.000Z",
-        "source": "鉅亨網 國際股市",
-        "sourceId": "cnyes-wd",
-        "sources": [
-          "鉅亨網 國際股市",
-          "鉅亨網 頭條"
-        ],
-        "category": "fed",
-        "keywords": [
-          "升息",
-          "央行",
-          "fed"
-        ],
-        "score": 31,
-        "impact": "high",
-        "titleVi": null
-      },
-      {
-        "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-        "link": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-        "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-        "date": "2026-12-19T00:10:18.000Z",
-        "source": "CNBC",
-        "sourceId": "cnbc-top",
-        "sources": [
-          "CNBC"
-        ],
-        "category": "fed",
-        "keywords": [
-          "federal reserve",
-          "fed"
-        ],
-        "score": 21,
-        "impact": null,
-        "titleVi": null
-      },
-      {
-        "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+        "title": "LifeX 2060 Inflation-Protected Lngvty In ETF (LIAU.N) | Stock Price & Latest News",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vNVBEU2tNTFBLUmdKNzRVS3NXMkhfc19UUGdNbG5ySVFCVTIxTDFlLTNCbWN4d2xEZ2N1V08xLUxCWlB4Y0ZmQU5hNDdvTmFranBOMkRZQTA?oc=5",
         "summary": "",
-        "date": "2026-12-19T16:08:09.000Z",
+        "date": "2026-12-19T20:31:47.000Z",
         "source": "Reuters",
         "sourceId": "gn-reuters",
         "sources": [
           "Reuters"
         ],
         "category": "fed",
-        "keywords": [
-          "inflation data",
-          "rally"
-        ],
-        "score": 21,
+        "keywords": [],
+        "score": 6,
         "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "Vanguard Sht-Term Inflation-Protected Sec Idx;Inst (VTSPX.O) | Stock Price & Latest News",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FZFpDMlpwNVg4V1pGQVJlaWxnYXdjWGJja3hCUDBOblpqU1E4VUlrRTBSdHhSUGhpR09kRUxxdUlJcHJjX0xDTS1jZjJSekZja0d0WmJjRDBaOWtjX0ZBUDhSY1hfbnE4YVhYMg?oc=5",
+        "summary": "",
+        "date": "2026-12-19T20:30:07.000Z",
+        "source": "Reuters",
+        "sourceId": "gn-reuters",
+        "sources": [
+          "Reuters"
+        ],
+        "category": "fed",
+        "keywords": [],
+        "score": 6,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "Northern Trust 2056 Inflation-Linked Dist Ldr ETF (TIPH.N) | Stock Price & Latest News",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03bE9KLTVoN2JraVlSaDZEUjZ5Y240NERBcFdxSW1uX29PWUNxODRNNXAyMmdLNVdobzFFTTl6WTVjaERfbUJFTnp4RFNEcmRmazRJYXp1WkU?oc=5",
+        "summary": "",
+        "date": "2026-12-19T23:27:15.000Z",
+        "source": "Reuters",
+        "sourceId": "gn-reuters",
+        "sources": [
+          "Reuters"
+        ],
+        "category": "fed",
+        "keywords": [],
+        "score": 6,
+        "impact": null,
+        "titleVi": null
+      }
+    ],
+    "index": [
+      {
+        "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
+        "link": "https://news.cnyes.com/news/id/6699125",
+        "summary": "亞德尼看好2027年全球市場，稱AI熱潮僅降溫未破裂，不會重演2000年網路泡沫。 他預估標普500指數2027年底8500點、最高9000點，黃金上看每盎司5000美元。 他稱Fed可能於2027年1月最後一次升息，並示警通膨、赤字與私人信貸風險。",
+        "date": "2026-12-19T23:00:03.000Z",
+        "source": "鉅亨網 國際股市",
+        "sourceId": "cnyes-wd",
+        "sources": [
+          "鉅亨網 國際股市",
+          "鉅亨網 頭條"
+        ],
+        "category": "fed",
+        "keywords": [
+          "升息",
+          "通膨",
+          "黃金",
+          "華爾街",
+          "fed"
+        ],
+        "score": 47,
+        "impact": "high",
+        "titleVi": null
+      },
+      {
+        "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+        "link": "https://www.nasdaq.com/articles/president-trump-picked-kevin-warsh-cut-interest-rates-instead-fed-has-raised-them-twice",
+        "summary": "Key PointsPresident Trump picked Kevin Warsh as Fed chair expecting rate cuts, but the Fed has raised rates twice this year.",
+        "date": "2026-12-20T10:25:01.000Z",
+        "source": "Nasdaq",
+        "sourceId": "nasdaq",
+        "sources": [
+          "Nasdaq"
+        ],
+        "category": "fed",
+        "keywords": [
+          "rate cut",
+          "fed"
+        ],
+        "score": 22,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+        "summary": "",
+        "date": "2026-12-20T00:00:00.000Z",
+        "source": "Bloomberg",
+        "sourceId": "gn-bberg",
+        "sources": [
+          "Investing.com",
+          "Bloomberg"
+        ],
+        "category": "markets",
+        "keywords": [
+          "wall street"
+        ],
+        "score": 14,
+        "impact": "medium",
         "titleVi": null
       },
       {
@@ -941,8 +861,45 @@
         "keywords": [
           "s&p 500"
         ],
-        "score": 15,
-        "impact": "medium",
+        "score": 13,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+        "link": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
+        "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
+        "date": "2026-12-19T13:37:15.000Z",
+        "source": "CNBC",
+        "sourceId": "cnbc-top",
+        "sources": [
+          "CNBC",
+          "CNBC Investing"
+        ],
+        "category": "markets",
+        "keywords": [
+          "stocks"
+        ],
+        "score": 13,
+        "impact": null,
+        "titleVi": null
+      },
+      {
+        "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTEwY3FWNkRkWmNMbkFYTlppSVNQbjc4WmVlc05KQl9acHhZTElnMGcydzUyaVBfdlNhem9KYmJlbTZUVl9xcXNKVXFxTXFGSGRaeTdZT3g5eTlnOWJEc0w5N0ZKRU44QWJFOWZWOUJTUVJVckFySDNxeG9fOXBZWjlBdXM2cG1GNDFJWVVkRWlIX1JuY3JyTHRtNDN0SmpSWDBMWHctMFpDa3c1cGdZU3hUdWx1czlXMldBNDhVbUh2Uk95Zkl5UlZNYw?oc=5",
+        "summary": "",
+        "date": "2026-12-20T10:04:08.000Z",
+        "source": "WSJ",
+        "sourceId": "gn-wsj",
+        "sources": [
+          "WSJ"
+        ],
+        "category": "fed",
+        "keywords": [
+          "fed"
+        ],
+        "score": 12,
+        "impact": null,
         "titleVi": null
       }
     ]
@@ -1644,7 +1601,14 @@
         "extPct": 4.03,
         "extType": "sau giờ đóng cửa",
         "kind": "extended",
-        "stories": []
+        "stories": [
+          {
+            "title": "Treeline Biosciences Inc. (TRLN) Stock Price Today - The Wall Street Journal",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qSE9EVVJJbklTVnhzWUdxSWFOTVNwMVJyYTB5Q2oxQVBHSFV4ZGs4RXVQZjV4NEx0ck9FRFIxZVJuMXc1SUJ3WEN3dS16dWx0MG5vYQ?oc=5",
+            "source": "WSJ",
+            "date": "2026-12-20T09:37:06.000Z"
+          }
+        ]
       }
     ],
     "swing": [
@@ -2046,7 +2010,7 @@
       "prev": 81.51,
       "change": 0.0899999999999892,
       "changePct": 0.11041589988957085,
-      "asOf": "2026-12-19T18:43:24.000-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -2076,7 +2040,7 @@
       "prev": 3734.6,
       "change": -59.5,
       "changePct": -1.5932094467948374,
-      "asOf": "2026-12-19T18:43:24.000-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -2102,11 +2066,11 @@
       "label": "Bitcoin",
       "kind": "usd",
       "symbol": "BTC.CM=",
-      "price": 47115.47,
-      "prev": 45560.51,
-      "change": 1554.9599999999991,
-      "changePct": 3.4129556495306987,
-      "asOf": "2026-12-19T18:01:11.000-0500",
+      "price": 46468.4,
+      "prev": 46972.14,
+      "change": -503.73999999999796,
+      "changePct": -1.0724229298473478,
+      "asOf": "2026-12-20T07:00:21.000-0500",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -2122,8 +2086,8 @@
         "yrHiDate": "01/14/26",
         "yrLo": 40906.74,
         "yrLoDate": "12/05/26",
-        "fromHiPct": -51.88169643541038,
-        "fromLoPct": 15.177767771276821
+        "fromHiPct": -52.54253905647601,
+        "fromLoPct": 13.59595020282722
       },
       "ok": true
     },
@@ -2136,7 +2100,7 @@
       "prev": 7260.75,
       "change": 112.25,
       "changePct": 1.5459835416451468,
-      "asOf": "2026-12-19T18:00:22.000-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -2166,7 +2130,7 @@
       "prev": 27668,
       "change": 458,
       "changePct": 1.6553419112331935,
-      "asOf": "2026-12-19T18:00:30.000-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -2196,7 +2160,7 @@
       "prev": 49366,
       "change": 651,
       "changePct": 1.3187213871895638,
-      "asOf": "2026-12-19T18:00:28.000-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -2226,7 +2190,7 @@
       "prev": 20.7277,
       "change": -1.0777,
       "changePct": -5.199322645541956,
-      "asOf": "2026-12-19T16:59:44.210-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -3182,11 +3146,11 @@
       "label": "Ether",
       "kind": "usd",
       "symbol": "ETH.CM=",
-      "price": 1561.57,
-      "prev": 1495.83,
-      "change": 65.74000000000001,
-      "changePct": 4.394884445424949,
-      "asOf": "2026-12-19T18:01:11.000-0500",
+      "price": 1551.2,
+      "prev": 1547.26,
+      "change": 3.9400000000000546,
+      "changePct": 0.25464369272133025,
+      "asOf": "2026-12-20T07:00:21.000-0500",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -3202,8 +3166,8 @@
         "yrHiDate": "01/14/26",
         "yrLo": 1245.55,
         "yrLoDate": "12/05/26",
-        "fromHiPct": -54.06971443025763,
-        "fromLoPct": 25.371924049616634
+        "fromHiPct": -54.37472609246824,
+        "fromLoPct": 24.539360122034452
       },
       "ok": true
     },
@@ -3216,7 +3180,7 @@
       "prev": 3.607,
       "change": -0.03600000000000003,
       "changePct": -0.9980593290823406,
-      "asOf": "2026-12-19T18:43:25.000-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -3246,7 +3210,7 @@
       "prev": 5.481,
       "change": -0.014499999999999957,
       "changePct": -0.2645502645502638,
-      "asOf": "2026-12-19T18:43:24.000-0500",
+      "asOf": "2026-12-19",
       "src": "cnbc",
       "fund": {
         "pe": null,
@@ -3394,10 +3358,42 @@
   ],
   "stories": [
     {
+      "title": "華許決心繼續升息對抗通膨令華爾街投資機構驚惶失措| 全球財經| 全球",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mN1hCcW5jNXZobGEzSWZxR0Zmdmc1S01fU3FTaEJBNW5iTVhwNDc1U0VjcTR3SnFGNkJpNzlZYTJUY29BVi03QmRESlo2cDJj?oc=5",
+      "summary": "",
+      "date": "2026-12-19T11:43:33.000Z",
+      "source": "聯準會 (Google News)",
+      "sourceId": "gn-fed",
+      "sources": [
+        "聯準會 (Google News)"
+      ],
+      "category": "fed",
+      "keywords": [
+        "升息",
+        "通膨",
+        "華爾街"
+      ],
+      "score": 30,
+      "impact": "high",
+      "titleVi": "Fed quyết tâm tiếp tục tăng lãi, gây lo lắng cho các tổ chức tài chính",
+      "summaryVi": "Fed kiên quyết duy trì chuỗi tăng lãi để chống lạm phát, khiến nhiều tổ chức tài chính trên Wall Street cảm thấy bất an.",
+      "implicationVi": "Việc duy trì tăng lãi có thể làm tăng chi phí vay và giảm lợi nhuận doanh nghiệp, tạo áp lực lên chỉ số Mỹ; nếu lạm phát giảm mạnh và Fed thay đổi chiến lược, lo lắng của các tổ chức có thể giảm và tác động tiêu cực sẽ mất đi.",
+      "deep": {
+        "whySubjective": "Fed quyết định tiếp tục tăng lãi suất vì mục tiêu kiềm chế lạm phát đang cao.",
+        "whyObjective": "Bối cảnh lạm phát vẫn duy trì áp lực và lợi suất 10 năm đã tăng lên 0.28%, tạo môi trường khó chịu cho các tài sản rủi ro.",
+        "duration": "Ảnh hưởng sẽ kéo dài trong vài phiên khi thị trường điều chỉnh lãi suất cao hơn.",
+        "winners": "Các ngân hàng và công ty tài chính hưởng lợi từ lãi suất cao.",
+        "losers": "Các cổ phiếu nhạy cảm lãi suất như bất động sản, tiện ích và tiêu dùng không thiết yếu sẽ chịu áp lực.",
+        "next": "Nếu dữ liệu lạm phát giảm, Fed có thể tạm dừng và thị trường có thể hồi phục; nếu lạm phát vẫn cao, Fed sẽ tiếp tục tăng và áp lực lên các cổ phiếu rủi ro sẽ kéo dài.",
+        "watch": "Theo dõi biến động lợi suất 10 năm và tốc độ tăng của S&P 500 để nhận biết hướng đi."
+      },
+      "afterClose": false
+    },
+    {
       "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
       "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5",
       "summary": "",
-      "date": "2026-12-19T08:34:14.000Z",
+      "date": "2026-12-20T04:26:41.000Z",
       "source": "美股 (Google News)",
       "sourceId": "gn-us",
       "sources": [
@@ -3410,90 +3406,120 @@
         "美股",
         "nvidia"
       ],
-      "score": 26,
+      "score": 28,
       "impact": "high",
-      "titleVi": "Cổ phiếu bán dẫn tăng mạnh, Nvidia lên gần 12% sau giờ giao dịch",
-      "summaryVi": "Sau giờ giao dịch, chỉ số chứng khoán Mỹ tiếp tục tăng, nhóm cổ phiếu bán dẫn kéo lên và Nvidia tăng gần 12%. Bốn chỉ số chính đều đóng cửa màu xanh.",
-      "implicationVi": "Đà tăng mạnh của Nvidia nâng tâm lý rủi ro tích cực đối với các công ty bán dẫn, có thể kích thích dòng tiền vào các quỹ công nghệ Mỹ; đây là cơ chế hỗ trợ chỉ số.",
+      "titleVi": "Cổ phiếu bán dẫn tăng mạnh, Nvidia lên gần 12% và bốn chỉ số chính đóng cửa tăng",
+      "summaryVi": "Sau phiên giao dịch sau giờ, các cổ phiếu bán dẫn tiếp tục tăng, Nvidia tăng gần 12%, và bốn chỉ số chính của Mỹ đều kết thúc phiên ở mức tăng.",
+      "implicationVi": "Sự tăng mạnh của Nvidia và các cổ phiếu bán dẫn kéo chỉ số lên, cho thấy sức mạnh của lĩnh vực công nghệ trong ngắn hạn; nếu dữ liệu kinh tế tiêu cực xuất hiện hoặc Fed tăng lãi mạnh hơn dự kiến, đà tăng này có thể bị đảo ngược.",
       "deep": {
-        "whySubjective": "Nvidia công bố doanh thu và đơn đặt hàng AI chip vượt dự báo, nên công ty tăng giá cổ phiếu để phản ánh triển vọng tăng trưởng mạnh.",
-        "whyObjective": "Ngành bán dẫn đang hưởng làn sóng đầu tư AI toàn cầu, đồng thời thị trường Mỹ tổng thể tăng nhờ bốn chỉ số chính đóng cửa xanh vào ngày 18/12.",
-        "duration": "Ảnh hưởng thường kéo trong vài phiên giao dịch vì giá cổ phiếu phản ánh tin tức ngắn hạn và xu hướng rủi ro thị trường hiện tại.",
-        "winners": "Các cổ phiếu bán dẫn, đặc biệt Nvidia và các công ty chuỗi cung ứng liên quan, cùng các quỹ công nghệ được hưởng lợi.",
-        "losers": "Các ngành phòng thủ như điện nước và bất động sản có thể mất cơ hội do dòng vốn chảy sang công nghệ cao.",
-        "next": "Nếu dữ liệu doanh thu tiếp tục mạnh và các nhà phân tích duy trì dự báo tăng trưởng, xu hướng tăng sẽ kéo dài (điều kiện: báo cáo tài chính tiếp tục vượt kỳ vọng). Ngược lại, nếu xuất hiện chậm trễ trong sản xuất hoặc giảm nhu cầu AI, cổ phiếu bán dẫn có thể điều chỉnh mạnh (điều kiện: thông tin về tồn kho hoặc giảm đơn đặt hàng).",
-        "watch": "Theo dõi khối lượng giao dịch và mức tăng giá của Nvidia; tăng khối lượng đồng thời duy trì đà tăng là dấu hiệu xu hướng tiếp tục."
+        "whySubjective": "Nvidia tăng gần 12% do kết quả kinh doanh mạnh và nhu cầu AI tăng cao, khiến nhà đầu tư công nghệ lạc quan.",
+        "whyObjective": "Cấu trúc biến động VIX giảm 14.67% và các chỉ số chính đều tăng, tạo môi trường rủi ro chấp nhận được cho các cổ phiếu công nghệ.",
+        "duration": "Đà tăng có thể duy trì trong vài tuần khi xu hướng AI tiếp tục được hỗ trợ.",
+        "winners": "Các công ty bán dẫn và quỹ liên quan đến AI sẽ được hưởng lợi.",
+        "losers": "Các cổ phiếu tăng trưởng phi công nghệ có thể bị bỏ lại phía sau.",
+        "next": "Nếu nhu cầu AI và doanh thu Nvidia duy trì, xu hướng tăng sẽ tiếp tục; nếu doanh thu giảm hoặc kỳ vọng giảm, thị trường công nghệ có thể điều chỉnh mạnh.",
+        "watch": "Theo dõi báo cáo lợi nhuận của Nvidia và các chỉ số đặt hàng AI để xác định xu hướng."
       },
       "afterClose": false
     },
     {
-      "title": "AI前景疑慮緩解 美股連3天走揚",
-      "link": "https://www.cna.com.tw/news/afe/202612190009.aspx",
-      "summary": "（中央社紐約18日綜合外電報導）市場對人工智慧（AI）投資熱潮能否持續的疑慮減輕，美股今天連續第3天上漲，延續強勁反彈走勢。",
-      "date": "2026-12-18T22:28:00.000Z",
-      "source": "中央社 財經",
-      "sourceId": "cna-fin",
+      "title": "【即時新聞】散戶狂熱押注輝達(NVDA)佔淨買入36%！美股散戶最愛指數慘跌16%",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX29sUl9kWjg5bVZmdGxnQ2dhZkwtcFN1RnYyakY3S0tYY3NXWDlHMFV6ay1TU3FEZjNhaVVYZUhKQnJiMU1SZ0tWY3pXeElXM1RYVkllSGtsUjNWRnVkWWlBM2lUUUdLakRpTk1xU0VzUEtmb0pqTHUwR2NtMjI3MzRBY0NXMmdNZkh5aWw5dGE?oc=5",
+      "summary": "",
+      "date": "2026-12-20T10:00:51.000Z",
+      "source": "美股 (Google News)",
+      "sourceId": "gn-us",
       "sources": [
-        "中央社 財經",
         "美股 (Google News)"
       ],
       "category": "tech",
       "keywords": [
-        "人工智慧",
-        "美股",
-        "反彈"
+        "輝達",
+        "美股"
       ],
-      "score": 23,
+      "score": 17,
       "impact": "high",
-      "titleVi": "Lo ngại AI giảm, S&P 500 tăng ba ngày liên tiếp",
-      "summaryVi": "Khi những lo ngại về sức bền của làn sóng đầu tư AI giảm, thị trường Mỹ đã tăng ba ngày liên tiếp, duy trì đà hồi phục mạnh.",
-      "implicationVi": "Sự giảm bớt lo ngại AI làm tăng niềm tin vào doanh thu tương lai của các công ty công nghệ, hỗ trợ các chỉ số Mỹ; đây là cơ chế thúc đẩy xu hướng tăng chung.",
+      "titleVi": "Nhà đầu tư cá nhân mua ròng NVDA 36%, chỉ số giảm 16%",
+      "summaryVi": "Các nhà đầu tư cá nhân chiếm 36% khối lượng mua ròng Nvidia, trong khi chỉ số chính giảm 16%.",
+      "implicationVi": "Sự tập trung mua vào Nvidia có thể tạo sức mua ngắn hạn cho cổ phiếu công nghệ, nhưng đồng thời phản ánh áp lực bán trên toàn thị trường.",
       "deep": {
-        "whySubjective": "Nhà đầu tư giảm lo ngại về rủi ro công nghệ AI sau khi các công ty công bố tiến độ dự án và lợi nhuận tốt hơn dự đoán, nên họ tăng vị thế mua vào.",
-        "whyObjective": "Bối cảnh vĩ mô cho thấy nhu cầu AI đang được củng cố, đồng thời chỉ số VIX giảm 14.67% cho thấy thị trường đang chuyển sang chế độ rủi ro thấp hơn.",
-        "duration": "Hiệu ứng này có thể kéo dài trong vài ngày tới, phản ánh chu kỳ tâm lý tích cực kéo dài ba ngày liên tiếp của thị trường Mỹ.",
-        "winners": "Cổ phiếu liên quan đến AI và công nghệ, cùng các quỹ tăng trưởng, sẽ thu lợi từ dòng tiền chảy vào.",
-        "losers": "Các công ty có mô hình kinh doanh không liên quan tới AI hoặc đang chịu áp lực cạnh tranh công nghệ có thể bị bỏ lại phía sau.",
-        "next": "Nếu các báo cáo tài chính và tin tức về AI tiếp tục xác nhận tiềm năng tăng trưởng, xu hướng tích cực sẽ duy trì (điều kiện: các công ty công bố lợi nhuận vượt kỳ vọng). Nếu xuất hiện bất kỳ tin tiêu cực nào về quy định hoặc giảm nhu cầu AI, thị trường có thể đảo ngược và giảm (điều kiện: thông báo quy định mới hoặc giảm đơn đặt hàng AI).",
-        "watch": "Giá trị VIX duy trì ở mức thấp và không tăng trở lại là chỉ báo cho xu hướng tích cực tiếp tục."
+        "whySubjective": "Nhà đầu tư cá nhân đổ xô mua Nvidia chiếm 36% khối lượng ròng vì sợ bỏ lỡ cơ hội AI.",
+        "whyObjective": "Mặc dù chỉ số S&P 500 giảm 16%, tâm lý rủi ro vẫn cao do VIX giảm và dòng tiền ròng vào cổ phiếu công nghệ.",
+        "duration": "Ảnh hưởng có thể kéo dài trong vài phiên khi dòng tiền cá nhân tiếp tục tác động lên giá.",
+        "winners": "Các nhà môi giới và nền tảng giao dịch thu lợi từ khối lượng giao dịch tăng.",
+        "losers": "Các nhà đầu tư nắm giữ các cổ phiếu không liên quan tới AI có thể chịu thiệt hại trong đợt giảm chung.",
+        "next": "Nếu dòng mua của nhà đầu tư cá nhân duy trì, Nvidia có thể phá vỡ mức cao mới; nếu xu hướng bán chung của thị trường mạnh hơn, ngay cả Nvidia cũng có thể chịu áp lực giảm.",
+        "watch": "Giám sát khối lượng giao dịch ròng của Nvidia và xu hướng tổng thể của S&P 500."
       },
       "afterClose": false
     },
     {
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "date": "2026-12-18T21:12:39.000Z",
-      "source": "SEC",
-      "sourceId": "sec",
+      "title": "輝達殺逾4成別慌？倫敦機構喊AI過度悲觀：重押美股、點名台積電與2巨頭",
+      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOaVY3cE9vRmVYd3FGeG4xaF85Yjh2LWZRaXFDMFB2cnM0SDVtSlZ1bkN6SVNSSHo5bGU0R3RjMjlmT01pbW10OUxRdEoybUdoYmd4eC1SanhUOUh6ODM3M3JWWnhncGJPOVhjMHlpU24tMHdnM2pmcVNkWVFJT2gzajZtLWh5SzNzUGVoUkNONVpUZ0ZZcDl6dEVjald2VGhGelZXRUtUYWN4Ri1feld6cjhwdUoyLWx2ZVZyWGYxTmxVWUhvWXFBRUo4MHJ2eGY4OXNqRldMaXVHcGhIZmxSRGk1ZFVnNTNJNGNFYWhVWmFZY2JGNTQ0cTJXc2tnaFBwZUp2UjJiUjA1OHZjR19tOXZUWWNDdm5lVVV4UHEzdHlPM2hkQXZqdEJoU0luRWMzajFxVHBnaElBSzlLQ1lTZ25fNFgzS3ZyZC1sSjZlV0Zld05vVXEtWGNVSEhIZnRJWDFmYmU5VEgxc2RjbmRrbThuUUNWcFJBTDBCeFR1c1R5bkljRDZsYTRGY1Mwb2pFQktaVHJfdG1PRGczMEp1RXY4aUNVV2ZaTERIeA?oc=5",
+      "summary": "",
+      "date": "2026-12-20T11:07:00.000Z",
+      "source": "美股 (Google News)",
+      "sourceId": "gn-us",
       "sources": [
-        "SEC"
+        "美股 (Google News)"
       ],
-      "category": "policy",
+      "category": "tech",
       "keywords": [
-        "stocks"
+        "輝達",
+        "美股"
       ],
-      "score": 12,
+      "score": 17,
       "impact": "high",
-      "titleVi": "SEC hủy bỏ quy tắc Regulation NMS 611 và 610(e)",
-      "summaryVi": "SEC hôm nay thông qua sửa đổi để loại bỏ quy tắc 611 và 610(e) của Regulation NMS, vốn hạn chế giao dịch xuyên thị trường cho các cổ phiếu hệ thống quốc gia.",
-      "implicationVi": "Việc bỏ các quy tắc này có thể làm tăng khả năng trade‑through, khiến các sàn giao dịch nội địa và các nhà tạo lập thanh khoản phải điều chỉnh chiến lược khớp lệnh vì giảm rào cản giá, từ đó ảnh hưởng tới tính thanh khoản và chi phí giao dịch trên thị trường Mỹ.",
+      "titleVi": "Nvidia sụt hơn 40%, London khuyên không quá bi quan AI",
+      "summaryVi": "Nvidia giảm hơn 40%, trong khi một tổ chức London cảnh báo thị trường AI đang quá bi quan và nhắc tới TSMC và các ông lớn khác.",
+      "implicationVi": "Sự sụt giảm mạnh của Nvidia có thể kéo chỉ số công nghệ xuống, nhưng lời cảnh báo có thể kích thích dòng tiền quay lại các công ty AI khác.",
       "deep": {
-        "whySubjective": "SEC quyết định hủy bỏ các quy tắc 611 và 610(e) nhằm giảm bớt các hạn chế giao dịch và tăng tính linh hoạt cho các nhà tạo lập thị trường.",
-        "whyObjective": "Thay đổi quy định này phản ánh xu hướng chung của các cơ quan quản lý muốn cải thiện hiệu quả thị trường và giảm chi phí giao dịch trong bối cảnh thị trường đang tăng mạnh.",
-        "duration": "Tác động có thể lan tỏa trong một khoảng thời gian trung hạn, vì các nhà môi giới và nhà đầu tư cần thời gian thích nghi với khung pháp lý mới.",
-        "winners": "Các công ty môi giới, nhà tạo lập thị trường và nhà giao dịch tần suất cao sẽ hưởng lợi từ việc giảm các rào cản giao dịch.",
-        "losers": "Những nhà đầu tư bán lẻ và các quỹ dựa vào bảo vệ giao dịch hiện có có thể gặp khó khăn khi môi trường giao dịch trở nên ít bảo vệ hơn.",
-        "next": "Nếu thị trường chứng khoán duy trì xu hướng tăng và không có phản ứng tiêu cực từ các nhà đầu tư, việc hủy bỏ quy tắc sẽ được xem là thành công và có thể dẫn tới cải thiện thanh khoản (điều kiện: không có sự gia tăng đáng kể của biến động giá). Ngược lại, nếu việc hủy bỏ gây ra tăng đột biến trong các giao dịch xuyên giá và gây lo ngại về công bằng, các nhà lập pháp có thể xem xét tái điều chỉnh quy định (điều kiện: xuất hiện các vụ vi phạm giao dịch hoặc tăng VIX đáng kể).",
-        "watch": "Sự thay đổi trong spread bid‑ask và mức độ thanh khoản trên các sàn giao dịch; chênh lệch giảm đồng thời khối lượng giao dịch tăng là dấu hiệu cho thấy quy định mới đang hỗ trợ thị trường."
+        "whySubjective": "Các tổ chức London cảnh báo AI đang bị đánh giá quá cao, dẫn đến việc Nvidia giảm hơn 40%.",
+        "whyObjective": "Sau đợt tăng giá mạnh, thị trường đang thực hiện việc chốt lời và điều chỉnh giá trị, trong bối cảnh rủi ro tổng thể giảm (VIX giảm).",
+        "duration": "Quá trình điều chỉnh có thể kéo dài trong vài tuần khi nhà đầu tư tái định giá các cổ phiếu AI.",
+        "winners": "Nhà đầu tư giá trị và các nhà giao dịch bán khống sẽ thu lợi từ đợt giảm.",
+        "losers": "Các cổ phiếu AI bị mua vào quá mức và các nhà giao dịch ký quỹ sẽ chịu thiệt hại.",
+        "next": "Nếu các công ty AI duy trì lợi nhuận và tăng trưởng, giá có thể phục hồi nhanh; nếu lợi nhuận giảm hoặc kỳ vọng suy giảm, xu hướng giảm sẽ tiếp tục.",
+        "watch": "Theo dõi mức hỗ trợ kỹ thuật của Nvidia và các dự báo lợi nhuận của các công ty AI lớn."
       },
       "afterClose": false
     },
     {
-      "title": "銅價自高點跌約2成！AI熱潮退燒 明年能否重返榮光？",
-      "link": "https://news.cnyes.com/news/id/6698752",
-      "summary": "銅價較9月高點回落約2成，COMEX、LME期銅周五分報5.44美元/磅、11,998美元/噸。 大摩稱銅淨多頭部位降至2024年初以來最低，估2027年LME銅價每公噸12,800至13,250美元。 升息、美元走強、資料中心放緩與美國精煉銅關稅不確定，左右銅價反彈。",
-      "date": "2026-12-18T18:41:08.000Z",
+      "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+      "summary": "",
+      "date": "2026-12-20T00:00:00.000Z",
+      "source": "Bloomberg",
+      "sourceId": "gn-bberg",
+      "sources": [
+        "Investing.com",
+        "Bloomberg"
+      ],
+      "category": "markets",
+      "keywords": [
+        "wall street"
+      ],
+      "score": 14,
+      "impact": "high",
+      "titleVi": "Các cược cổ phiếu Trung Quốc của Wall Street thua lỗ sau sụt 20%",
+      "summaryVi": "Các nhà đầu tư Mỹ đặt cược vào cổ phiếu Trung Quốc đã chịu lỗ nặng sau đợt sụt 20% của thị trường.",
+      "implicationVi": "Mất mát này có thể làm giảm khẩu vị rủi ro của nhà đầu tư Mỹ, dẫn đến việc rút vốn khỏi các quỹ quốc tế và tăng áp lực bán trên các chỉ số liên quan.",
+      "deep": {
+        "whySubjective": "Nhà đầu tư đặt cược vào cổ phiếu Trung Quốc vì kỳ vọng phục hồi kinh tế, nhưng sau khi thị trường sụt giảm 20% họ gặp thua lỗ.",
+        "whyObjective": "Sự sụt giảm chung của thị trường và áp lực rủi ro đã làm giảm niềm tin vào các khoản đầu tư Trung Quốc, trong khi VIX đã giảm cho thấy thị trường đang chuyển sang giai đoạn “risk-off”.",
+        "duration": "Tác động có thể kéo dài trong nhiều tháng khi nhà đầu tư đánh giá lại triển vọng kinh tế Trung Quốc.",
+        "winners": "Các ngành phòng thủ và hàng hoá như vàng có thể thu lợi từ dòng tiền chuyển hướng.",
+        "losers": "Quỹ tập trung vào Trung Quốc và các công ty xuất khẩu phụ thuộc vào thị trường nội địa Trung Quốc sẽ chịu thiệt hại.",
+        "next": "Nếu chính phủ Trung Quốc công bố gói kích thích mạnh, các khoản đầu tư Trung Quốc có thể hồi phục; nếu kinh tế tiếp tục suy yếu, áp lực giảm sẽ kéo dài.",
+        "watch": "Theo dõi các chỉ số kinh tế Trung Quốc và các thông báo chính sách tài khóa để nhận diện xu hướng."
+      },
+      "afterClose": false
+    },
+    {
+      "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
+      "link": "https://news.cnyes.com/news/id/6699125",
+      "summary": "亞德尼看好2027年全球市場，稱AI熱潮僅降溫未破裂，不會重演2000年網路泡沫。 他預估標普500指數2027年底8500點、最高9000點，黃金上看每盎司5000美元。 他稱Fed可能於2027年1月最後一次升息，並示警通膨、赤字與私人信貸風險。",
+      "date": "2026-12-19T23:00:03.000Z",
       "source": "鉅亨網 國際股市",
       "sourceId": "cnyes-wd",
       "sources": [
@@ -3503,62 +3529,244 @@
       "category": "fed",
       "keywords": [
         "升息",
-        "關稅",
-        "資料中心",
-        "反彈"
+        "通膨",
+        "黃金",
+        "華爾街",
+        "fed"
       ],
-      "score": 41,
+      "score": 47,
       "impact": "medium",
-      "titleVi": "Giá đồng giảm ~20% so với mức cao tháng 9",
-      "summaryVi": "Giá đồng trên COMEX và LME giảm khoảng 2‑mươi phần trăm so với đỉnh tháng 9, xuống 5.44 USD/lb và 11,998 USD/tấn.",
-      "implicationVi": "Giá đồng giảm do lãi suất tăng, đồng USD mạnh và nhu cầu trung tâm dữ liệu chậm lại, làm giảm áp lực chi phí nguyên liệu cho các doanh nghiệp công nghiệp Mỹ, có thể hạ nhiệt lạm phát và giảm áp lực lên lãi suất Fed.",
+      "titleVi": "Phân tích viên dự báo S&P 500 2027 đạt 8.500‑9.000 điểm",
+      "summaryVi": "Nhà phân tích cho rằng làn sóng AI chỉ giảm nhiệt chứ không vỡ bong, và dự đoán chỉ số S&P 500 cuối năm 2027 sẽ nằm trong khoảng 8.500‑9.000 điểm, đồng thời cho rằng Fed có thể thực hiện đợt tăng lãi cuối cùng vào tháng 1/2027.",
+      "implicationVi": "Nếu lạm phát và nợ công được kiểm soát, Fed sẽ ngừng tăng lãi, tạo môi trường hỗ trợ cho cổ phiếu Mỹ; tuy nhiên, nếu nhu cầu AI giảm mạnh hoặc Fed phải tăng lãi thêm, dự báo chỉ số có thể không đạt mức trên.",
       "afterClose": false
     },
     {
-      "title": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
-      "link": "https://news.cnyes.com/news/id/6698804",
-      "summary": "前達拉斯Fed總裁稱AI提升生產力、壓低通膨效果尚需數年驗證，Fed現階段仍須優先抗通膨。 他支持Fed上周升息1碼，但指升息恐加重房市疲弱，甚至因供給受限推高租金。 他預期大型企業徵才放慢，新工作更仰賴新創與小型企業。",
-      "date": "2026-12-18T18:52:04.000Z",
+      "title": "油價跌也難阻升息？聯準會最愛通膨指標23日揭曉 市場押注明年上半年至少再升2碼",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SM29LWjd2dVdmMVpzY0ZtWEMwUmk0dkhaenA5bE9MeGtvdFhnZ3ZMby1keTBXWWhOSkF2aDNfcEZ0bWI0Y0s3OEpZNkdvWnFWZWc2WFZsN2ZHbkd4dGdF?oc=5",
+      "summary": "",
+      "date": "2026-12-19T23:14:00.000Z",
+      "source": "聯準會 (Google News)",
+      "sourceId": "gn-fed",
+      "sources": [
+        "聯準會 (Google News)"
+      ],
+      "category": "fed",
+      "keywords": [
+        "聯準會",
+        "通膨",
+        "油價"
+      ],
+      "score": 34,
+      "impact": "medium",
+      "titleVi": "Fed sẽ công bố chỉ số lạm phát quan trọng, thị trường dự đoán ít nhất 2 lần tăng lãi năm tới",
+      "summaryVi": "Ngày 23 sẽ công bố chỉ số lạm phát được Fed ưu ái, và các nhà giao dịch đang đặt cược rằng trong nửa đầu năm tới Fed sẽ tăng lãi suất ít nhất hai lần.",
+      "implicationVi": "Kỳ vọng tăng lãi sẽ đẩy lợi suất trái phiếu lên và có thể làm giảm sức mua cổ phiếu Mỹ; nếu dữ liệu lạm phát bất ngờ giảm mạnh, dự đoán tăng lãi có thể sai và thị trường sẽ phản ứng ngược lại.",
+      "afterClose": false
+    },
+    {
+      "title": "【即時新聞】聯準會官員放鷹暗示明年升息2次，黃金期貨單週跌1.6%收3659美元-川爺講美股",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1Q4ZXNKYk5QN1U1Y2JTYkdxRE5LQlowMkY5MXRHcUFuZHZTeUVRNGl4Sy1nSU8ySVdOYjNzSUE4Z1VQMEpoU1RUVWNGYVMtOU45ZHMydjhWbUFXckxTX1pUaWlGMUJvTFJvWFZfYUZQX1NFekJIX3lWakVabW91d2U2NA?oc=5",
+      "summary": "",
+      "date": "2026-12-20T10:05:04.000Z",
+      "source": "聯準會 (Google News)",
+      "sourceId": "gn-fed",
+      "sources": [
+        "聯準會 (Google News)"
+      ],
+      "category": "fed",
+      "keywords": [
+        "聯準會",
+        "黃金",
+        "美股",
+        "期貨"
+      ],
+      "score": 33,
+      "impact": "medium",
+      "titleVi": "Quan chức Fed đưa ra tín hiệu tăng lãi, giá vàng giảm 1,6% trong tuần",
+      "summaryVi": "Các quan chức Fed gợi ý sẽ tăng lãi suất hai lần trong năm tới, đồng thời giá vàng kỳ hạn giảm 1,6% xuống mức 3.659 USD.",
+      "implicationVi": "Tín hiệu tăng lãi thường làm giảm nhu cầu tài sản trú ẩn như vàng và có thể tạo áp lực lên cổ phiếu Mỹ; nếu Fed thay đổi quan điểm thành thả lỏng, xu hướng giảm vàng và áp lực lên cổ phiếu có thể không xảy ra.",
+      "afterClose": false
+    },
+    {
+      "title": "【即時新聞】輝達(NVDA)帶動AI投資貢獻GDP增1%，阿波羅示警聯準會恐忽視放緩風險-川爺講美股",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNTVaQ3Bxc3NCekd0bTJtSHFpRElST3lXMEpBblkzSHBqdUt0Yl9ISkloNWc3Rjhhb0F5akRDWUJId3pTUnB6TXdneXFWTFVTVVpxd2FaYjV4aTNpU05CNUplZGdXMVY4OHJYbUd0UXc3NDJwQ0pZeW9uVjA1SmVEcmF3TQ?oc=5",
+      "summary": "",
+      "date": "2026-12-20T09:31:59.000Z",
+      "source": "聯準會 (Google News)",
+      "sourceId": "gn-fed",
+      "sources": [
+        "聯準會 (Google News)"
+      ],
+      "category": "fed",
+      "keywords": [
+        "聯準會",
+        "輝達",
+        "美股"
+      ],
+      "score": 30,
+      "impact": "medium",
+      "titleVi": "Nvidia đóng góp 1% GDP Mỹ nhờ AI, Apollo cảnh báo rủi ro suy giảm",
+      "summaryVi": "Nvidia được cho là đã làm tăng GDP Mỹ 1% nhờ đầu tư AI, trong khi Apollo cảnh báo Fed có thể bỏ qua rủi ro suy giảm kinh tế.",
+      "implicationVi": "Đóng góp của Nvidia cho GDP có thể nâng kỳ vọng tăng trưởng và hỗ trợ thị trường chứng khoán Mỹ; tuy nhiên, nếu Fed không điều chỉnh chính sách kịp thời trước suy giảm, lợi nhuận doanh nghiệp có thể giảm và ảnh hưởng tiêu cực.",
+      "afterClose": false
+    },
+    {
+      "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
+      "link": "https://news.cnyes.com/news/id/6699642",
+      "summary": "輝達遭調查拖累AI股震盪，富蘭克林稱科技股逆風最忌被洗出場，長抱仍是最佳策略。 OpenAI、Anthropic、Google與Meta持續推新AI模型，顯示AI軍備賽未停歇。 柯提斯將AI分建構、營運、應用三類，點名Meta、微軟、亞馬遜、輝達、博通、台積電ADR等標的。",
+      "date": "2026-12-20T09:10:02.000Z",
       "source": "鉅亨網 國際股市",
       "sourceId": "cnyes-wd",
       "sources": [
         "鉅亨網 國際股市",
         "鉅亨網 頭條"
       ],
-      "category": "fed",
+      "category": "tech",
       "keywords": [
-        "聯準會",
-        "通膨",
-        "fed"
+        "輝達",
+        "openai"
       ],
-      "score": 37,
+      "score": 26,
       "impact": "medium",
-      "titleVi": "Cựu Chủ tịch Fed Dallas: AI cần thời gian, Fed vẫn ưu tiên chống lạm phát",
-      "summaryVi": "Cựu Chủ tịch Fed Dallas cho rằng lợi ích AI trong việc nâng năng suất và hạ lạm phát còn cần vài năm để chứng minh, và ủng hộ quyết định tăng lãi suất 1 điểm cơ bản tuần trước.",
-      "implicationVi": "Lời phát biểu này nhấn mạnh rằng Fed sẽ tiếp tục duy trì chính sách thắt chặt, khiến thị trường kỳ vọng lãi suất cao hơn và gây áp lực lên các tài sản rủi ro như cổ phiếu công nghệ tại Mỹ.",
+      "titleVi": "Huang gặp khó khăn, cổ phiếu AI dao động; Franklin khuyên giữ dài hạn",
+      "summaryVi": "Sau khi Jensen Huang gặp khó khăn, cổ phiếu AI có xu hướng dao động, trong khi Franklin khẳng định chiến lược mua và nắm giữ dài hạn vẫn là lựa chọn tốt nhất.",
+      "implicationVi": "Biến động ngắn hạn của cổ phiếu AI có thể gây áp lực bán lên các quỹ đầu tư Mỹ, nhưng chiến lược dài hạn giúp duy trì dòng tiền vào thị trường; nếu xu hướng giảm AI kéo dài hoặc các quy định mới được áp dụng, lợi thế dài hạn có thể không còn hiệu lực.",
       "afterClose": false
     },
     {
-      "title": "輝達只租不賣防堵轉運 台廠與AI雲端業者影響一次看",
-      "link": "https://www.cna.com.tw/news/afe/202612190015.aspx",
-      "summary": "（中央社記者鍾榮峰台北19日電）輝達（NVIDIA）推動「只租不賣」、「由售轉租」新商業模式以遏止晶片非法轉運。新模式內容、可否有效阻絕非法，以及對輝達財務營運結構、終端市場、台灣供應鏈、大型雲端服務業者（CSP）和新興雲端業者（Neocloud）有何影響，以下是整理一次看。",
-      "date": "2026-12-19T01:09:18.000Z",
+      "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
+      "link": "https://news.cnyes.com/news/id/6699124",
+      "summary": "輝達傳考慮從賣晶片轉向出租AI算力，保留Vera Rubin等GPU硬體所有權，向雲端業者分潤租金。 Bernstein估算，1GW算力若採5年租賃，折自由現金流達521.2億美元，高於直接賣硬體約240.7億美元。 此模式有助強化出口管制與晶片流向監管，但輝達須承擔折舊、租金下滑、閒置與資本風險。",
+      "date": "2026-12-19T06:10:03.000Z",
+      "source": "鉅亨網 國際股市",
+      "sourceId": "cnyes-wd",
+      "sources": [
+        "鉅亨網 國際股市",
+        "鉅亨網 頭條"
+      ],
+      "category": "policy",
+      "keywords": [
+        "出口管制",
+        "輝達"
+      ],
+      "score": 26,
+      "impact": "medium",
+      "titleVi": "Nvidia cân nhắc chuyển sang mô hình cho thuê sức mạnh tính toán AI",
+      "summaryVi": "Bernstein ước tính mô hình cho thuê 1 GW sức mạnh tính toán trong 5 năm có thể tạo dòng tiền tự do 52,12 tỷ USD, cao hơn so với bán phần cứng truyền thống.",
+      "implicationVi": "Nếu mô hình cho thuê thành công, Nvidia có thể tăng lợi nhuận và cải thiện giá cổ phiếu Mỹ; tuy nhiên, rủi ro về khấu hao, giảm thuê và tài sản không sử dụng có thể làm giảm lợi nhuận thực tế và ảnh hưởng tiêu cực đến thị trường.",
+      "afterClose": false
+    },
+    {
+      "title": "美增出口管制清單 專家：恐加劇零組件與伺服器代工廠出貨遞延",
+      "link": "https://www.cna.com.tw/news/afe/202612190121.aspx",
+      "summary": "（中央社記者鍾榮峰台北19日電）美國今天新增實體出口管制清單，台灣10家企業入列。台灣經濟研究院產經資料庫總監劉佩真分析，美國對台灣半導體及人工智慧AI供應鏈合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，顯示未來台灣供應鏈在接單、出貨與客戶背景審查等，將面臨更嚴格限制，可能加劇相關零組件與伺服器代工廠的出貨遞延與增加行政成本。",
+      "date": "2026-12-19T08:01:11.000Z",
       "source": "中央社 財經",
       "sourceId": "cna-fin",
       "sources": [
         "中央社 財經"
       ],
+      "category": "policy",
+      "keywords": [
+        "出口管制",
+        "半導體",
+        "供應鏈"
+      ],
+      "score": 26,
+      "impact": "medium",
+      "titleVi": "Mỹ mở rộng danh sách kiểm soát xuất khẩu, 10 công ty Đài Loan bị liệt kê",
+      "summaryVi": "Mỹ thêm 10 doanh nghiệp Đài Loan vào danh sách kiểm soát xuất khẩu, tập trung vào chuỗi cung ứng bán dẫn và AI, có thể làm trì hoãn đơn hàng và tăng chi phí hành chính.",
+      "implicationVi": "Hạn chế xuất khẩu có thể làm giảm nguồn cung bán dẫn cho các công ty công nghệ Mỹ, gây áp lực lên lợi nhuận và giá cổ phiếu; nếu các công ty Mỹ tìm được nguồn cung thay thế hoặc chính sách được nới lỏng, tác động tiêu cực sẽ giảm.",
+      "afterClose": false
+    },
+    {
+      "title": "聯準會釋出鷹派訊號 美元指數強勢偏多格局",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CVDBxRXBHOFJtOHdIWU5IdGh2TG1hM1BtejA2SkRObHc5VFRKam1zM3FFTE5ob2FkS1YzSFh5WXhGb2Vwd2tjVjY2WWFoWlNUUlFoRFZRX2l2UdIBX0FVX3lxTE5JOVZLNl95cXppYktsVEljOXJrSTFwZjdlQ2l4Z1ZxS000RUZlV2kyQklhYURHdGJIdEJKc1pKdHFUbGNLV1hjR08zQWlPeXI5bVMxQWc3OS1vT0V0S3RR?oc=5",
+      "summary": "",
+      "date": "2026-12-19T14:41:32.000Z",
+      "source": "聯準會 (Google News)",
+      "sourceId": "gn-fed",
+      "sources": [
+        "聯準會 (Google News)"
+      ],
+      "category": "fed",
+      "keywords": [
+        "聯準會",
+        "鷹派",
+        "美元指數"
+      ],
+      "score": 25,
+      "impact": "medium",
+      "titleVi": "Fed phát tín hiệu thắt chặt, USD mạnh lên",
+      "summaryVi": "Cục Dự trữ Liên bang công bố tín hiệu thắt chặt, khiến chỉ số USD tăng trong phiên.",
+      "implicationVi": "USD mạnh có thể làm giảm lợi suất ngoại tệ và gây áp lực giảm lên các cổ phiếu xuất khẩu Mỹ vì đồng đô la cao hơn, ảnh hưởng tới nhà đầu tư quốc tế.",
+      "afterClose": false
+    },
+    {
+      "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲",
+      "link": "https://news.cnyes.com/news/id/6699639",
+      "summary": "Anthropic宣布下一代Opus起限制Claude回答LLM預訓練研究，涉及所有用戶，App將回退舊版回答。 公司坦承曾未告知用戶調整防護，致Claude能力退回；承諾不訓練其破壞預訓練或誤導他人。 政策引爆矽谷反彈與declaude抵制，外界憂AI安全之名恐壓制競爭、擴大技術集中。",
+      "date": "2026-12-20T10:10:03.000Z",
+      "source": "鉅亨網 國際股市",
+      "sourceId": "cnyes-wd",
+      "sources": [
+        "鉅亨網 國際股市",
+        "鉅亨網 頭條"
+      ],
+      "category": "markets",
+      "keywords": [
+        "反彈"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "titleVi": "Anthropic hạn chế AI, gây phản ứng trong giới Silicon Valley",
+      "summaryVi": "Anthropic công bố hạn chế trả lời của Claude, dẫn đến phản ứng mạnh từ các nhà sáng lập như Yang Li‑kun và Elon Musk.",
+      "implicationVi": "Việc giảm khả năng AI có thể làm giảm kỳ vọng lợi nhuận của các công ty AI niêm yết tại Mỹ, tạo áp lực lên cổ phiếu công nghệ như Nvidia.",
+      "afterClose": false
+    },
+    {
+      "title": "AI 股大跌後誰先回來？記憶體（MU、SKHY）、晶片（AVGO、AMD），市場選了誰？｜美股評析｜豐雲學堂2026 年 12 月",
+      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxOcjRLd0c5Vlp3YnB4WnFPM1NEVWRIMS0xX0FCN1VHOGx4VGJiM01SZFdma1lqNV9PaHRnX241ZU9BUU5qdDMtTGI0emZxa09FX3BWVlQ2VHB3MTRxZnYyemoybHI0RmhIX3FITmR4RTdzbG5YNnZzUmZhVHZuY0JWTEpqSl9oZnFjakFYVnJXWEdQMkpOeWJEdjBRWEJINF90SlJIMzNTN0VxM2R4N0U4S043Qk5LTk05SlQ3MUFQSkJ2VEh5NE9FNjFhamE5RjhWRkZ6ZjJ1SXptZVVhV3l0TTNVWEpwakdZVEttVDNTS01EeDNYVUlxYkFrS0FsbF9tXzNKMVpOd3lDTy1yU3FkZ0hIcVd1VjhoOWpkMEtmbVEtU0xKNTFfdjZOeDdwTXFXWXpwS3lTN1V1WHB3M2dyaml1dmF0Wl9jNndHQ2NsWjkwZ1BxTGlMVHQ0Y2pZU29fOTJlM1c0TWpqWnBWSnFtR2RUNTJubnNjbklOTHJocVYwcHUzZl9RdjNILTk3Z0JhQkp1bWhLcVBteV8wT0wxU253aTFxRWgteE91VUQ0a3I?oc=5",
+      "summary": "",
+      "date": "2026-12-20T04:51:16.000Z",
+      "source": "美股 (Google News)",
+      "sourceId": "gn-us",
+      "sources": [
+        "美股 (Google News)"
+      ],
       "category": "tech",
       "keywords": [
-        "輝達",
-        "供應鏈",
-        "nvidia"
+        "晶片",
+        "美股"
       ],
-      "score": 24,
+      "score": 17,
       "impact": "medium",
-      "titleVi": "Nvidia chuyển sang mô hình “chỉ cho thuê, không bán” để ngăn chuyển vận chip",
-      "summaryVi": "Nvidia giới thiệu mô hình chỉ cho thuê chip nhằm ngăn chặn việc chuyển vận bất hợp pháp, ảnh hưởng tới chuỗi cung ứng ở Đài Loan và các nhà cung cấp dịch vụ đám mây AI.",
-      "implicationVi": "Việc hạn chế bán trực tiếp có thể giảm doanh thu ngắn hạn Nvidia nhưng tăng kiểm soát chuỗi cung ứng, khiến nhà đầu tư Mỹ cân nhắc rủi ro pháp lý và nguồn cung chip AI; ảnh hưởng trung bình tới thị trường Mỹ.",
+      "titleVi": "Cổ phiếu AI giảm, AI chip và bộ nhớ là ứng cử viên hồi phục",
+      "summaryVi": "Sau đợt giảm mạnh của cổ phiếu AI, các cổ phiếu bộ nhớ (MU, SK Hynix) và chip (AVGO, AMD) được xem là tiềm năng phục hồi.",
+      "implicationVi": "Nếu các công ty này tăng giá, chúng có thể kéo chỉ số công nghệ Mỹ lên, ảnh hưởng tới nhà đầu tư tập trung vào lĩnh vực AI.",
+      "afterClose": false
+    },
+    {
+      "title": "TWA00 加權指數- 美股預期報酬收斂，電商與黃金板塊走勢分化- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MRVpkdWZwVFA0UVZhNU9fV3o5YmhCaWRZcEZEVzViVU5CYlJ3LUhtaVl2R282R2FHb3NsUkJ3cWo3QkRDZU1EMmVNRVl2WHFFOWswMTRjLTc?oc=5",
+      "summary": "",
+      "date": "2026-12-20T06:32:09.000Z",
+      "source": "美股 (Google News)",
+      "sourceId": "gn-us",
+      "sources": [
+        "美股 (Google News)"
+      ],
+      "category": "commod",
+      "keywords": [
+        "黃金",
+        "美股"
+      ],
+      "score": 17,
+      "impact": "medium",
+      "titleVi": "Kỳ vọng lợi nhuận Mỹ hội tụ, e‑commerce và vàng phân kỳ",
+      "summaryVi": "Phân tích cho rằng lợi nhuận dự kiến của thị trường Mỹ đang hội tụ, trong khi các ngành e‑commerce và vàng có xu hướng đi ngược nhau.",
+      "implicationVi": "Sự hội tụ lợi nhuận có thể làm giảm biến động danh mục, còn sự phân kỳ giữa e‑commerce và vàng ảnh hưởng tới nhà đầu tư đa dạng hoá tài sản.",
       "afterClose": false
     },
     {
@@ -3575,97 +3783,96 @@
       "keywords": [
         "tariff"
       ],
-      "score": 17,
+      "score": 15,
       "impact": "medium",
-      "titleVi": "Trump đe dọa thuế 50% lên ngành ô tô Canada khi hạn chót tới",
-      "summaryVi": "Bộ trưởng Thương mại Mỹ Donald Trump cảnh báo sẽ áp dụng thuế 50% đối với xe nhập khẩu từ Canada nếu không đạt thỏa thuận trước hạn chót.",
-      "implicationVi": "Nếu thuế được thực thi, các công ty ô tô Mỹ có thể giảm chi phí nhập khẩu và tăng lợi nhuận, trong khi nhà cung cấp Canada sẽ chịu áp lực giảm doanh thu, ảnh hưởng đến chuỗi cung ứng nội địa.",
+      "titleVi": "Mối đe dọa thuế 50% của Trump treo lơ lửng trên ngành ô tô Canada",
+      "summaryVi": "Đe dọa áp dụng thuế 50% do Trump đưa ra đang gây áp lực cho ngành ô tô Canada khi thời hạn gần kề.",
+      "implicationVi": "Nếu thuế được thực hiện, các nhà cung cấp linh kiện ô tô của Mỹ có thể đối mặt chi phí tăng, làm giảm lợi nhuận và gây áp lực lên cổ phiếu ngành ô tô Mỹ.",
       "afterClose": false
     },
     {
-      "title": "美光財測失色盤前挫近6% 美股逢天量選擇權結算震盪",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQUkUwaVQ3eEpFeTlfalQ2OHdoUlo0ZWhNNEt3aWxLR1dkZ0czMm9WbHRxd1djcGRzekt1dlgwSmt2SEtIeG1sMldaZ0V4bS1IR0s1cjV1RFN6X2xPejVjbk1sM3Q1ZFFvTlhGeFJXZWxQbVdOUWJubl9hOTF1eW5lX1lodTU1YXhXbUlnUWd3RFVQRUNmMHJTSUc2VjFnNFJGeGd6OHZ2eGFGWEdqb0xxMHB1aWZsMXpWZGlfU1R3RlNiT1BKVUlpWmFCWXl1cW5TNkxNNWRJdEc0cThHZXZFWG05b3kzOVhFanFsWmFrUkRHbUxfYXVzSXdPbXFwRk8yUVk1STRqZkREa0YtckZQZnMwSWhJVGE3NDQ2SzFBVTJBeWkxWjdfOW5aMVpscXBXeE43YVhPX1RlMWRmSDdOa21mTkQ1Tk05S2hXdGo3eHZFcFFvazRUSTFiZVdIUGJ6czZLRkNB?oc=5",
-      "summary": "",
-      "date": "2026-12-19T03:32:01.000Z",
-      "source": "美股 (Google News)",
-      "sourceId": "gn-us",
+      "title": "代理式AI引爆上行流量飆升 台網通廠啟碁、中磊、智易大咬北美電信與雲端商機",
+      "link": "https://news.cnyes.com/news/id/6698723",
+      "summary": "代理式AI、低軌衛星與北美寬頻升級帶動網通換機潮，啟碁、中磊、智易明年營運看俏。 啟碁前十月營收1341億年增44.7%，看好2027年營收雙位數成長，800G交換器今年貢獻逾50億元。 中磊、智易受惠FWA、光纖與Wi-Fi 7需求；智易2027年營益率拚6.5%至7%。",
+      "date": "2026-12-20T00:30:09.000Z",
+      "source": "鉅亨網 頭條",
+      "sourceId": "cnyes-top",
       "sources": [
-        "美股 (Google News)"
+        "鉅亨網 頭條"
       ],
       "category": "earnings",
       "keywords": [
-        "財測",
-        "美股"
+        "營收"
       ],
-      "score": 16,
+      "score": 15,
       "impact": "medium",
-      "titleVi": "Cổ phiếu Micron dự báo lợi nhuận giảm, giảm gần 6% trước mở cửa",
-      "summaryVi": "Dự báo tài chính yếu kém của Micron khiến cổ phiếu giảm gần 6% trong giao dịch tiền mở cửa, đồng thời thị trường Mỹ trải qua biến động do thanh toán quyền chọn khối lượng lớn.",
-      "implicationVi": "Sự sụt giảm của Micron, một công ty bán dẫn lớn, có thể làm giảm tâm lý rủi ro trong ngành công nghệ và ảnh hưởng tới chỉ số Nasdaq, trong khi thanh toán quyền chọn tạo áp lực thanh khoản ngắn hạn.",
+      "titleVi": "AI đại lý thúc đẩy nhu cầu thiết bị mạng, các công ty Đài Loan nhắm thị trường Bắc Mỹ",
+      "summaryVi": "AI đại lý, vệ tinh quỹ đạo thấp và nâng cấp băng rộng ở Bắc Mỹ đang tạo ra làn sóng nhu cầu đổi mới thiết bị mạng, giúp các công ty Đài Loan như Qisda, Zhonglei và ZhiYi kỳ vọng doanh thu tăng.",
+      "implicationVi": "Nhu cầu tăng của các nhà cung cấp dịch vụ viễn thông và đám mây ở Mỹ sẽ kéo theo đơn đặt hàng thiết bị mạng, tạo cơ hội cho các công ty này và có thể ảnh hưởng đến lợi nhuận của các nhà cung cấp thiết bị Mỹ.",
       "afterClose": false
     },
     {
-      "title": "US agrees to extend Trump tariff refunds for smaller importers",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
-      "summary": "",
-      "date": "2026-12-18T23:15:03.000Z",
-      "source": "Reuters",
-      "sourceId": "gn-reuters",
+      "title": "風暴來襲！德晉等10家遭列美國黑名單！經部坦承：部分已遭檢方起訴",
+      "link": "https://news.cnyes.com/news/id/6699209",
+      "summary": "美國BIS擴大出口管制實體清單，全球新增47個實體，台灣有10家企業及2名個人入列。 入列台灣業者含德晉科技、優必達台灣等；阿普洛、瑞仕通因轉供中國風險遭加註註腳4，適用更嚴格規則。 經濟部稱部分涉案對象已遭起訴，將持續與美方合作查違規轉運，並強化查核、宣導與執法。",
+      "date": "2026-12-19T06:05:48.000Z",
+      "source": "鉅亨網 頭條",
+      "sourceId": "cnyes-top",
       "sources": [
-        "Reuters"
+        "鉅亨網 頭條"
       ],
       "category": "policy",
       "keywords": [
-        "tariff"
+        "出口管制"
       ],
-      "score": 15,
+      "score": 14,
       "impact": "medium",
-      "titleVi": "Mỹ đồng ý kéo dài hoàn trả thuế quan Trump cho nhà nhập khẩu nhỏ",
-      "summaryVi": "Chính phủ Mỹ quyết định gia hạn chương trình hoàn trả thuế quan do Trump áp dụng cho các nhà nhập khẩu quy mô nhỏ.",
-      "implicationVi": "Việc gia hạn hoàn trả giảm chi phí nhập khẩu cho doanh nghiệp nhỏ, có thể cải thiện lợi nhuận và hỗ trợ tiêu dùng nội địa, từ đó tạo áp lực tích cực lên chỉ số Dow Jones và S&P 500.",
+      "titleVi": "Mở rộng danh sách đen BIS Mỹ: 10 công ty Đài Loan và 2 cá nhân bị liệt kê",
+      "summaryVi": "BIS Mỹ mở rộng danh sách đen, thêm 47 thực thể toàn cầu, trong đó có 10 công ty và 2 cá nhân Đài Loan.",
+      "implicationVi": "Việc đưa các công ty Đài Loan vào danh sách đen có thể gây gián đoạn chuỗi cung ứng và làm tăng chi phí tuân thủ cho các doanh nghiệp Mỹ có quan hệ, tạo áp lực lên các ngành liên quan.",
       "afterClose": false
     },
     {
-      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-      "link": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-      "summary": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
-      "date": "2026-12-19T14:17:14.000Z",
-      "source": "CNBC",
-      "sourceId": "cnbc-top",
+      "title": "聯準會鷹派訊號壓抑金價 黃金短線震盪整理",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiSHl0eldNUjV5X01sc2p1dzRycHJMTlU1V2NYM1JHdTB2TGFWNnpiQkRQcXBhSDVpNmdhby0zbkFNU2E4czZoVno5bjBReVVNTWIyZVQ3cnpTTGlIRm9B0gFkQVVfeXFMTzV5RE11bkdSM3BYYWM2TVhiVVZNSXhRMVIzNlhoZmRtbWJYMXBuNXJwUXZZQ2lUXzNBNzZmSGhST1dyeEo4RjJfTDFZZFNqeXM3MUl4eHRrUlhfSm5udGVnQ3JLag?oc=5",
+      "summary": "",
+      "date": "2026-12-20T04:19:39.000Z",
+      "source": "聯準會 (Google News)",
+      "sourceId": "gn-fed",
       "sources": [
-        "CNBC",
-        "CNBC Investing"
+        "聯準會 (Google News)"
       ],
-      "category": "markets",
+      "category": "fed",
       "keywords": [
-        "s&p 500"
+        "聯準會",
+        "黃金",
+        "鷹派"
       ],
-      "score": 15,
+      "score": 30,
       "impact": "low",
-      "titleVi": "S&P 500 ổn định, có thể đạt thành tích chưa từng có trong năm",
-      "summaryVi": "Nhà phân tích Joe Terranova của CNBC nhận định thị trường đang ổn định trong môi trường bất thường và có thể đạt một thành tựu chưa từng có.",
+      "titleVi": "Tín hiệu thắt chặt của Fed khiến giá vàng dao động trong ngắn hạn",
+      "summaryVi": "Fed đưa ra tín hiệu thắt chặt khiến giá vàng chỉ dao động trong một khoảng biên độ hẹp.",
       "implicationVi": null,
       "afterClose": false
     },
     {
-      "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-      "link": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-      "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
-      "date": "2026-12-19T13:37:15.000Z",
-      "source": "CNBC",
-      "sourceId": "cnbc-top",
+      "title": "遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
+      "link": "https://news.cnyes.com/news/id/6699326",
+      "summary": "智邦澄清非BIS列管實體，與華運國際物流無股權或控制關係，已立即停用雙方業務往來。 原由華運承作的倉儲、報關與運輸，已改由其他合規物流業者接替，營運不受影響。 智邦將委任美國出口管制法律顧問，向BIS ERC申請更正，移除「Accton Technology Corporation」別名。",
+      "date": "2026-12-19T11:05:51.000Z",
+      "source": "鉅亨網 頭條",
+      "sourceId": "cnyes-top",
       "sources": [
-        "CNBC",
-        "CNBC Investing"
+        "鉅亨網 頭條"
       ],
-      "category": "markets",
+      "category": "policy",
       "keywords": [
-        "stocks"
+        "出口管制"
       ],
-      "score": 15,
+      "score": 14,
       "impact": "low",
-      "titleVi": "Bank of America đề xuất các cổ phiếu tiềm năng cho năm 2027 trở về sau",
-      "summaryVi": "Bank of America công bố danh sách các cổ phiếu được cho là có tiềm năng tăng trưởng dài hạn đến năm 2027 và sau đó.",
+      "titleVi": "Accton (智邦) xác nhận không thuộc danh sách đen BIS Mỹ, ngừng giao dịch với Hua Yun",
+      "summaryVi": "Accton khẳng định không phải thực thể bị BIS liệt kê và đã ngừng mọi giao dịch với Hua Yun sau khi bị cho là có quan hệ.",
       "implicationVi": null,
       "afterClose": false
     }
@@ -3676,10 +3883,32 @@
       "label": "Nvidia",
       "stories": [
         {
+          "title": "【即時新聞】輝達(NVDA)帶動AI投資貢獻GDP增1%，阿波羅示警聯準會恐忽視放緩風險-川爺講美股",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNTVaQ3Bxc3NCekd0bTJtSHFpRElST3lXMEpBblkzSHBqdUt0Yl9ISkloNWc3Rjhhb0F5akRDWUJId3pTUnB6TXdneXFWTFVTVVpxd2FaYjV4aTNpU05CNUplZGdXMVY4OHJYbUd0UXc3NDJwQ0pZeW9uVjA1SmVEcmF3TQ?oc=5",
+          "summary": "",
+          "date": "2026-12-20T09:31:59.000Z",
+          "source": "聯準會 (Google News)",
+          "sourceId": "gn-fed",
+          "sources": [
+            "聯準會 (Google News)"
+          ],
+          "category": "fed",
+          "keywords": [
+            "聯準會",
+            "輝達",
+            "美股"
+          ],
+          "score": 30,
+          "impact": "medium",
+          "titleVi": "Nvidia đóng góp 1% GDP Mỹ nhờ AI, Apollo cảnh báo rủi ro suy giảm",
+          "summaryVi": "Nvidia được cho là đã làm tăng GDP Mỹ 1% nhờ đầu tư AI, trong khi Apollo cảnh báo Fed có thể bỏ qua rủi ro suy giảm kinh tế.",
+          "implicationVi": "Đóng góp của Nvidia cho GDP có thể nâng kỳ vọng tăng trưởng và hỗ trợ thị trường chứng khoán Mỹ; tuy nhiên, nếu Fed không điều chỉnh chính sách kịp thời trước suy giảm, lợi nhuận doanh nghiệp có thể giảm và ảnh hưởng tiêu cực."
+        },
+        {
           "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
           "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5",
           "summary": "",
-          "date": "2026-12-19T08:34:14.000Z",
+          "date": "2026-12-20T04:26:41.000Z",
           "source": "美股 (Google News)",
           "sourceId": "gn-us",
           "sources": [
@@ -3692,52 +3921,32 @@
             "美股",
             "nvidia"
           ],
-          "score": 26,
-          "impact": "high",
-          "titleVi": "Cổ phiếu bán dẫn tăng mạnh, Nvidia lên gần 12% sau giờ giao dịch",
-          "summaryVi": "Sau giờ giao dịch, chỉ số chứng khoán Mỹ tiếp tục tăng, nhóm cổ phiếu bán dẫn kéo lên và Nvidia tăng gần 12%. Bốn chỉ số chính đều đóng cửa màu xanh.",
-          "implicationVi": "Đà tăng mạnh của Nvidia nâng tâm lý rủi ro tích cực đối với các công ty bán dẫn, có thể kích thích dòng tiền vào các quỹ công nghệ Mỹ; đây là cơ chế hỗ trợ chỉ số."
+          "score": 28,
+          "impact": "medium",
+          "titleVi": "Cổ phiếu bán dẫn tăng mạnh, Nvidia lên gần 12% và bốn chỉ số chính đóng cửa tăng",
+          "summaryVi": "Sau phiên giao dịch sau giờ, các cổ phiếu bán dẫn tiếp tục tăng, Nvidia tăng gần 12%, và bốn chỉ số chính của Mỹ đều kết thúc phiên ở mức tăng.",
+          "implicationVi": "Sự tăng mạnh của Nvidia và các cổ phiếu bán dẫn kéo chỉ số lên, cho thấy sức mạnh của lĩnh vực công nghệ trong ngắn hạn; nếu dữ liệu kinh tế tiêu cực xuất hiện hoặc Fed tăng lãi mạnh hơn dự kiến, đà tăng này có thể bị đảo ngược."
         },
         {
-          "title": "輝達只租不賣防堵轉運 台廠與AI雲端業者影響一次看",
-          "link": "https://www.cna.com.tw/news/afe/202612190015.aspx",
-          "summary": "（中央社記者鍾榮峰台北19日電）輝達（NVIDIA）推動「只租不賣」、「由售轉租」新商業模式以遏止晶片非法轉運。新模式內容、可否有效阻絕非法，以及對輝達財務營運結構、終端市場、台灣供應鏈、大型雲端服務業者（CSP）和新興雲端業者（Neocloud）有何影響，以下是整理一次看。",
-          "date": "2026-12-19T01:09:18.000Z",
-          "source": "中央社 財經",
-          "sourceId": "cna-fin",
+          "title": "【即時新聞】散戶狂熱押注輝達(NVDA)佔淨買入36%！美股散戶最愛指數慘跌16%",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX29sUl9kWjg5bVZmdGxnQ2dhZkwtcFN1RnYyakY3S0tYY3NXWDlHMFV6ay1TU3FEZjNhaVVYZUhKQnJiMU1SZ0tWY3pXeElXM1RYVkllSGtsUjNWRnVkWWlBM2lUUUdLakRpTk1xU0VzUEtmb0pqTHUwR2NtMjI3MzRBY0NXMmdNZkh5aWw5dGE?oc=5",
+          "summary": "",
+          "date": "2026-12-20T10:00:51.000Z",
+          "source": "美股 (Google News)",
+          "sourceId": "gn-us",
           "sources": [
-            "中央社 財經"
+            "美股 (Google News)"
           ],
           "category": "tech",
           "keywords": [
             "輝達",
-            "供應鏈",
-            "nvidia"
+            "美股"
           ],
-          "score": 24,
-          "impact": "high",
-          "titleVi": "Nvidia chuyển sang mô hình “chỉ cho thuê, không bán” để ngăn chuyển vận chip",
-          "summaryVi": "Nvidia giới thiệu mô hình chỉ cho thuê chip nhằm ngăn chặn việc chuyển vận bất hợp pháp, ảnh hưởng tới chuỗi cung ứng ở Đài Loan và các nhà cung cấp dịch vụ đám mây AI.",
-          "implicationVi": "Việc hạn chế bán trực tiếp có thể giảm doanh thu ngắn hạn Nvidia nhưng tăng kiểm soát chuỗi cung ứng, khiến nhà đầu tư Mỹ cân nhắc rủi ro pháp lý và nguồn cung chip AI; ảnh hưởng trung bình tới thị trường Mỹ."
-        },
-        {
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-          "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-          "date": "2026-12-18T21:38:05.000Z",
-          "source": "CNBC",
-          "sourceId": "cnbc-top",
-          "sources": [
-            "CNBC",
-            "CNBC Tech",
-            "CNBC Politics"
-          ],
-          "category": "tech",
-          "keywords": [
-            "nvidia"
-          ],
-          "score": 20,
-          "impact": "high"
+          "score": 17,
+          "impact": "medium",
+          "titleVi": "Nhà đầu tư cá nhân mua ròng NVDA 36%, chỉ số giảm 16%",
+          "summaryVi": "Các nhà đầu tư cá nhân chiếm 36% khối lượng mua ròng Nvidia, trong khi chỉ số chính giảm 16%.",
+          "implicationVi": "Sự tập trung mua vào Nvidia có thể tạo sức mua ngắn hạn cho cổ phiếu công nghệ, nhưng đồng thời phản ánh áp lực bán trên toàn thị trường."
         }
       ],
       "grp": "semi",
@@ -3782,48 +3991,31 @@
       "label": "Tesla",
       "stories": [
         {
-          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
-          "summary": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible Bloomberg.com",
-          "date": "2026-12-19T16:00:12.000Z",
-          "source": "Bloomberg",
-          "sourceId": "gn-bberg",
-          "sources": [
-            "Bloomberg"
-          ],
-          "category": "tech",
-          "keywords": [
-            "tesla"
-          ],
-          "score": 14,
-          "impact": null
-        },
-        {
-          "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
-          "link": "https://www.nasdaq.com/articles/cathie-woods-ark-invest-predicts-tesla-stock-will-soar-1031-2031-time-buy",
-          "summary": "Key PointsArk Invest expects Tesla&rsquo;s share price to be $4,400 by 2031.",
-          "date": "2026-12-19T20:50:02.000Z",
+          "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+          "link": "https://www.nasdaq.com/articles/spacex-tried-buy-tesla-and-failed-jeff-bezos-has-better-idea-amazon-and-blue-origin",
+          "summary": "Key PointsSpaceX's attempted merger with Tesla has fallen apart.",
+          "date": "2026-12-20T10:25:01.000Z",
           "source": "Nasdaq",
           "sourceId": "nasdaq",
           "sources": [
             "Nasdaq"
           ],
-          "category": "tech",
+          "category": "earnings",
           "keywords": [
-            "tesla"
+            "amazon"
           ],
           "score": 12,
           "impact": null
         },
         {
-          "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ycHl4NUpwNDVsekhNc1pMXzFNeW52bURLU1Q1OGlibFFTREtQODhYaFNEVjQ0eUpTdktjY2dDLU1UU19RUUdZRWQwRDBscGoybS1QMUVxRTBCZkNLMWZEWG1pUHUzMUstUWJ2YVhSMlhiclAyaUtKZTNabw?oc=5",
+          "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
           "summary": "",
-          "date": "2026-12-19T10:30:00.000Z",
-          "source": "WSJ",
-          "sourceId": "gn-wsj",
+          "date": "2026-12-19T16:00:12.000Z",
+          "source": "Bloomberg",
+          "sourceId": "gn-bberg",
           "sources": [
-            "WSJ"
+            "Bloomberg"
           ],
           "category": "tech",
           "keywords": [
@@ -3873,21 +4065,20 @@
       "label": "Microsoft",
       "stories": [
         {
-          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-          "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-          "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-          "date": "2026-12-18T19:58:58.000Z",
-          "source": "CNBC",
-          "sourceId": "cnbc-top",
+          "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+          "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524",
+          "summary": "",
+          "date": "2026-12-20T09:00:10.000Z",
+          "source": "Investing.com",
+          "sourceId": "investing",
           "sources": [
-            "CNBC",
-            "CNBC Tech"
+            "Investing.com"
           ],
           "category": "tech",
           "keywords": [
             "microsoft"
           ],
-          "score": 15,
+          "score": 11,
           "impact": null
         }
       ],
@@ -3931,40 +4122,52 @@
       "label": "Apple",
       "stories": [
         {
-          "title": "科技大廠AI投資消息激勵 歐股隨全球股市回彈",
-          "link": "https://www.cna.com.tw/news/afe/202612190003.aspx",
-          "summary": "（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。",
-          "date": "2026-12-18T17:32:43.000Z",
-          "source": "中央社 財經",
-          "sourceId": "cna-fin",
+          "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUQzQ3RFUXMya1hZUXA2c05IY3BYdzVoNWZ4clpTVzZWTWtUUzI4SDJHODM1c3ZjaDRiazh2bHVURkdkeDUxWDRVMTd6c1RRNkpibkZWSUd1clRIMDBzWVpPb1ZjWkNyT3NEY0NwQ2hFeGZWd0V0RDVRQm9Hc0pGZXppczJGbG5TaWRfejB5blhVSnBtbXIweUszaUVDVVVTenZwMG05c19RZw?oc=5",
+          "summary": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really? Yahoo Finance",
+          "date": "2026-12-19T20:20:02.000Z",
+          "source": "Yahoo Finance",
           "sources": [
-            "中央社 財經"
+            "Yahoo Finance"
           ],
-          "category": "tech",
-          "keywords": [
-            "輝達",
-            "華爾街",
-            "nvidia"
-          ],
-          "score": 20,
-          "impact": "high"
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
         },
         {
-          "title": "Apple is showing early signs of a longer-term comeback. What the charts say",
-          "link": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
-          "summary": "Apple’s recent pullback could offer a short-term buying opportunity.",
-          "date": "2026-12-18T18:08:35.000Z",
-          "source": "CNBC Investing",
-          "sourceId": "cnbc-inv",
+          "title": "Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlNrWGtsNEJJWThfczg5dXlZa2lKVFoweHJseFhXbzJrZjRqOU9FNFVDQUpfNVA1cGN5bW1UeVpudG1IRzAwWmNYZFR1c01ORFk2blk3RGRtaHU4bVYxZXRvS3ZNaGhNWllZNFhsWDdOZHEyZXREakotaWVfcjd0YnU3bHlTX3VYRjB6dkdOZWJ5QXdSM240ODFLNnFJVDRKVDFKbEIyZzV6QkQyZUpDMEJtWGw?oc=5",
+          "summary": "Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume FinanceFeeds",
+          "date": "2026-12-19T19:02:40.000Z",
+          "source": "FinanceFeeds",
           "sources": [
-            "CNBC Investing"
+            "FinanceFeeds"
           ],
-          "category": "tech",
-          "keywords": [
-            "apple"
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6%",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlNjam9QVDBqVkw5dkpzcTQ5YXdYbGF2NDAwb1lnNENRQ3haWkNNV3JZdjdiUGx1S0VRT19YOTBrTXlwVEFKOTJnVlhoYXpaY0VQNml6eHYtWWJISHFJZXJGMjJfVlROZnFVSmRUanFJejhqcG9hRmZvWVF5RElhZGtMdHU1dWhwaEI3bHEwU2dhXzVINkZHdUNyTU5aV2E1TS1r?oc=5",
+          "summary": "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6% shattered.io",
+          "date": "2026-12-19T17:18:13.000Z",
+          "source": "shattered.io",
+          "sources": [
+            "shattered.io"
           ],
-          "score": 9,
-          "impact": null
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
         }
       ],
       "grp": "bigtech",
@@ -4007,46 +4210,44 @@
       "label": "Amazon",
       "stories": [
         {
-          "title": "微軟防AI破解加密！時程今年兩度提前 關鍵產品拚2027年底完成升級",
-          "link": "https://news.cnyes.com/news/id/6698876",
-          "summary": "微軟宣布，計劃在2027年底前為關鍵產品與服務導入後量子密碼技術，較原定2029年再提前兩年。 微軟表示，除防範量子電腦破解現行加密，也憂心AI加速找出並利用軟體弱點，壓縮修補時間。 AWS也稱目標在2027年3月底前導入後量子加密，微軟、亞馬遜等上月呼籲各界加快採用。",
-          "date": "2026-12-18T18:00:05.000Z",
-          "source": "鉅亨網 國際股市",
-          "sourceId": "cnyes-wd",
+          "title": "Amazon Picks Startup Zipline for Drone Delivery",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXVUazlScmtNV1VyeU8yeWw5WVJBUVZYVGZ5am9zaUY4WFpLb3k2bkNXM09CaTI2MmRiQzQwdElJdHAyYXRRN1VPblZDR1RWWXROQUJTRTROVVh3MUlTX0F4WjM3dlp4dnFvNjhLc0d0cjVlU3l1UDd5WHNIX2p4YzdaU3JycnA4?oc=5",
+          "summary": "",
+          "date": "2026-12-20T10:38:44.000Z",
+          "source": "WSJ",
+          "sourceId": "gn-wsj",
           "sources": [
-            "鉅亨網 國際股市",
-            "鉅亨網 頭條"
-          ],
-          "category": "tech",
-          "keywords": [
-            "微軟"
-          ],
-          "score": 17,
-          "impact": null
-        },
-        {
-          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-          "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-          "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-          "date": "2026-12-18T19:25:48.000Z",
-          "source": "CNBC",
-          "sourceId": "cnbc-top",
-          "sources": [
-            "CNBC",
-            "CNBC Tech"
+            "WSJ"
           ],
           "category": "tech",
           "keywords": [
             "amazon"
           ],
-          "score": 15,
+          "score": 14,
+          "impact": null
+        },
+        {
+          "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+          "link": "https://www.nasdaq.com/articles/spacex-tried-buy-tesla-and-failed-jeff-bezos-has-better-idea-amazon-and-blue-origin",
+          "summary": "Key PointsSpaceX's attempted merger with Tesla has fallen apart.",
+          "date": "2026-12-20T10:25:01.000Z",
+          "source": "Nasdaq",
+          "sourceId": "nasdaq",
+          "sources": [
+            "Nasdaq"
+          ],
+          "category": "earnings",
+          "keywords": [
+            "amazon"
+          ],
+          "score": 12,
           "impact": null
         },
         {
           "title": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkprc0lDUHBOS0ZVT1ZHOW9Rc1lnU2xGMjlQMzcyTDY2N1FLcVh1VTJJMmNObDBKeEFjZno5N1pzOGhuUzJiQnduVTN0WUxGbFNIMThneDBSaXQ1bXVzb0RtX25zZEdJQjJmQTNDU1RqY1J3b0RVeVlKMUtMcjk5eTgzc1F1eERyWHc?oc=5",
           "summary": "",
-          "date": "2026-12-19T02:00:00.000Z",
+          "date": "2026-12-19T19:37:58.000Z",
           "source": "WSJ",
           "sourceId": "gn-wsj",
           "sources": [
@@ -4100,30 +4301,10 @@
       "label": "Alphabet",
       "stories": [
         {
-          "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
-          "link": "https://news.cnyes.com/news/id/6698439",
-          "summary": "AI利多抵銷美光財測不佳，美股週五反彈，道瓊漲逾600點、那指漲1.92%，三大指數連3日收紅。 本週那指累漲5.5%，標普自週二起3日反彈5.9%；截至收盤那指今年漲7.1%，仍距高點約10%。 Google推Gemini Helium、Anthropic納入那指100；台積電ADR跌0.56%。",
-          "date": "2026-12-18T21:48:29.000Z",
-          "source": "鉅亨網 國際股市",
-          "sourceId": "cnyes-wd",
-          "sources": [
-            "鉅亨網 國際股市",
-            "鉅亨網 頭條"
-          ],
-          "category": "earnings",
-          "keywords": [
-            "財測",
-            "美股",
-            "標普"
-          ],
-          "score": 25,
-          "impact": null
-        },
-        {
-          "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
-          "link": "https://news.cnyes.com/news/id/6698989",
-          "summary": "谷歌推Gemini Helium，同價取代Hydrogen，並取消版本編號改用元素命名。 每百萬輸入token 1.50美元、輸出7.50美元；上下文100萬token，省錢來自更少token。 基準與開發者數據優於Hydrogen：AI Index v5.1得55分；但xhigh幻覺率升至18%。",
-          "date": "2026-12-18T23:50:02.000Z",
+          "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
+          "link": "https://news.cnyes.com/news/id/6699642",
+          "summary": "輝達遭調查拖累AI股震盪，富蘭克林稱科技股逆風最忌被洗出場，長抱仍是最佳策略。 OpenAI、Anthropic、Google與Meta持續推新AI模型，顯示AI軍備賽未停歇。 柯提斯將AI分建構、營運、應用三類，點名Meta、微軟、亞馬遜、輝達、博通、台積電ADR等標的。",
+          "date": "2026-12-20T09:10:02.000Z",
           "source": "鉅亨網 國際股市",
           "sourceId": "cnyes-wd",
           "sources": [
@@ -4132,27 +4313,46 @@
           ],
           "category": "tech",
           "keywords": [
+            "輝達",
             "openai"
           ],
-          "score": 18,
-          "impact": null
+          "score": 26,
+          "impact": "medium",
+          "titleVi": "Huang gặp khó khăn, cổ phiếu AI dao động; Franklin khuyên giữ dài hạn",
+          "summaryVi": "Sau khi Jensen Huang gặp khó khăn, cổ phiếu AI có xu hướng dao động, trong khi Franklin khẳng định chiến lược mua và nắm giữ dài hạn vẫn là lựa chọn tốt nhất.",
+          "implicationVi": "Biến động ngắn hạn của cổ phiếu AI có thể gây áp lực bán lên các quỹ đầu tư Mỹ, nhưng chiến lược dài hạn giúp duy trì dòng tiền vào thị trường; nếu xu hướng giảm AI kéo dài hoặc các quy định mới được áp dụng, lợi thế dài hạn có thể không còn hiệu lực."
         },
         {
-          "title": "數據中心惹民怨！舒默喊阻止擴建 AI監管列最高優先 硬槓川普自願協議",
-          "link": "https://news.cnyes.com/news/id/6698953",
-          "summary": "舒默稱為AI設護欄是民主黨明年1月掌控新國會後的最高優先事項，將在前六個月推動立法。 民主黨擬限制數據中心擴建、降低電費；眾院領袖傑弗里斯已公布十點《AI權利法案》框架。 川普反對新AI監管，與Anthropic、Google、OpenAI簽自願協議；新規仍可能需其批准。",
-          "date": "2026-12-18T23:20:03.000Z",
+          "title": "Google推新模型Gemini Helium！Token用量減逾40%、AI程式設計速度翻倍",
+          "link": "https://news.cnyes.com/news/id/6699181",
+          "summary": "Google推Gemini Helium，上下文窗口擴至100萬Token，輸出用量減逾40%，程式任務速度最快提升2倍。 Helium針對AI程式設計與多代理協作優化，成本降低20%至30%，擅自修改及重複讀檔情況減少。 Helium將成Gemini代理預設模型，擴大企業、開發者及一般用戶使用。",
+          "date": "2026-12-20T03:10:03.000Z",
           "source": "鉅亨網 國際股市",
           "sourceId": "cnyes-wd",
           "sources": [
             "鉅亨網 國際股市",
             "鉅亨網 頭條"
           ],
-          "category": "policy",
-          "keywords": [
-            "openai"
+          "category": "tech",
+          "keywords": [],
+          "score": 14,
+          "impact": null
+        },
+        {
+          "title": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.",
+          "link": "https://www.nasdaq.com/articles/berkshire-hathaway-owns-alphabet-heres-why-warren-buffetts-successor-might-buy-more",
+          "summary": "Key PointsGreg Abel supersized Buffett's initial position in Alphabet in the first half of 2026.",
+          "date": "2026-12-20T10:48:01.000Z",
+          "source": "Nasdaq",
+          "sourceId": "nasdaq",
+          "sources": [
+            "Nasdaq"
           ],
-          "score": 18,
+          "category": "tech",
+          "keywords": [
+            "alphabet"
+          ],
+          "score": 12,
           "impact": null
         }
       ],
@@ -4196,6 +4396,22 @@
       "label": "ASML",
       "stories": [
         {
+          "title": "ASML Holding NV Tokenized Stock (Robinhood) price today, ASML to USD live price, marketcap and chart",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdk12VmlINUU2UWJFR3A1S1dfR1dqU2lXY0lpQWFLSmlnZE51ZnFfcWhIU0hsQXdDUU9pUWlCRTlBTzhzRHIxd2loZ2stR1Y2N2FHV2JRcThpWEIzRFRUS3RuZUZMYkdRX2c3YVJvSTZuU1N3bFFuRGhuN0d6N2JveGw3Mnptdw?oc=5",
+          "summary": "ASML Holding NV Tokenized Stock (Robinhood) price today, ASML to USD live price, marketcap and chart CoinMarketCap",
+          "date": "2026-12-20T08:27:07.000Z",
+          "source": "CoinMarketCap",
+          "sources": [
+            "CoinMarketCap"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
           "title": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNmNIOWNnYWpxYkxiR1pVWkhJSWFIdF9ZazZsYmgyQzNOUW16clU0OWdOalNOR1JJQ1hLVXllWnFidF9qempLd0otX3VqNEdfa0lCU1R1SlN0NXUzUFYzbXRVcW8xek4zVHQxNEdtZDRnNV9kRE4yYTY2Qmg1azdOdVZQSHNmQTgyWW5VSk9qMk5tcU5KY3dZUzFXQXZjUUV3NHFnQ0Fib2RWVTB0cU9vaDFCdXA4c1FCMHhESEwydGZlWXNlaWFNR0piTWs?oc=5",
           "summary": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML TIKR.com",
@@ -4209,7 +4425,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "Better Artificial Intelligence Stock: Arm Holdings vs. ASML - London School of Business and Research (LSBR)",
@@ -4219,22 +4435,6 @@
           "source": "Google News",
           "sources": [
             "Google News"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 0
-        },
-        {
-          "title": "ASML Dec 2028 760.000 put (ASML281215P00760000) Stock Price, News, Quote & History",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVN09wSlNRbGlCdHBqLUxReFdWcHpGXzJOWjUxUXR2VENoNVJ0OXU0TUFDNC1rUHotdG9BSUYtZmg3Rl9pMVdGUUVMNWF2ZmxZMzFHZVNidnZ4SUZtYmtMZXNpcm5rQQ?oc=5",
-          "summary": "ASML Dec 2028 760.000 put (ASML281215P00760000) Stock Price, News, Quote & History Yahoo! Finance Canada",
-          "date": "2026-12-19T05:31:30.000Z",
-          "source": "Yahoo! Finance Canada",
-          "sources": [
-            "Yahoo! Finance Canada"
           ],
           "category": "markets",
           "keywords": [],
@@ -4297,7 +4497,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "“What’s the Catalyst for Adobe to Ever Return to Growth?” Asks Jason Lemkin. Salesforce Holders Should Ask Too",
@@ -4313,7 +4513,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "Salesforce shares fall 10% after hours on weak outlook, CNBC reports",
@@ -4372,6 +4572,23 @@
       "label": "Disney",
       "stories": [
         {
+          "title": "2 Beaten-Down Consumer Growth Stocks to Buy Before 2027",
+          "link": "https://www.nasdaq.com/articles/2-beaten-down-consumer-growth-stocks-buy-2027",
+          "summary": "Key PointsWalt Disney expects double-digit earnings growth in fiscal 2027, with profits rising faster than sales.",
+          "date": "2026-12-20T11:20:02.000Z",
+          "source": "Nasdaq",
+          "sourceId": "nasdaq",
+          "sources": [
+            "Nasdaq"
+          ],
+          "category": "earnings",
+          "keywords": [
+            "stocks"
+          ],
+          "score": 9,
+          "impact": null
+        },
+        {
           "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
           "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
           "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
@@ -4385,37 +4602,7 @@
           "keywords": [
             "wall street"
           ],
-          "score": 10,
-          "impact": null
-        },
-        {
-          "title": "Insider trades: Walt Disney, Adobe, Costco among notable names",
-          "link": "https://seekingalpha.com/news/4684659-insider-trades-walt-disney-adobe-costco-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-          "summary": "",
-          "date": "2026-12-19T16:03:08.000Z",
-          "source": "Seeking Alpha",
-          "sourceId": "sa",
-          "sources": [
-            "Seeking Alpha"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 6,
-          "impact": null
-        },
-        {
-          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-          "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-          "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-          "date": "2026-12-18T17:50:23.000Z",
-          "source": "CNBC Business",
-          "sourceId": "cnbc-biz",
-          "sources": [
-            "CNBC Business"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 3,
+          "score": 7,
           "impact": null
         }
       ],
@@ -4470,7 +4657,7 @@
           ],
           "category": "markets",
           "keywords": [],
-          "score": 8,
+          "score": 6,
           "impact": null
         }
       ],
@@ -4514,6 +4701,22 @@
       "label": "JPMorgan",
       "stories": [
         {
+          "title": "Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU043Y2ZzdlVJMWhEQkdhajhWUW9sUTRKZkc2MEhqajIzYkhwWlJKTTBuZFZUWF9rTV9TNW5wYk11ZkMwUERvNVN3TFFGY3ozNkdTTTZSRmdCMFBlQndVVERhN0tULTNpZW53eXFSdUoyMHZDZmlfcFBycTdOVXBvVXltd3JHd3AwOXYzbnB4cnlxczBsTHpWYw?oc=5",
+          "summary": "Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns More Cautious Yahoo Finance",
+          "date": "2026-12-20T08:09:11.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
           "title": "Key facts: CVS reorganizes healthcare and retail; JPMorgan sets $118 target, backs shares",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSFlwcEtiVUNlQ3lDQ2JzUWFmLS16MTZiSVF3WDRfLUx4TmxRWmJSNl9yUEZOT1Zoc2wyQk1KNUdUcjgtR2tvb0tHNk8xd1NXYUx2dkhlOGhJMW02SmlIQS10ZWhpck9YT0t2dExyVm50LTRwcmU4VV9LM2RxcVA3TWFzRFFPY1czTkIxdGM4LW5iRVRZWmNSX2R0aXc2N1lkbURuYlBTXzF6RHFLNmE3M2x5cmotZUJkWmljVVpRMW04WTlVcTc1dF95SVBqYndLWXAwNEdxekR2R2Jsb3ZaRA?oc=5",
           "summary": "Key facts: CVS reorganizes healthcare and retail; JPMorgan sets $118 target, backs shares TradingView",
@@ -4537,22 +4740,6 @@
           "source": "Cryptonews.net",
           "sources": [
             "Cryptonews.net"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 1
-        },
-        {
-          "title": "Key facts: Zijin Mining Citigroup's H-share long fell; JPMorgan Chase & Co.'s short rose",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSXFyZ2NYTk9kTV9hZjNpZ1B1TVVxQ09LeXZ6X3gxYm14WE5Canh2UVRyeE5USWN3NFAwaGFFWFhDM2dzUm9jOGN0M1lGSkszZTdSSGZ4dS1Bb1J4MWUxcTQ2eHMxN0FmREJWSDg2b0k5SmtJZUVYU1BZV2M1R2pRWWtEVjNEUTh5U1doUHRoRjg5TDUyTUhmbldNbG9kNHpsWmZHNkY5UEVCZV9BbzZWQWZ6OTFfWHo1aXhCaWRSRTdNaDJZY3Fyd0JSdllLdjA0NVFKT216d3JSQ0hUZEE?oc=5",
-          "summary": "Key facts: Zijin Mining Citigroup's H-share long fell; JPMorgan Chase & Co.'s short rose TradingView",
-          "date": "2026-12-19T01:00:00.000Z",
-          "source": "TradingView",
-          "sources": [
-            "TradingView"
           ],
           "category": "markets",
           "keywords": [],
@@ -4602,10 +4789,10 @@
       "label": "Morgan Stanley",
       "stories": [
         {
-          "title": "Morgan Stanley Sticks to Its Buy Rating for Eastman Chemical (EMN)",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYlc2R08xaW4yeFRSM1U3b2pXQmhrNktmWGs5bkhVSUFnYW5ZbF9jNGU5c1RwdWZOY0FXNWhjTm9NYjZ5QnYzTVVGYl9jdlFBcm5KMThMRjZqMzFwLVhjVDRYX1M1ODdYN0ZubkRMUEpTTGc2U1JTUHp4Y2dERDdBNG1jMjFaRWpmem5VRkQyUDMydmt0VzAyYXMzQ1FYcGhjTFAydnFNZlgxME9xd2lhdjAzYlM4MTVYdGU1RFlQVkUwWlp1cDVST2FNelpNakRUSG9yaXRpY2ozc3hPMlE?oc=5",
-          "summary": "Morgan Stanley Sticks to Its Buy Rating for Eastman Chemical (EMN) The Globe and Mail",
-          "date": "2026-12-19T13:28:46.000Z",
+          "title": "Morgan Stanley Sticks to Their Buy Rating for BlackRock (BLK)",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnRfSEdxWHUzdFFZMzU4aThEbW5RVU5KUWlYRk93TDljOTdvN0V3cV9neTJZd1lIYmlFV2NXNGduY3haYVg2aVdyNVlYQS16dEVHSFpLcnpwUVNHdEtEX3hYQldnRHVfTUlsdXNZWU03dnF1OW1mS0diR3d0dmU4bWQzdjlraXM1WnBmTVZ0U0c2N0tVaEUzQ2VvSktpdHZzRjBwdFRCRDM0WG90bHpDWU1hVjBuaXlXN0RaMUMzRFF2UjF3cWxJTnozV2JRMk5NOTc5SEgxSEhpLUU?oc=5",
+          "summary": "Morgan Stanley Sticks to Their Buy Rating for BlackRock (BLK) The Globe and Mail",
+          "date": "2026-12-19T11:26:15.000Z",
           "source": "The Globe and Mail",
           "sources": [
             "The Globe and Mail"
@@ -4615,7 +4802,23 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
+        },
+        {
+          "title": "MORGAN STANLEY CHINA A SHARE FUND, INC (CAF) Stock Price and Data",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iTS1NbTY5T1JLQlJ0S1dZd0ZoRzF4QmFhdE1NR1F2REdFSkR3VXIwVy1zNGFmWTQ0eFJfV25aNm0tVUg1dzlIZVh3RkVTdHE1YUIyU1BfYzNsX3RLaVBCYzNJODFIU2s?oc=5",
+          "summary": "MORGAN STANLEY CHINA A SHARE FUND, INC (CAF) Stock Price and Data Business Insider",
+          "date": "2026-12-19T00:45:06.000Z",
+          "source": "Business Insider",
+          "sources": [
+            "Business Insider"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
         },
         {
           "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
@@ -4631,23 +4834,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
-        },
-        {
-          "title": "Morgan Stanley just picked a side in software’s budget war",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU19fVm1qcGRsck9qQVlnSW9qRzlib3gySkxkSXN0OWpIZzVCY18xWnZaQWVySTlqZHFBLUw4b1VWSXkwa0xzU0dBRW1ETmNrbFZHNmg2dFVESXJVdDZxYTN5NGdDRnkxbVY2MDVocXFZcHNjYkxoMVl3dVJxVUFMWEVTbWtjMFFORHd3OUhlSFZBUVhuN1otU0tmSG5NVXhRcWFiSjhMNA?oc=5",
-          "summary": "Morgan Stanley just picked a side in software’s budget war TheStreet",
-          "date": "2026-12-18T22:37:00.000Z",
-          "source": "TheStreet",
-          "sources": [
-            "TheStreet"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 1
+          "ageDays": 2
         }
       ],
       "grp": "finance",
@@ -4704,11 +4891,8 @@
           "keywords": [
             "stocks"
           ],
-          "score": 15,
-          "impact": "medium",
-          "titleVi": "Bank of America đề xuất các cổ phiếu tiềm năng cho năm 2027 trở về sau",
-          "summaryVi": "Bank of America công bố danh sách các cổ phiếu được cho là có tiềm năng tăng trưởng dài hạn đến năm 2027 và sau đó.",
-          "implicationVi": null
+          "score": 13,
+          "impact": null
         },
         {
           "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -4724,7 +4908,7 @@
           "keywords": [
             "stocks"
           ],
-          "score": 10,
+          "score": 8,
           "impact": null
         }
       ],
@@ -4768,13 +4952,13 @@
       "label": "General Dynamics",
       "stories": [
         {
-          "title": "General Dynamics falls after Morgan Stanley downgrade as Lockheed Martin raises dividend",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHhILVlNUElsbjJqLTU5RGYzUXViaUFRa0pjX3VHaWNWQ1d4SEhVNEp6dTh3NlN3Szg4cXFvLXdtdlNPMDItYlhDb2hKRkhQbFlLM3R4cnJuZUhIWjU5MnNIY0xQMlNCN191ak8tdm4xRHRYeERmMlpQZ21PNVdxSEd6M0xSRHVwcTQtZHRJbkNpcVk1b18tS1dWWkNxMndWcFk5OWZrdGZENkxKcXU0dDd4MGV1RHoyN3VkWUh1WWVNRWp5QlE?oc=5",
-          "summary": "General Dynamics falls after Morgan Stanley downgrade as Lockheed Martin raises dividend JournalArta",
-          "date": "2026-12-19T15:26:39.000Z",
-          "source": "JournalArta",
+          "title": "General Dynamics Corporation (GD) stock price, news, quote and history",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2THl3TnNLMTRkR2NfaERfaXBiNldHZXI2WlVGbWplOHE4eDJsRDM2YXo3cnlWZ0pjcmFETWs0TFRKZWxGR1FtUzJMWkRTZmMxaC1FbFpVWG9hakVXX01N?oc=5",
+          "summary": "General Dynamics Corporation (GD) stock price, news, quote and history Yahoo Finance UK",
+          "date": "2026-12-20T10:23:50.000Z",
+          "source": "Yahoo Finance UK",
           "sources": [
-            "JournalArta"
+            "Yahoo Finance UK"
           ],
           "category": "markets",
           "keywords": [],
@@ -4784,13 +4968,13 @@
           "ageDays": 0
         },
         {
-          "title": "General Dynamics Corporation (GD) Stock Price and Data",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvcnV6Mjhqa3dzU2pPNmpXV3NzTXdJcEZQXy0tdHEzaGlSTmVDcnVYSS1sdmNuUTNQMlpScUVESU9Ja2MzYlBYYVNZREJCVmx5Q3JCNWlIeEtqRmVYdXFIYTE4ejdrQQ?oc=5",
-          "summary": "General Dynamics Corporation (GD) Stock Price and Data Business Insider",
-          "date": "2026-12-19T01:13:53.000Z",
-          "source": "Business Insider",
+          "title": "General Dynamics falls after Morgan Stanley downgrade as Lockheed Martin raises dividend",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHhILVlNUElsbjJqLTU5RGYzUXViaUFRa0pjX3VHaWNWQ1d4SEhVNEp6dTh3NlN3Szg4cXFvLXdtdlNPMDItYlhDb2hKRkhQbFlLM3R4cnJuZUhIWjU5MnNIY0xQMlNCN191ak8tdm4xRHRYeERmMlpQZ21PNVdxSEd6M0xSRHVwcTQtZHRJbkNpcVk1b18tS1dWWkNxMndWcFk5OWZrdGZENkxKcXU0dDd4MGV1RHoyN3VkWUh1WWVNRWp5QlE?oc=5",
+          "summary": "General Dynamics falls after Morgan Stanley downgrade as Lockheed Martin raises dividend JournalArta",
+          "date": "2026-12-19T15:26:39.000Z",
+          "source": "JournalArta",
           "sources": [
-            "Business Insider"
+            "JournalArta"
           ],
           "category": "markets",
           "keywords": [],
@@ -4813,7 +4997,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
+          "ageDays": 2
         }
       ],
       "grp": "defense",
@@ -4869,7 +5053,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
@@ -4885,7 +5069,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "RTX Jan 2027 185.000 call (RTX270108C00185000) Stock Price, News, Quote & History",
@@ -4944,6 +5128,22 @@
       "label": "Lockheed Martin",
       "stories": [
         {
+          "title": "Lockheed Martin Stock and 2 Defense Contractors with Long Term Revenue Visibility: LMT Jumps 3.18%",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1FkQm9lMTNuRnBkTi1VTW5tdF9ER3NMWkhXa3VoYzZIS1FRQ1pDdHdmeG9od3BmS2t0alptZzlOWGFvbVM2S0J2cnB4Sm1nRTB6TjJ1Y2lxWFU0T3RpVHZ0TW5YSURuMllvSTJQR0RfRjRYMF96V0ZUUzk5bEU4cEp3clNmMlJrQkJ3QzJoclFmQUJuU2tlWFI2Z0NFQnVwa2prajBNbzVxVTdDYWpLTXBrc0RDUEJBa2FPdjF5WEhJRGgtcU5xQm93TzQ2WjBU?oc=5",
+          "summary": "Lockheed Martin Stock and 2 Defense Contractors with Long Term Revenue Visibility: LMT Jumps 3.18% JournalArta",
+          "date": "2026-12-20T09:00:03.000Z",
+          "source": "JournalArta",
+          "sources": [
+            "JournalArta"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
           "title": "What Does Lockheed Martin (LMT) Guam Defense Contract Mean For Investors?",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeXcxOHh4NTVpU0VWZUFlXzVFZHItNWNvMENsRmktMmtITExpUHE2OGlCNnBlZkxfUHR4R19UZ3FRVy1yOWM0RDBOQ2xuZnNaUFMtQkFkTG1SaS0xZ2lUZEk2WFRqU01ENGxCbHBzOWN3aGUwSTUteTMzVlNCak0xZC1pUWs3V08zRnlmTDQ3R2ZQTnl3YjExakt3?oc=5",
           "summary": "What Does Lockheed Martin (LMT) Guam Defense Contract Mean For Investors? Yahoo Finance",
@@ -4957,7 +5157,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "Will Seeker Test Win Change Lockheed Martin Stock Narrative",
@@ -4967,22 +5167,6 @@
           "source": "Yahoo Finance",
           "sources": [
             "Yahoo Finance"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 0
-        },
-        {
-          "title": "Lockheed Martin supplies first F-35B jet to Singapore: Can LMT recover above the MA-20?",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEIzeXpJeEVTaXBvRnpWMVQ4YmRVLXJPZ21BT2tHemx6OWhCbXhKd0FaRWpJa3ZuWUxGZU1RYjRsNS1ydUdHZFYyamJEWUpTNi0wcUl3cXpSWnRwUXhDbmktdDVjU2Ytc05Pa18weGJ2UXloZnVIVXAyNW5TZE9nY2dhc2s3UDlyeHFUVnhBN3JMdUNVUjlF?oc=5",
-          "summary": "Lockheed Martin supplies first F-35B jet to Singapore: Can LMT recover above the MA-20? Traders Union",
-          "date": "2026-12-19T02:05:29.000Z",
-          "source": "Traders Union",
-          "sources": [
-            "Traders Union"
           ],
           "category": "markets",
           "keywords": [],
@@ -5032,6 +5216,22 @@
       "label": "Corning",
       "stories": [
         {
+          "title": "Corning delivers 17.93% annualized return over 15 years",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3lVdU5zMkdCd3Nka1p3cHBTa0IyM3ZpOE05aDZFMngzNFJ1OWltLUkzeWoxdzBNNV9YdFo0S0phUWNiQmtkZG9jWWxnamJTLW9DUnFjVktqT2hJWlhRZmRXZXV0ZGhrbVNvcEpFM1ExeUdENmhLcDJqTllSTmlPaVBLRjFzR3RlZ0x1V1FYQkM0a3BvY0tKREhmQUt4TW16MjJrSW1PQ3p3cmRDdU8teVFUSQ?oc=5",
+          "summary": "Corning delivers 17.93% annualized return over 15 years scanx.trade",
+          "date": "2026-12-19T12:07:35.000Z",
+          "source": "scanx.trade",
+          "sources": [
+            "scanx.trade"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
           "title": "Analysts Offer Insights on Industrial Goods Companies: Owens Corning (OC) and ABM Industries (ABM)",
           "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbGQ3X05JTUZSZ1YtUkZmOC0xbW9UMkVBTVdiejV3UDhyUmlHSk1tWE1QY0d1R2ZScU1BeEFidnFlR1g3TU45WXlkRVJ3bmRVWUdla0hGT0szaFJYbmRKVVdLcHJoN2owTXZjMVl4YlNCZVJYZVlEN2prczZqRklKZWhPWElfMEFSaG5WVlFmMWlwdDlVZ19IZmRSWVY2eGRYM0xtVWxDYWtwVl9HOU4wY0pyVEgybmZGUTBvUkF4a3J2WjFFQXZZQkc0SkhNZ3hsVjVrNkF6ZGZJRnJJUHBtb3NnUkI0LVFaeXhweVZHekxnWFVwX3ROUXJfcmZjazM3MnphX1VjQVZJQQ?oc=5",
           "summary": "Analysts Offer Insights on Industrial Goods Companies: Owens Corning (OC) and ABM Industries (ABM) The Globe and Mail",
@@ -5045,23 +5245,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
-        },
-        {
-          "title": "Corning delivers 17.93% annualized return over 15 years",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3lVdU5zMkdCd3Nka1p3cHBTa0IyM3ZpOE05aDZFMngzNFJ1OWltLUkzeWoxdzBNNV9YdFo0S0phUWNiQmtkZG9jWWxnamJTLW9DUnFjVktqT2hJWlhRZmRXZXV0ZGhrbVNvcEpFM1ExeUdENmhLcDJqTllSTmlPaVBLRjFzR3RlZ0x1V1FYQkM0a3BvY0tKREhmQUt4TW16MjJrSW1PQ3p3cmRDdU8teVFUSQ?oc=5",
-          "summary": "Corning delivers 17.93% annualized return over 15 years scanx.trade",
-          "date": "2026-12-18T16:04:49.000Z",
-          "source": "scanx.trade",
-          "sources": [
-            "scanx.trade"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 1
+          "ageDays": 2
         },
         {
           "title": "Buy 3 AI-Led Communication Components Stocks With Solid Upside in 2027",
@@ -5077,7 +5261,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
+          "ageDays": 2
         }
       ],
       "grp": "semi",
@@ -5120,6 +5304,22 @@
       "label": "Lumentum",
       "stories": [
         {
+          "title": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential (NASDAQ:MRVL)",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUFFMVlLYXM2UVFnSkJqcy1pNlViYUY4LS1jMWpvcmllYTh3OUtCRGFxVFJoNDY3b3Nmd2NKRTdLWmt0MFBqeFUwWm1pQ25CTlczUTR5a0FqSVI1cVhoNkExazBNbXR0cXFyQ3hLbWFac3lwS2ZCYXViUlJaYzF6dlMwWm5PVlFZdFUyUVQwbGhheWozazVsZElBb25pM3hZZVVVSDZxbmF4S2l2a0dGcno3LWF4NTRxaVJR?oc=5",
+          "summary": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential (NASDAQ:MRVL) Seeking Alpha",
+          "date": "2026-12-20T10:04:52.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
           "title": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVFQdWZhbXJadkhuWHpJR3NfYXR5UUl2LWZQeVVsa1BudEhmeXZfLTFJemFPUDJBLTNzTzdEWTVGLTV5MzZNS0JfdkpIZjJuam80NUJvbUZJMTRhTG5PeVRiakI0Mmc1WEk5SUdqY1VfcVRhekxOTEMwTDM4Ni0tYkxXMTdONEFxWTB5RTBIdnpzQWpST2lNYUNBWnNrUVRNTWpqRG9FYU1PcWRLc0lqMzg4NEt6YzlsMWpV?oc=5",
           "summary": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips” TIKR.com",
@@ -5133,29 +5333,13 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "Lumentum CEO defends $115 billion Marvell deal amid stock selloff",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUpXTU93UFRqYVlvazNqZVFyS09TNmNtRHRmakk3OHVxeEhoNmN0TmZ0UjZXd1NRbmFkbkNrUFhMb0ZHS1pvc0xIT3Ywc2FEUm5VZlpGSVV2STlDU3NjQVhUVUFocV9GOE1LMERWOFV4N3F2U3plc0NWOEpvX0Jrc3c2bmdvb2NzX0t2YURHcTJ0Y1FyckVrdzZTV1hsTXA4RXJNOXVRZ05QamZOb3ZVag?oc=5",
           "summary": "Lumentum CEO defends $115 billion Marvell deal amid stock selloff scanx.trade",
           "date": "2026-12-19T08:04:17.000Z",
-          "source": "scanx.trade",
-          "sources": [
-            "scanx.trade"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 1
-        },
-        {
-          "title": "B. Riley lowers Lumentum Holdings price target to $659, keeps neutral rating",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFYwMmRDQWdJLUVVaDQyc1RVSDdac1N2ZndnWF9hSFoyTVpqMmxBaHp6a19LYmJScnBRTW4ySVcxSmw0NExLVWsxeVNhMGU3NnBjbUx2eC1kYXN6cGVyUDFJS2R1aDB3YUI1ODY0MjVKRk9lanZRLVRrcUlxM3dJSmJNN2dRU1hjYnVHS0drT3BLc3BtdnEtelFwYUxHMjk2UF9PZ3h1SzJ5TC1Eb0hYMHMxRVFvb3k4SlVIMkhPZW4?oc=5",
-          "summary": "B. Riley lowers Lumentum Holdings price target to $659, keeps neutral rating scanx.trade",
-          "date": "2026-12-18T23:17:09.000Z",
           "source": "scanx.trade",
           "sources": [
             "scanx.trade"
@@ -5211,7 +5395,7 @@
           "title": "Coherent Corp. (COHR) stock price, news, quote and history",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VTDRxRHgtRGNyYlRScWs2SnE1OTl3SzZaU0dsb1o2SzFPa0l6Z1NEMzZsTkRTTHdNS2ZqOFZ0RGhoVUh6ZTNvQWl6dzlMVjRRY2c?oc=5",
           "summary": "Coherent Corp. (COHR) stock price, news, quote and history Yahoo Finance Singapore",
-          "date": "2026-12-19T11:34:52.000Z",
+          "date": "2026-12-19T01:15:44.000Z",
           "source": "Yahoo Finance Singapore",
           "sources": [
             "Yahoo Finance Singapore"
@@ -5221,7 +5405,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "AI Datacenter Demand Powers Coherent's Record Revenue Growth",
@@ -5237,7 +5421,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
+          "ageDays": 2
         },
         {
           "title": "Delta Air, JPMorgan, Chubb and a Tech Stock on CNBC’s ‘Final Trades’",
@@ -5253,7 +5437,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
+          "ageDays": 2
         }
       ],
       "grp": "semi",
@@ -5296,38 +5480,6 @@
       "label": "Elastic",
       "stories": [
         {
-          "title": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYMDNzaEJXWTBRY3R4ckNvNk9NY0JBTGxHOTNNdlFKTG5DUXhIR3hZU2JEbjFjWlhiSFhzSUxWU3Y1dDltc0JqbTRwOGd2SGh2R1Y1WDdhM0tvajdkSWpudVl5cnc4eUJvNGfSAWpBVV95cUxQWDAzc2hCV1kwUWN0eHJDbzZPTWNCQUxsRzkzTXZRSkxuQ1F4SEd4WVNiRG4xY1pYYkhYc0lMVlN2NXQ5bXNCam00cDhndkhodkdWNVg3YTNLb2o3ZElqbnVZeXJ3OHlCbzRn?oc=5",
-          "summary": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows Cyber Press",
-          "date": "2026-12-19T07:41:10.000Z",
-          "source": "Cyber Press",
-          "sources": [
-            "Cyber Press"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 1
-        },
-        {
-          "title": "MDB: mongodb driver on npm, downloads a day: chart and data",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5OU9XT2k1RGJ1R21OQU1yNGVuZnFKM0hHanVpQldKbWQ0WnV0ZHZRTXRNQmQ5bHVuTjFtQ1k0ZnpFWklrM2s1YjNJeDBYUVBGdWkwVk0wbUl2T21DT01VX3FkQThGYTAtNU9XOTdkWQ?oc=5",
-          "summary": "MDB: mongodb driver on npm, downloads a day: chart and data Quantisnow",
-          "date": "2026-12-18T17:32:00.000Z",
-          "source": "Quantisnow",
-          "sources": [
-            "Quantisnow"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 1
-        },
-        {
           "title": "SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Despite a Record Quarter",
           "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPbUpOVUl3Zk5pRGdUZDFHZWM3M2tXV1dIaXluVjNJckdUNkRsWS1hVHduM0MxRDZTNmE1RVd4cF9QOVkydnluc1VQdThmMUp6Ym9USnMtYkRnWS1JRzVENWZoa3hiaDUtVk5fclNhbV9YbzFoeXQ2Tjg3UGViMWRFa1FXelF5MGRrZFBTTW54ajNma29CU3JuR2ZCQTZUQlhqMElyRldTVmFvYVhRaHJiMXJfbWhWR0pHY3B4REUzS0xqNFZidkVsaDhVZG1tRDQ5YWJZMnRHeHpHb3g2dTVoVWllQ1p2V3hZNE1vdF9UdDVKUE4yMnNGRWt6MnNxeGVGd0c3aVphQWdkY1ZkOVZVaWMwM3UwLXEzeUk0N25FZDIyNnlIRFgwMXdsSGRmYzg3YncwcFhrOUUzXzhGV2pjaWhxY0tZTmV0UGdIMjhFVDRscGN5TWtTZV94Z3JfSHM?oc=5",
           "summary": "SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Despite a Record Quarter The Globe and Mail",
@@ -5341,7 +5493,39 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
+          "ageDays": 2
+        },
+        {
+          "title": "Palo Alto, CrowdStrike, Rubrik rank as Wedbush's top security picks for 2027",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDZ0RjlvTVFkTDFhcE5wQ3hCMndmcUVFc1RyR0RvR1FmQnlRQjliVlpCMUt3YmZWWi1VR3hBcHdzeGhkaV8tZmdzU0dHYnBOUzl6elRlOEZqeC1xVnlLLTRpYVo4a1lUTThMUkgyaEQ5RE9aRnVBNzN6WmRKdlBNSVRqUXNXM1NfTGtJNWhYcmdRV043alZPNnVDU2JYUGY1dGtjbkNTMkhHUnpqSjVjbg?oc=5",
+          "summary": "Palo Alto, CrowdStrike, Rubrik rank as Wedbush's top security picks for 2027 Seeking Alpha",
+          "date": "2026-12-18T14:15:21.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2
+        },
+        {
+          "title": "Datadog Is Still Down 31% From Its High: Why Mizuho Sees 37% Upside",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVl3Ni1vTlM4OXFsejU5UXZ3Vjh5ZFJheFBsS24teDdTS0JsR2Zpd2xqOXBaVUdFSEhjSVRKZFRPYkpleldHLTFNS3E5OEFDZzRSU2FxRGY1c3RJQkl2NlBRTXM2Wm13c1c1X2tyWlNGMHlhMXBESUxmckNkY2FMbjh3QkJxMEMzXzBnRWp3MVNRbjlF?oc=5",
+          "summary": "Datadog Is Still Down 31% From Its High: Why Mizuho Sees 37% Upside TIKR.com",
+          "date": "2026-12-18T13:02:59.000Z",
+          "source": "TIKR.com",
+          "sources": [
+            "TIKR.com"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2
         }
       ],
       "grp": "bigtech",
@@ -5384,10 +5568,10 @@
       "label": "Futu",
       "stories": [
         {
-          "title": "FUTU Dec 2026 120.000 put (FUTU261218P00120000) Stock Price, News, Quote & History",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54Zlc2dEFxUnplRDRxeUlCZWEwM3FKTG0yR3JTc1ozOEVTM0RZemkydWw1NjdRdkhtQmhnakQzRGlqZTNKWGxhY2JaRG45WHdrX1ZZMG95R09sdWpEbVUyWU5QRloxQQ?oc=5",
-          "summary": "FUTU Dec 2026 120.000 put (FUTU261218P00120000) Stock Price, News, Quote & History Yahoo! Finance Canada",
-          "date": "2026-12-19T14:16:22.000Z",
+          "title": "FUTU Dec 2026 108.000 call (FUTU261231C00108000) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42U3dPSkQyWThiTjNtUnUyQUFnZ2JHQXFhVl92cm1XRC1lX3N3YVl5VE9YeFp1aTNjZklDVGhoS1lHN3ZhVmNidy05Tl9xLW1IbUhYRXNKV1BIUUdzTDlzcmFnd1pYdw?oc=5",
+          "summary": "FUTU Dec 2026 108.000 call (FUTU261231C00108000) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-19T17:35:14.000Z",
           "source": "Yahoo! Finance Canada",
           "sources": [
             "Yahoo! Finance Canada"
@@ -5397,13 +5581,13 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
-          "title": "FUTU Dec 2026 120.000 call (FUTU261231C00120000) Interactive Stock Chart - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRYW40ZnB6Q3RVQUpkRkN1U1kxcFUwSWw1QkZaQWlDdURoSVlpMzVKbGpCTFExLXNEMXl1cnp5US1hc0treUpGcThwZzRSS2JPWkFsaTUyd0VzYXRyNW1tcTgtMDh0bjFZZ3hubUJn?oc=5",
-          "summary": "FUTU Dec 2026 120.000 call (FUTU261231C00120000) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
-          "date": "2026-12-18T01:40:01.000Z",
+          "title": "UP Fintech Holding Limited (TIGR) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLVNTckFBMVNpY0ZORFdiZm1HTU5zbUdkWUg3RHpha1FJX1o3OHpGcmRabnpuRmZRY0lXZ050aXpEZkxVZFUxTS1YQmx2WUItcXc?oc=5",
+          "summary": "UP Fintech Holding Limited (TIGR) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-18T23:11:27.000Z",
           "source": "Yahoo! Finance Canada",
           "sources": [
             "Yahoo! Finance Canada"
@@ -5416,13 +5600,13 @@
           "ageDays": 2
         },
         {
-          "title": "0P0001RW2K interactive stock chart | Legal & General ICAV - L&G Futu stock",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFb3pITnF3M1VIUU9BQzRjaW5nOFR6QTloYXRYZzZ6RmkxX0Z2Z0x5eTRpZ3FJVTYwbndGVWZON1pZUGkyTWtuWU5WMTFnalpzeDVOdl9PZkc?oc=5",
-          "summary": "0P0001RW2K interactive stock chart | Legal & General ICAV - L&G Futu stock Yahoo Finance Australia",
-          "date": "2026-12-17T21:00:00.000Z",
-          "source": "Yahoo Finance Australia",
+          "title": "FUTU Dec 2026 83.000 put (FUTU261231P00083000) Stock Historical Prices & Data - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02YU9CLTRQdHBZQ1JoNlBLcUJvTE9fLXktZEZJOHBfcnlyeVpxeFFXd0psanlEZkhaSzk0b3NDWmoyNlVDVmd5ODJxVVBQWTFPUER5dG9ieTVTUmRGbXlTNWJlRFRkR205MVlqVUJzRGM?oc=5",
+          "summary": "FUTU Dec 2026 83.000 put (FUTU261231P00083000) Stock Historical Prices & Data - Yahoo Finance Yahoo! Finance Canada",
+          "date": "2026-12-18T15:06:06.000Z",
+          "source": "Yahoo! Finance Canada",
           "sources": [
-            "Yahoo Finance Australia"
+            "Yahoo! Finance Canada"
           ],
           "category": "markets",
           "keywords": [],
@@ -5470,7 +5654,56 @@
     {
       "sym": "GAP",
       "label": "Gap",
-      "stories": [],
+      "stories": [
+        {
+          "title": "3 Utility Stocks for Germany’s Power Gap Including Uniper Stock",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUxaWUJUZmFObHV6VE1iT0xENW5rYXFkSkRmUTl1TFBYNFNfSDE4NlYxV2R0LTRMWWVLN2ZkVU03M1JUU29ERmJpYnROSGFRR28zNHp1RDF5VmhBVDg0ME5TZXpQTzAwdUh1R2U5eFN6Z3B3Mjg1ajVJZDNXUGprWjVsSDdCWHMxODR4VFFkME0?oc=5",
+          "summary": "3 Utility Stocks for Germany’s Power Gap Including Uniper Stock Yahoo Finance",
+          "date": "2026-12-20T02:08:00.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 0
+        },
+        {
+          "title": "GAP Dec 2026 25.000 call (GAP261224C00025000) Stock Price, News, Quote & History",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RWUN1TjdHREh5Y3VyYXJZa3o2Q3hPeEtGV1ctYmpFYWlpYkxxOHFER2Y3WDdxRjlLckNhcGV6cDdwWEhPdzM5TXZuT01IWWUxVE1RQUtpMk9XUmo2OExGWFFibkM?oc=5",
+          "summary": "GAP Dec 2026 25.000 call (GAP261224C00025000) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "date": "2026-12-19T09:21:48.000Z",
+          "source": "Yahoo! Finance Canada",
+          "sources": [
+            "Yahoo! Finance Canada"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "Cybersecurity Bucked Market Weakness; Here's How We Handled It",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0VQNG43cU00a1NwdnptV2dtZzRrLUx3Vmd2QzgwUlRfS2hKSGhHS29XbnNnQnhoLUxicXRfTmppWEtRRFVKUl9ET3BfTDR2MEFqaVR1ZFZIaXdBLTUtRGQ2czU5SlNWSzJvYTJVMDFxSHZ4Nk1BWEZfaWRwVllGQm9ocTExU3YxUjdWbTNPREJVcEx5S3NSaGw5cmJxcmNxajN0Q1lnZ2xMLWRmakozTTMwcHpLVnRjWF85RGJrbDRwdw?oc=5",
+          "summary": "Cybersecurity Bucked Market Weakness; Here's How We Handled It Investor's Business Daily",
+          "date": "2026-12-18T21:58:00.000Z",
+          "source": "Investor's Business Daily",
+          "sources": [
+            "Investor's Business Daily"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 2
+        }
+      ],
       "grp": "consumer",
       "price": 20.1,
       "prev": 19.76,
@@ -5524,7 +5757,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "Nikkei 225 Stocks to Watch in 2027: SoftBank, Kioxia and MUFG Lead the List as Japan Faces a Bear Market",
@@ -5540,7 +5773,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "SoftBank Paid $680M for DoorDash Stock; It’d Be $10.7B Now",
@@ -5556,7 +5789,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 1
+          "ageDays": 2
         }
       ],
       "grp": "semi",
@@ -5599,26 +5832,10 @@
       "label": "SpaceX",
       "stories": [
         {
-          "title": "軍事監督主席敏感時機賣光SpaceX持股！持有期間公司拿16億美元太空軍訂單",
-          "link": "https://news.cnyes.com/news/id/6698999",
-          "summary": "共和黨眾議員William Timmons 11月17日全數賣出SpaceX持股，金額介於50,001至100,000美元。 他6月15日買入、11月17日賣出；申報符合STOCK Act 45天期限，賣股原因不明。 賣股前後SpaceX涉烏克蘭星鏈紀錄、聯邦合約與軍方合作受關注，外界質疑利益衝突。",
-          "date": "2026-12-19T00:20:03.000Z",
-          "source": "鉅亨網 國際股市",
-          "sourceId": "cnyes-wd",
-          "sources": [
-            "鉅亨網 國際股市",
-            "鉅亨網 頭條"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 12,
-          "impact": null
-        },
-        {
-          "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
-          "link": "https://www.nasdaq.com/articles/elon-musk-predicts-spacex-could-have-1-trillion-annual-recurring-revenue-2027-heres-what",
-          "summary": "Key PointsSpaceX's revenue growth would need to accelerate to meet this goal.",
-          "date": "2026-12-19T21:35:02.000Z",
+          "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+          "link": "https://www.nasdaq.com/articles/spacex-tried-buy-tesla-and-failed-jeff-bezos-has-better-idea-amazon-and-blue-origin",
+          "summary": "Key PointsSpaceX's attempted merger with Tesla has fallen apart.",
+          "date": "2026-12-20T10:25:01.000Z",
           "source": "Nasdaq",
           "sourceId": "nasdaq",
           "sources": [
@@ -5626,26 +5843,41 @@
           ],
           "category": "earnings",
           "keywords": [
-            "investor"
+            "amazon"
           ],
-          "score": 9,
+          "score": 12,
           "impact": null
         },
         {
-          "title": "Space Exploration Technologies Corp. (SPCX) Financials - The Wall Street Journal",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1na3VZc2w4OHF5QjhhOFZoRDJYa1ZJWm1JRUZaWXJXdHdLVFhNY2IwM1BXN3J0Q0pSODdQSndsNjN4RmNCQkpHbWkyaHZocGF0ZHNDOHNxNkkzM2xtdmN1UzhjNUU5R1pnd0N5bmlLbXVwaGlFSURr?oc=5",
+          "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+          "link": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
           "summary": "",
-          "date": "2026-12-19T00:59:00.000Z",
-          "source": "WSJ",
-          "sourceId": "gn-wsj",
+          "date": "2026-12-20T03:14:31.000Z",
+          "source": "Investing.com",
+          "sourceId": "investing",
           "sources": [
-            "WSJ"
+            "Investing.com"
           ],
           "category": "markets",
           "keywords": [
-            "wall street"
+            "stocks"
           ],
-          "score": 9,
+          "score": 8,
+          "impact": null
+        },
+        {
+          "title": "SpaceX Aims Again For Double Catch On Starship Rocket Launch",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTktuN1BSZkxGc2VCT18zVlJZQnI0UGZObWhtb2JxUmFjMm81Y2FTTUIwQlFQM2R0R3NBWGFXN0tNbDd5QUFUM3hacFV5QlFRWnlPU3I0bkhOdndfR3E4eE4zdkhidW9BenRab1ZCV2xrRWlENFB6NXVyRDRxTDl5dlVwcEFJSFRnMGVmLWw1YzlJQ3FhazRKdExzWm5sSEk?oc=5",
+          "summary": "",
+          "date": "2026-12-20T01:55:00.000Z",
+          "source": "Barron's",
+          "sourceId": "gn-barrons",
+          "sources": [
+            "Barron's"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 7,
           "impact": null
         }
       ],
@@ -5689,6 +5921,38 @@
       "label": "S&P 500 ETF",
       "stories": [
         {
+          "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjU5YlowdTkwc3ZoV3BqUEhnbU10N0FCSUNRcExLSWFtQVpaamw2d3lIbDZHQ3dJbVFCdDZsbkZSNUVySnBlUUFTTV9yZWRIdzZXSk1ENTB6N2Rqa2ZCWXZsN2lYcVhLbVZtZFBVOEdMczlNQkcwXzM1Sjh2MHIyNXYyci1lbVVfc0w0MmpSQ0RCRDFhaC1PTA?oc=5",
+          "summary": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look Yahoo Finance",
+          "date": "2026-12-19T16:20:02.000Z",
+          "source": "Yahoo Finance",
+          "sources": [
+            "Yahoo Finance"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
+          "title": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027 (SPY)",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHEwY2RrNGdPcUE4ZU1UOEZjVzJmNTIwWDRCSHRsaHRGUWpCbldmWWRKek53Y2d0MFNMVmVqZmpXeVR3VWRBM2QxSllHcENvN1FRV3ptZ0VfcWstRFJ3dHNOSTEwRzA0ODdBSFllQUFGTWdUd0wyaTNZOHhNUzNPMldhU1Y5MkRFZG1fRWVoZUxieGIwOU9HOWxvd0w4SEk2UU9aT0lHcWJjWmFiV0U3MDVCeUlNYmJ0WHJ6OTdB?oc=5",
+          "summary": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027 (SPY) Seeking Alpha",
+          "date": "2026-12-19T15:54:46.000Z",
+          "source": "Seeking Alpha",
+          "sources": [
+            "Seeking Alpha"
+          ],
+          "category": "markets",
+          "keywords": [],
+          "score": 0,
+          "impact": "low",
+          "recent": true,
+          "ageDays": 1
+        },
+        {
           "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZzFUcXpDOVIwYk5vQkp1X05FTm1OaVRtU2ZxOTNTMWVhVzJzZXNyN0E4N0dDMFhGcGNHYlQtUEYzNjVQZXpzTG5kTDhuYWhkcU1fMGNBYW5QYlpjR1ZMVkM0d0RQOTlPbkRWMlhsZnRoOTRRZTR1cGpNa2dIMGRxaE9HRlJoUVlKWXFmeEFKelowbU8tTXkzRGdXMUl5VFBFaFdRTDQ3WDdhU2I4U0RxZm1qWVNqcTRJRjJUZ3BRb0ZZWTE5a1JsNFhGcFBGSVhyN0ViaEdveHM0WGREczZfMVpCVHlhOUU2?oc=5",
           "summary": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now. The Globe and Mail",
@@ -5702,39 +5966,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
-        },
-        {
-          "title": "2027 S&P 500 Outlook: The Y2K Sequel, 27 Years In The Making (NYSEARCA:SPY)",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUUxQ09zUVEzbWl0RlVDSDAtVms0Q1IzMzlCNjF3ZHB2bDF1VUFBNE9UZTdKei1CNmtlWkFSdHZEbEp6aURzR2xGQk9palg0NndzMXZXMVJEYzE5bkgtYnd2TDVrcEEtaVVyU1dHNGg0TkxvdFNtQjdxcmxPV3J2d09acjYwUVNoVXBKQW4zT0lMdWlOT0hQdWV5NF8yYXhzY2JiSnN3?oc=5",
-          "summary": "2027 S&P 500 Outlook: The Y2K Sequel, 27 Years In The Making (NYSEARCA:SPY) Seeking Alpha",
-          "date": "2026-12-19T14:15:04.000Z",
-          "source": "Seeking Alpha",
-          "sources": [
-            "Seeking Alpha"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 0
-        },
-        {
-          "title": "2027 Outlook: American Pie In The Face, S&P 500 Is Headed Toward 5,000",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkt4SDJDb1dGb0NtU0Q4dXlSRDl3ZDg0cnZ0X0owZzFfN1JPOGZJT1dTaWlpUHhMNGZ3cEhZZDZ1SDJlVERabG03Y0xFano0bldCY1NTd3J0eURVVXJMSjg1dHN5cDdnYnI3X0p4Wi02OWRFZXpkQV9URk9fUFVkcXJFSWwyeGpvcUd2VVM1aFJfeFVnblpSVXlCMkgxcHRn?oc=5",
-          "summary": "2027 Outlook: American Pie In The Face, S&P 500 Is Headed Toward 5,000 Seeking Alpha",
-          "date": "2026-12-19T13:45:00.000Z",
-          "source": "Seeking Alpha",
-          "sources": [
-            "Seeking Alpha"
-          ],
-          "category": "markets",
-          "keywords": [],
-          "score": 0,
-          "impact": "low",
-          "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         }
       ],
       "grp": "index",
@@ -5790,7 +6022,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "If you own a Nasdaq-100 fund, you'll gain exposure to Anthropic (ANT) on Monday whether you choose it or n",
@@ -5806,7 +6038,7 @@
           "score": 0,
           "impact": "low",
           "recent": true,
-          "ageDays": 0
+          "ageDays": 1
         },
         {
           "title": "State Street SPDR Portfolio Nasdaq 100 ETF (QNDX-Q) Profile",
@@ -6019,13 +6251,13 @@
   ],
   "meta": {
     "feeds": 32,
-    "scanned": 1372,
-    "inWindow": 767,
-    "clusters": 596,
-    "relevant": 176,
-    "published": 11,
+    "scanned": 1478,
+    "inWindow": 652,
+    "clusters": 487,
+    "relevant": 134,
+    "published": 21,
     "llm": "openai/gpt-oss-120b",
-    "mode": "full",
+    "mode": "light",
     "llmError": null,
     "marketOk": 48
   }

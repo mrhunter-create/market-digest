@@ -410,14 +410,28 @@ Phải có đúng một mục cho mỗi id từ 0 đến ${movers.length - 1}. K
 /** Trả về Map(id -> {why, spread}); lỗi thì Map rỗng. */
 export async function analyseMovers(movers, session) {
   const out = new Map();
-  if (!KEY || !movers.length) return { out, errors: [], model: null };
-  await sleep(Number(process.env.LLM_GAP_MS ?? 15000));
-  const r = await callWithFallback("điểm nóng", MOVERS_SYSTEM, moversPrompt(movers, session), 3000);
-  for (const x of (r.out?.m || [])) {
-    const i = Number(x.id);
-    if (Number.isInteger(i) && i >= 0 && i < movers.length) out.set(i, { why: str(x.why), spread: str(x.spread) });
+  const errors = [];
+  let model = null;
+  if (!KEY || !movers.length) return { out, errors, model };
+  // Trước đây gửi CẢ 40 mã trong một lượt với trần đầu ra 3.000 token: mô hình trả được
+  // khoảng 8 mục thì hết chỗ, nên nhóm Giảm sâu / Ngoài giờ / Dao động trống trơn mà
+  // log không báo lỗi gì. Chia lô như các lượt khác; lô nào hỏng thì chỉ mất lô đó.
+  const BATCH = Number(process.env.LLM_MOVERS_BATCH || 8);
+  const total = Math.ceil(movers.length / BATCH);
+  for (let i = 0; i < movers.length; i += BATCH) {
+    const chunk = movers.slice(i, i + BATCH);
+    await sleep(Number(process.env.LLM_GAP_MS ?? 15000));
+    const r = await callWithFallback(`điểm nóng ${i / BATCH + 1}/${total}`, MOVERS_SYSTEM,
+      moversPrompt(chunk, session), 2000);
+    errors.push(...r.errors);
+    model = model || r.model;
+    for (const x of (r.out?.m || [])) {
+      const k = Number(x.id);                       // id cục bộ trong lô -> chỉ số toàn cục
+      if (Number.isInteger(k) && k >= 0 && k < chunk.length)
+        out.set(i + k, { why: str(x.why), spread: str(x.spread) });
+    }
   }
-  return { out, errors: r.errors, model: r.model };
+  return { out, errors, model };
 }
 
 /* ---------------- Hạ tầng gọi ---------------- */
@@ -471,7 +485,7 @@ async function callModel(model, system, user, maxTokens, jsonMode = true) {
       const body = await r.text();
       // Groq đôi khi từ chối chính đầu ra của model ở chế độ json_object. Bỏ chế độ đó và
       // tự bóc JSON thường vẫn lấy được kết quả, thay vì tụt xuống model yếu hơn.
-      if (r.status === 400 && jsonMode && /validate JSON/i.test(body)) {
+      if (r.status === 400 && jsonMode && /(validate|generate) JSON/i.test(body)) {
         console.warn("    400 JSON — thử lại không dùng chế độ json_object");
         return callModel(model, system, user, budget, false);
       }

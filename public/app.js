@@ -328,7 +328,45 @@ function today(d) {
   if (!fut.length && !d.ahead) return "";
   return `<section class="today"><h2 class="sec">Hôm nay sẽ thế nào<span class="n">hợp đồng tương lai đang giao dịch</span></h2>
     ${fut.length ? `<div class="fut">${tape(fut)}</div>` : ""}
-    ${d.ahead ? `<p class="ahead">${esc(d.ahead)}</p>` : ""}</section>`;
+    ${d.ahead ? `<p class="ahead">${esc(d.ahead)}</p>` : ""}
+    ${calls(d)}</section>`;
+}
+
+/* ── dự đoán và thành tích ──
+   Một dự đoán không ai chấm điểm thì là giải trí, không phải công cụ. Mỗi phiên ghi lại
+   3-5 dự đoán có thể kiểm chứng, phiên sau đối chiếu với kết quả thật và công khai tỷ lệ. */
+const PCT = v => `${v >= 0 ? "+" : ""}${Number(v).toFixed(2)}%`;
+const RES = { "đúng": "ok", "sai": "no", "đi ngang": "flat" };
+
+function calls(d) {
+  const p = d.predictions;
+  if (!p) return "";
+  const list = (p.calls || []).map(c =>
+    `<li><span class="c-on">${esc(c.on)}</span>
+      <span class="c-dir ${c.dir}">${c.dir === "up" ? "tăng" : "giảm"}</span>
+      <span class="c-conf">tin ${esc(c.conf)}</span>
+      <span class="g">${esc(c.why)}</span></li>`).join("");
+
+  const js = p.justScored;
+  const scored = js ? `<div class="c-block"><div class="c-h">Chấm lại dự đoán phiên ${esc(js.target)}
+      <b>${js.hits}/${js.counted} đúng</b></div>
+    <ul class="c-list">${js.results.map(r =>
+      `<li><span class="c-on">${esc(r.on)}</span>
+        <span class="c-dir ${r.dir}">${r.dir === "up" ? "tăng" : "giảm"}</span>
+        <span class="c-act">${r.actualPct != null ? PCT(r.actualPct) : "—"}</span>
+        <span class="c-res ${RES[r.result] || ""}">${esc(r.result)}</span></li>`).join("")}</ul></div>` : "";
+
+  const b = p.board;
+  const board = b ? `<div class="c-board">Thành tích: <b>${b.rate}%</b> đúng trên ${b.total} dự đoán qua ${b.sessions} phiên${
+    b.recent?.n && b.recent.n < b.total ? ` · 10 phiên gần nhất <b>${b.recent.rate}%</b>` : ""}${
+    Object.entries(b.byConf || {}).length ? ` · theo độ tự tin: ${
+      Object.entries(b.byConf).map(([k, v]) => `${k} ${v.rate}% (${v.n})`).join(", ")}` : ""}</div>` : "";
+
+  if (!list && !scored && !board) return "";
+  return `<div class="calls">
+    ${list ? `<div class="c-block"><div class="c-h">Dự đoán cho phiên ${esc(p.target || "tới")}
+      <span class="g">sẽ được chấm đúng/sai ở bản tin sau</span></div><ul class="c-list">${list}</ul></div>` : ""}
+    ${scored}${board}</div>`;
 }
 
 /* ── mổ xẻ tin nóng ── */

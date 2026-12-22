@@ -451,3 +451,22 @@ details.deep .dg div.w b{color:var(--calm)} details.deep .dg div.l b{color:var(-
 .warn-l{margin:4px 0 7px;padding-left:18px}
 .warn-l li{margin:2px 0}
 .warn-l b{font-variant-numeric:tabular-nums}
+
+/* Dự đoán và thành tích chấm lại */
+.calls{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.c-block{margin-bottom:11px}
+.c-h{font-size:12px;font-weight:650;letter-spacing:.02em;margin-bottom:6px}
+.c-h b{color:var(--ink)}
+.c-h .g{font-weight:400}
+.c-list{list-style:none;margin:0;padding:0;font-size:12.5px}
+.c-list li{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:3.5px 0;border-bottom:1px dotted var(--line)}
+.c-list li:last-child{border-bottom:0}
+.c-on{font-weight:600;min-width:84px}
+.c-dir{font-size:11px;padding:1px 6px;border-radius:4px;font-weight:600}
+.c-dir.up{color:var(--up);background:color-mix(in srgb,var(--up) 13%,transparent)}
+.c-dir.down{color:var(--down);background:color-mix(in srgb,var(--down) 13%,transparent)}
+.c-conf,.c-act{font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.c-res{font-size:11px;font-weight:650;margin-left:auto}
+.c-res.ok{color:var(--up)} .c-res.no{color:var(--down)} .c-res.flat{color:var(--ink-3)}
+.c-board{font-size:12px;color:var(--ink-2);padding-top:8px;border-top:1px dotted var(--line)}
+.c-board b{color:var(--ink);font-variant-numeric:tabular-nums}

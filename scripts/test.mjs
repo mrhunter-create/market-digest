@@ -314,3 +314,100 @@ test("dải cảnh báo nêu đủ từng vấn đề", () => {
   assert.match(line, /danh mục/);
   assert.match(line, /giá/);
 });
+
+/* ─────────── 10. Sổ dự đoán ─────────── */
+
+import { nextTradingDay, targetSession, scoreCall, scoreLedger, recordCalls, pruneLedger, scoreboard }
+  from "./predictions.mjs";
+
+const MK = [
+  { label: "S&P 500", changePct: 0.66 },
+  { label: "VIX", changePct: -2.24 },
+  { label: "Bitcoin", changePct: -3.68 },
+  { label: "Vàng", changePct: 0 },
+];
+const WT = [{ sym: "NVDA", changePct: 0.16 }];
+
+test("phiên kế tiếp bỏ qua cuối tuần", () => {
+  assert.equal(nextTradingDay("2026-12-18"), "2026-12-21", "thứ Sáu -> thứ Hai");
+  assert.equal(nextTradingDay("2026-12-21"), "2026-12-22");
+});
+
+test("bản trước phiên nhắm chính phiên hôm nay, bản tổng kết nhắm phiên sau", () => {
+  assert.equal(targetSession("2026-12-22", "trước giờ mở cửa"), "2026-12-22");
+  assert.equal(targetSession("2026-12-21", "sau giờ đóng cửa"), "2026-12-22");
+});
+
+test("chấm đúng hướng theo nhãn công cụ và theo mã danh mục", () => {
+  assert.equal(scoreCall({ on: "S&P 500", dir: "up" }, MK, WT).result, "đúng");
+  assert.equal(scoreCall({ on: "Bitcoin", dir: "up" }, MK, WT).result, "sai");
+  assert.equal(scoreCall({ on: "NVDA", dir: "up" }, MK, WT).result, "đúng", "phải tra được cả mã danh mục");
+});
+
+test("phiên gần như đứng im tính là đi ngang, không tính sai", () => {
+  const r = scoreCall({ on: "Vàng", dir: "up" }, MK, WT);
+  assert.equal(r.result, "đi ngang", "đoán hướng của phiên không nhúc nhích là may rủi, chấm vào chỉ làm nhiễu");
+});
+
+test("công cụ không tra được thì không bị tính sai oan", () => {
+  assert.equal(scoreCall({ on: "Không Tồn Tại", dir: "up" }, MK, WT).result, "không tra được");
+});
+
+test("bản trước phiên KHÔNG được chấm — phiên chưa đóng cửa", () => {
+  const L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18",
+    phase: "sau giờ đóng cửa", calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  const r = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "trước giờ mở cửa" });
+  assert.equal(r.justScored, null, "chấm trước khi phiên đóng cửa là chấm vào số liệu chưa phải kết quả");
+});
+
+test("bản sau đóng cửa chấm MỌI sổ chờ nhắm phiên đó", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18",
+    phase: "sau giờ đóng cửa", calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  L = recordCalls(L, { madeAt: "b", mode: "light", sessionDate: "2026-12-21",
+    phase: "trước giờ mở cửa", calls: [{ on: "VIX", dir: "down", conf: "vừa" }] });
+  const r = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" });
+  assert.equal(r.ledger.filter(e => e.scored).length, 2, "cả bản tổng kết hôm trước lẫn bản trước phiên đều nhắm phiên này");
+});
+
+test("chạy lại cùng chế độ trong một phiên thì thay, không nhân đôi", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-21", phase: "sau giờ đóng cửa",
+    calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  L = recordCalls(L, { madeAt: "b", mode: "full", sessionDate: "2026-12-21", phase: "sau giờ đóng cửa",
+    calls: [{ on: "VIX", dir: "down", conf: "cao" }] });
+  assert.equal(L.length, 1);
+  assert.equal(L[0].madeAt, "b");
+});
+
+test("sổ đã chấm thì không bị chấm đè lần nữa", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18",
+    phase: "sau giờ đóng cửa", calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  L = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" }).ledger;
+  const first = L[0].scored.at;
+  L = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" }).ledger;
+  assert.equal(L[0].scored.at, first);
+});
+
+test("sổ chưa chấm được quá hạn thì bỏ, sổ đã chấm thì giữ", () => {
+  const old = [{ madeAt: "x", mode: "full", sessionDate: "2026-11-01", target: "2026-11-02", calls: [], scored: null },
+               { madeAt: "y", mode: "full", sessionDate: "2026-11-01", target: "2026-11-02", calls: [], scored: { hits: 1, counted: 1 } }];
+  const kept = pruneLedger(old, "2026-12-22");
+  assert.equal(kept.length, 1);
+  assert.ok(kept[0].scored, "sổ đã chấm phải được giữ để tính thành tích");
+});
+
+test("bảng thành tích tách theo độ tự tin", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18", phase: "sau giờ đóng cửa",
+    calls: [{ on: "S&P 500", dir: "up", conf: "cao" }, { on: "VIX", dir: "down", conf: "cao" },
+            { on: "Bitcoin", dir: "up", conf: "thấp" }, { on: "Vàng", dir: "up", conf: "vừa" }] });
+  L = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" }).ledger;
+  const b = scoreboard(L);
+  assert.equal(b.total, 3, "mục đi ngang không được tính vào tổng");
+  assert.equal(b.rate, 67);
+  assert.equal(b.byConf["cao"].rate, 100);
+  assert.equal(b.byConf["thấp"].rate, 0);
+});
+
+test("chưa có gì được chấm thì không có bảng thành tích (không bịa số)", () => {
+  assert.equal(scoreboard([]), null);
+  assert.equal(scoreboard([{ scored: null, calls: [] }]), null);
+});

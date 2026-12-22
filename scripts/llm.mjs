@@ -414,7 +414,7 @@ function moversPrompt(movers, session) {
 
   return `TRẠNG THÁI: ${session || "không rõ"}
 
-CÁC MÃ BIẾN ĐỘNG MẠNH NHẤT TRONG S&P 500:
+CÁC MÃ BIẾN ĐỘNG MẠNH NHẤT TOÀN THỊ TRƯỜNG MỸ (NASDAQ, NYSE, AMEX):
 ${block}
 
 Với MỖI mã, trả về DUY NHẤT một object JSON:

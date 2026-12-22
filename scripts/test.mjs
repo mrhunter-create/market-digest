@@ -127,8 +127,11 @@ test("phân tích điểm nóng phải chia lô, không gửi cả danh sách m�
   const src = await import("node:fs").then(m => m.promises.readFile("scripts/llm.mjs", "utf8"));
   const fn = src.slice(src.indexOf("export async function analyseMovers"),
                        src.indexOf("/* ---------------- Hạ tầng gọi"));
-  assert.ok(/LLM_MOVERS_BATCH|BATCH/.test(fn),
-    "gửi 40 mã một lượt thì mô hình cắt cụt ở ~8 mục (đã xảy ra: 8/40)");
+  // Phải thật sự CẮT danh sách thành từng lô rồi lặp, chứ không chỉ có chữ "BATCH"
+  // ở đâu đó — bản kiểm lỏng trước đây không bắt được khi tôi thử gỡ chia lô.
+  assert.match(fn, /movers\.slice\(/, "phải cắt danh sách thành lô bằng .slice()");
+  assert.match(fn, /\+=\s*BATCH/, "phải lặp theo bước BATCH");
+  assert.match(fn, /i\s*\+\s*k|\bi \+ Number/, "phải quy đổi id cục bộ trong lô về chỉ số toàn cục");
 });
 
 test("id cục bộ trong lô quy đổi đúng về chỉ số toàn cục", () => {
@@ -186,4 +189,52 @@ test("cleanGoogleTitle cắt đuôi tên báo", () => {
 
 test("stripTags bỏ thẻ HTML", () => {
   assert.equal(stripTags("<p>xin <b>chào</b></p>").trim(), "xin chào");
+});
+
+/* ─────────── 8. Hành vi thật của việc chia lô ─────────── */
+// Test tĩnh ở trên không bắt được trường hợp BATCH bị đặt bằng cả độ dài danh sách:
+// mã vẫn "cắt lô" nhưng một lô chứa tất cả. Phải đo bằng hành vi: dựng một server giả,
+// đếm xem analyseMovers gọi bao nhiêu lượt và phủ được bao nhiêu mã.
+
+test("analyseMovers chia 40 mã thành nhiều lượt và phủ đủ 40", async () => {
+  const { createServer } = await import("node:http");
+  let calls = 0;
+  const srv = createServer((req, res) => {
+    let body = "";
+    req.on("data", d => body += d);
+    req.on("end", () => {
+      calls++;
+      // đếm số mục mô hình được hỏi trong lượt này, trả lời đúng từng ấy
+      // prompt đánh số kiểu "[0] SYM ..." chứ không phải "0. "
+      const n = (JSON.parse(body).messages.at(-1).content.match(/^\[\d+\]/gm) || []).length;
+      const m = Array.from({ length: n }, (_, i) => ({ id: i, why: "lý do", spread: "lan toả" }));
+      res.writeHead(200, { "content-type": "application/json" });
+      res.end(JSON.stringify({ model: "giả", choices: [{ message: { content: JSON.stringify({ m }) } }] }));
+    });
+  });
+  await new Promise(r => srv.listen(0, "127.0.0.1", r));
+  const port = srv.address().port;
+
+  const movers = Array.from({ length: 40 }, (_, i) => ({
+    sym: `M${i}`, name: `Công ty ${i}`, sector: "Tech",
+    changePct: 5 + i * 0.1, price: 100, kind: "gainers",
+  }));
+
+  const env = { ...process.env };
+  Object.assign(process.env, {
+    LLM_API_KEY: "test", LLM_BASE_URL: `http://127.0.0.1:${port}/v1`,
+    LLM_GAP_MS: "0", LLM_MOVERS_BATCH: "8",
+  });
+  try {
+    const { analyseMovers } = await import(`./llm.mjs?behaviour=${Date.now()}`);
+    const out = await analyseMovers(movers, "sau giờ đóng cửa");
+    const got = out.out ?? out.movers ?? out;
+    const size = got instanceof Map ? got.size : Object.keys(got || {}).length;
+    assert.ok(calls >= 4, `chỉ gọi ${calls} lượt cho 40 mã — gửi quá nhiều trong một lượt`);
+    assert.equal(size, 40, `chỉ ${size}/40 mã có phân tích (đã xảy ra: 8/40)`);
+  } finally {
+    srv.close();
+    for (const k of ["LLM_API_KEY", "LLM_BASE_URL", "LLM_GAP_MS", "LLM_MOVERS_BATCH"])
+      if (env[k] === undefined) delete process.env[k]; else process.env[k] = env[k];
+  }
 });

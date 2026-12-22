@@ -108,9 +108,27 @@ const ANALYSIS_SYSTEM = `Bạn là nhà phân tích thị trường viết phầ
 Người đọc KHÔNG cần ai phán đoán thị trường. Họ cần chuỗi suy luận tuần tự, có bằng chứng, và biết được điều gì sẽ làm chuỗi đó sai.
 ${RULES}`;
 
-function analysisPrompt(market, stories, calendar, signals, weekend) {
+// Mô hình phải biết bản tin này chạy TRƯỚC hay SAU phiên Mỹ. Trước đây không truyền
+// thông tin này nên cả hai lần chạy trong ngày đều viết cùng một giọng "tổng kết phiên",
+// kể cả bản 20:00 giờ Đài Bắc vốn chạy 2,5 tiếng TRƯỚC khi Mỹ mở cửa.
+function phaseBlock(phase) {
+  if (phase === "trước giờ mở cửa") return `
+THỜI ĐIỂM: Phiên Mỹ CHƯA MỞ CỬA (còn khoảng 2,5 giờ nữa). Đây là bản tin TRƯỚC PHIÊN.
+Nhiệm vụ: tổng hợp những gì đã xảy ra TỪ SAU KHI PHIÊN TRƯỚC ĐÓNG CỬA tới lúc này — tin
+qua đêm, thị trường châu Á và châu Âu, hợp đồng tương lai, giá dầu/vàng/crypto, biến động
+trước giờ mở cửa của từng mã — rồi DỰ ĐOÁN phiên sắp mở sẽ ra sao và vì sao.
+Viết ở thì tương lai cho phần phiên Mỹ. KHÔNG viết như thể phiên đã kết thúc.
+`;
+  if (phase === "sau giờ đóng cửa") return `
+THỜI ĐIỂM: Phiên Mỹ ĐÃ ĐÓNG CỬA. Đây là bản tin TỔNG KẾT PHIÊN.
+Nhiệm vụ: tổng kết trọn phiên vừa rồi, rồi nhìn sang phiên kế tiếp.
+`;
+  return "";
+}
+
+function analysisPrompt(market, stories, calendar, signals, weekend, phase) {
   const heads = stories.slice(0, 16).map((s, i) => `${i + 1}. ${s.title}`).join("\n");
-  return `SỐ LIỆU:
+  return `${phaseBlock(phase)}SỐ LIỆU:
 ${marketBlock(market, weekend)}
 ${signalBlock(signals)}
 ${calendarBlock(calendar)}
@@ -570,7 +588,7 @@ function cleanFeature(f, links) {
  * Trả về { verdict, chains, overlooked, stories, watch, links, feature, llm, llmError }.
  * Mọi lỗi đều được nuốt và ghi vào llmError — bản tin không bao giờ hỏng vì LLM.
  */
-export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false, skipDeep = false }) {
+export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false, skipDeep = false, phase = null }) {
   const bare = { verdict: null, chains: [], overlooked: [], ahead: null, stories, watch, watchGroups: [], links: [], feature: null, llm: null, llmError: null };
   if (!KEY) return bare;
 
@@ -586,7 +604,7 @@ export async function editorialize({ market, stories, calendar = null, signals =
 
   // Tuần tự, có giãn cách — xem ghi chú đầu file.
   const GAP = Number(process.env.LLM_GAP_MS || 15000);
-  const analysis = await callWithFallback("phân tích", ANALYSIS_SYSTEM, analysisPrompt(market, stories, calendar, signals, weekend), 3500);
+  const analysis = await callWithFallback("phân tích", ANALYSIS_SYSTEM, analysisPrompt(market, stories, calendar, signals, weekend, phase), 3500);
   const storyOut = new Map();          // chỉ số trong toTranslate -> bản dịch
   const storyErrors = [];
   let storyModel = null;

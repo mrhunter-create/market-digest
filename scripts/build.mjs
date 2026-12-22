@@ -125,6 +125,7 @@ async function main() {
     groups: MODE === "light" ? [] : WATCH_GROUPS,      // light: bỏ 10 lượt phân tích nhóm
     skipDeep: MODE === "light",                         // light: bỏ lượt liên kết + phân tích sâu
     groupNews, sessionDate, weekend,
+    phase: movers?.session || null,
   });
 
   // Light: khâu vá phần nặng từ lần full gần nhất, kèm mốc thời gian để người đọc biết
@@ -156,7 +157,11 @@ async function main() {
   }
 
   // Phân tích nhanh từng điểm nóng (một lượt LLM cho cả danh sách).
-  if (movers?.picked?.length && MODE !== "light") {
+  // Bản 20:00 giờ Đài Bắc chạy TRƯỚC khi Mỹ mở cửa, nên biến động trước giờ mở cửa
+  // chính là nội dung đáng giá nhất của nó — trước đây lại bị bỏ qua vì là chế độ light.
+  // Nay cả hai bản đều phân tích điểm nóng; trước phiên chỉ có nhóm "ngoài giờ" nên
+  // chỉ tốn 1-2 lượt gọi.
+  if (movers?.picked?.length) {
     const { out: why, errors: mErr } = await analyseMovers(movers.picked, movers.session);
     if (why.size) {
       const bySym = new Map(movers.picked.map((m, i) => [m.sym, why.get(i)]).filter(([, v]) => v));

@@ -147,9 +147,14 @@ Nhiệm vụ: tìm 2-3 mạch quan trọng nhất của phiên và trình bày m
       "invalidate": "1 câu: điều gì xảy ra thì chuỗi lập luận này sai" }
   ],
   "overlooked": [ { "title": "tin/số liệu ít ai để ý, tối đa 45 ký tự", "text": "1-2 câu: vì sao nó quan trọng hơn vẻ ngoài" } ],
+  "calls": [ { "on": "tên CHÍNH XÁC một công cụ trong SỐ LIỆU ở trên (ví dụ \"S&P 500\", \"Nasdaq\", \"VIX\", \"Bitcoin\", \"Vàng\", \"Dầu WTI\") hoặc một mã trong danh mục (ví dụ \"NVDA\")",
+      "dir": "up hoặc down — hướng của phiên ĐANG TỚI, không phải phiên vừa rồi",
+      "conf": "cao, vừa hoặc thấp",
+      "why": "1 câu ngắn: căn cứ, bám vào số liệu trong input" } ],
   "ahead": "3-5 câu: HÔM NAY SẼ THẾ NÀO — đọc hợp đồng tương lai và thị trường châu Á/thế giới đang giao dịch để nói phiên Mỹ tối nay có thể mở cửa ra sao và vì sao; sự kiện/số liệu nào trong lịch hôm nay có thể đảo cục diện; điều gì cần quan sát trước giờ mở cửa. Cuối tuần thì nói: tin cuối tuần định hướng phiên thứ Hai ra sao, và crypto đang phản ứng thế nào. Chỉ dùng số trong input."
 }
-Yêu cầu: "chains" 2-3 mạch, "steps" 3-4 bước, "evidence" phải là số có thật trong input. "overlooked" 1-3 mục, có thể rỗng. "ahead" bắt buộc.`;
+Yêu cầu: "chains" 2-3 mạch, "steps" 3-4 bước, "evidence" phải là số có thật trong input. "overlooked" 1-3 mục, có thể rỗng. "ahead" bắt buộc.
+"calls" 3-5 dự đoán, BẮT BUỘC. Đây là dự đoán sẽ được ĐỐI CHIẾU với kết quả thật của phiên tới và chấm đúng/sai công khai, nên hãy đặt "conf" trung thực: để "cao" chỉ khi thật sự có căn cứ, để "thấp" khi chỉ là phỏng đoán. Tên ở "on" phải khớp TỪNG CHỮ với tên trong SỐ LIỆU, nếu không sẽ không tra được. Không đoán hướng cho công cụ không có trong input.`;
 }
 
 /* ---------------- Lượt 2: tin ---------------- */
@@ -414,7 +419,7 @@ function moversPrompt(movers, session) {
 
   return `TRẠNG THÁI: ${session || "không rõ"}
 
-CÁC MÃ BIẾN ĐỘNG MẠNH NHẤT TRONG S&P 500:
+CÁC MÃ BIẾN ĐỘNG MẠNH NHẤT TOÀN THỊ TRƯỜNG MỸ (NASDAQ, NYSE, AMEX):
 ${block}
 
 Với MỖI mã, trả về DUY NHẤT một object JSON:
@@ -589,7 +594,7 @@ function cleanFeature(f, links) {
  * Mọi lỗi đều được nuốt và ghi vào llmError — bản tin không bao giờ hỏng vì LLM.
  */
 export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false, skipDeep = false, phase = null }) {
-  const bare = { verdict: null, chains: [], overlooked: [], ahead: null, stories, watch, watchGroups: [], links: [], feature: null, llm: null, llmError: null };
+  const bare = { verdict: null, chains: [], overlooked: [], ahead: null, calls: [], stories, watch, watchGroups: [], links: [], feature: null, llm: null, llmError: null };
   if (!KEY) return bare;
 
   // Trước đây tin danh mục cũng đi qua lượt biên tập, chỉ để lấy mỗi tiêu đề tiếng Việt:
@@ -764,6 +769,11 @@ export async function editorialize({ market, stories, calendar = null, signals =
     chains,
     overlooked: analysis.out ? cleanList(analysis.out.overlooked, 3) : [],
     ahead: analysis.out ? str(analysis.out.ahead) : null,
+    // Lọc sạch dự đoán trước khi ghi vào sổ: chỉ nhận hướng và độ tự tin hợp lệ, tối đa 6.
+    calls: (analysis.out?.calls || []).map(c => ({
+      on: str(c.on), dir: String(c.dir || "").toLowerCase(), conf: String(c.conf || "vừa").toLowerCase(), why: str(c.why),
+    })).filter(c => c.on && (c.dir === "up" || c.dir === "down")
+                 && ["cao", "vừa", "thấp"].includes(c.conf)).slice(0, 6),
     stories: merged,
     watch: watchOut,
     watchGroups,

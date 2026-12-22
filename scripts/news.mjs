@@ -24,7 +24,7 @@ async function pullFeed(feed) {
 
 const reCache = new Map();
 /** Khớp theo biên từ, không phải chuỗi con — nếu không "fed" sẽ dính vào "defensive", "fatigue"... */
-function hasTerm(text, term) {
+export function hasTerm(text, term) {
   let re = reCache.get(term);
   if (!re) {
     // Cho phép số nhiều ở cuối: "treasury yield" phải khớp được "Treasury Yields".
@@ -34,7 +34,7 @@ function hasTerm(text, term) {
   return re.test(text);
 }
 
-function keywordScore(text) {
+export function keywordScore(text) {
   let score = 0;
   const hits = [];
   for (const [w, words] of KEYWORDS) {
@@ -44,7 +44,7 @@ function keywordScore(text) {
   return { score, hits };
 }
 
-function categorize(text) {
+export function categorize(text) {
   for (const c of CATEGORIES) {
     if (c.match.length && c.match.some(k => hasTerm(text, k))) return c.id;
   }
@@ -63,7 +63,7 @@ function redundantSummary(title, summary) {
 }
 
 /** Rác rõ ràng: review, podcast, trang mục lifestyle... lọt vào feed tổng hợp. */
-function isJunk(it) {
+export function isJunk(it) {
   const t = it.title.toLowerCase();
   if (BLOCK_TITLE.some(b => t.includes(b))) return true;
   const u = it.link.toLowerCase();
@@ -72,7 +72,7 @@ function isJunk(it) {
 }
 
 /** Gom các bài cùng một sự kiện lại thành cụm bằng độ trùng từ khoá tiêu đề. */
-function cluster(items) {
+export function cluster(items) {
   const clusters = [];
   for (const it of items) {
     const tk = tokens(it.title);
@@ -88,7 +88,16 @@ function cluster(items) {
 }
 
 export async function getNews(now = new Date()) {
-  const all = (await Promise.all(FEEDS.map(pullFeed))).flat();
+  // Tắt nguồn không cần sửa mã: FEEDS_DISABLE="gn-,cnbc" tắt theo id hoặc theo tên máy chủ.
+  // Dùng khi một nguồn giở chứng giữa chừng, và để đo xem mất một nhà cung cấp thì bản
+  // tin còn lại bao nhiêu.
+  const off = (process.env.FEEDS_DISABLE || "").split(",").map(x => x.trim()).filter(Boolean);
+  const live = off.length
+    ? FEEDS.filter(f => !off.some(o => f.id.startsWith(o) || f.url.includes(o)))
+    : FEEDS;
+  if (live.length !== FEEDS.length)
+    console.log(`  tắt ${FEEDS.length - live.length} nguồn theo FEEDS_DISABLE`);
+  const all = (await Promise.all(live.map(pullFeed))).flat();
   const cutoff = now.getTime() - WINDOW_HOURS * 3600e3;
 
   const fresh = all.filter(it => {

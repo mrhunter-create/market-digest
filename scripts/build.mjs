@@ -8,6 +8,8 @@ import { getCalendar } from "./calendar.mjs";
 import { computeSignals } from "./signals.mjs";
 import { editorialize, analyseMovers, llmEnabled } from "./llm.mjs";
 import { CATEGORIES, FEEDS, TICKER_GROUPS, WATCHLIST, WATCH_GROUPS } from "./sources.mjs";
+import { checkHealth } from "./health.mjs";
+import { recordCalls, scoreLedger, pruneLedger, scoreboard } from "./predictions.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "public", "data");
@@ -219,6 +221,47 @@ async function main() {
       marketOk: okCount,
     },
   };
+
+  // ── Sổ dự đoán ──
+  // Chấm trước, ghi sau: nếu ghi trước thì dự đoán vừa tạo cho phiên tới có thể bị chính
+  // vòng chấm của lần chạy này ăn mất khi hai mốc trùng nhau.
+  const PRED = join(DATA, "predictions.json");
+  let ledger = await readJson(PRED, []);
+  if (!Array.isArray(ledger)) ledger = [];
+  const phase = movers?.session || null;
+  const { ledger: scoredLedger, justScored } =
+    scoreLedger(ledger, { sessionDate, market, watch: edited.watch, phase });
+  ledger = pruneLedger(recordCalls(scoredLedger, {
+    madeAt: now.toISOString(), mode: MODE, sessionDate, phase, calls: edited.calls || [],
+  }), sessionDate);
+  await mkdir(DATA, { recursive: true });
+  await writeFile(PRED, JSON.stringify(ledger, null, 2));
+
+  const board = scoreboard(ledger);
+  digest.predictions = {
+    calls: edited.calls || [],
+    target: ledger.find(e => e.madeAt === now.toISOString())?.target || null,
+    justScored,
+    board,
+  };
+  if (justScored)
+    console.log(`• Chấm dự đoán phiên ${justScored.target}: ${justScored.hits}/${justScored.counted} đúng`);
+  if (board)
+    console.log(`  thành tích tích luỹ: ${board.rate}% trên ${board.total} dự đoán / ${board.sessions} phiên`);
+  console.log(`  ghi ${(edited.calls || []).length} dự đoán mới cho phiên ${digest.predictions.target}`);
+
+  // Tự chẩn: bản tin phải tự biết mình tàn tật, thay vì ra một bản trông như bình thường
+  // rồi chờ người đọc phát hiện (đã xảy ra ba lần trong tuần 18-22/12).
+  const health = checkHealth(digest, { llmEnabled: llmEnabled(), expectedGroups: WATCH_GROUPS.length });
+  digest.meta.health = health;
+  console.log(`• Tự chẩn: ${health.ok ? "đạt" : "CÓ VẤN ĐỀ"} ${health.score}`);
+  for (const c of health.checks)
+    console.log(`  ${c.ok === null ? "–" : c.ok ? "✓" : "✗"} ${c.label}: ${c.got}${c.ok === false ? ` (cần ${c.want})` : ""}`);
+  if (!health.ok) {
+    // ::error chỉ dán chú thích đỏ lên lần chạy, KHÔNG làm hỏng bước này — bản tin tàn tật
+    // vẫn hơn không có bản tin nào. Việc báo động nằm ở bước riêng, sau khi đã lưu xong.
+    console.log(`::error title=Bản tin thiếu dữ liệu::${health.problems.map(p => `${p.label} ${p.got} (cần ${p.want})`).join("; ")}`);
+  }
 
   await mkdir(DATA, { recursive: true });
   await writeFile(join(DATA, `${sessionDate}.json`), JSON.stringify(digest, null, 2));

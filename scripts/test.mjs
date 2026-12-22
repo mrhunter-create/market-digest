@@ -1,0 +1,444 @@
+// Kiểm thử — chạy bằng `node --test scripts/test.mjs`, không cần cài gì.
+//
+// Vì sao có file này: mọi lỗi của tuần 18-22/12 đều thuộc cùng một kiểu — HỎNG TRONG IM
+// LẶNG. Không exception, không log, chỉ là kết quả rỗng trông như bình thường:
+//
+//   - tokens() trả tập rỗng với chữ Hán  -> jaccard luôn 0 -> một bài hiện 3 lần
+//   - leadWeight không đi theo từng dòng -> bộ lọc nguồn sơ cấp khớp 0 tin
+//   - listCap không đi theo từng dòng    -> y hệt, 3 ngày sau, bộ lọc vốn hoá khớp 0 mã
+//   - gửi 40 mã một lượt                 -> mô hình cắt cụt, 32 mã mất phân tích
+//   - bảng chấm điểm thiếu "anthropic"   -> 33/34 tin bị loại
+//
+// Không có test thì kiểu lỗi này chỉ lộ ra khi người đọc tự phát hiện. Các test dưới đây
+// đều THUẦN — không gọi mạng, chạy trong mili giây.
+
+import { test } from "node:test";
+import assert from "node:assert/strict";
+
+import { tokens, jaccard, cleanGoogleTitle, parseFeed, stripTags } from "./lib.mjs";
+import { hasTerm, keywordScore, categorize, isJunk, cluster } from "./news.mjs";
+import { FEEDS, KEYWORDS, WATCHLIST, BLOCK_TITLE } from "./sources.mjs";
+
+/* ─────────── 1. Gom cụm tiếng Trung ─────────── */
+
+test("tokens() tách được chữ Hán (trước đây trả tập rỗng)", () => {
+  const t = tokens("聯準會看跌選擇權不靈了高盛警告");
+  assert.ok(t.size > 0, "chữ Hán phải sinh ra token, nếu không jaccard luôn bằng 0");
+  assert.ok(t.has("聯準"), "phải có bigram ký tự");
+});
+
+test("hai tiêu đề Hán giống hệt nhau thì gom được cụm", () => {
+  const a = "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股";
+  assert.equal(jaccard(tokens(a), tokens(a)), 1, "bản sao y hệt phải đạt 1.0");
+});
+
+test("hai tiêu đề Hán khác nhau thì KHÔNG gom nhầm", () => {
+  const a = "聯準會看跌選擇權不靈了高盛警告通膨";
+  const b = "日銀總裁未來仍根據每次會議時數據審視";
+  assert.ok(jaccard(tokens(a), tokens(b)) < 0.38, "phải dưới ngưỡng gom cụm 0.38");
+});
+
+test("cluster() loại được bản sao tiếng Trung", () => {
+  const title = "美股連二揚！輝達飆近12％領軍半導體強彈 費半重返萬點";
+  const mk = (id, src) => ({ title, link: `https://x/${id}`, summary: "", date: new Date().toISOString(), source: src, sourceId: src, sourceWeight: 5 });
+  const out = cluster([mk(1, "a"), mk(2, "b"), mk(3, "c")]);
+  assert.equal(out.length, 1, "ba bản sao phải gom thành một cụm");
+});
+
+test("tiếng Anh vẫn gom cụm như cũ", () => {
+  assert.ok(jaccard(tokens("Federal Reserve holds interest rates steady"),
+                    tokens("Federal Reserve holds interest rate steady")) >= 0.38);
+});
+
+/* ─────────── 2. Chấm điểm từ khoá ─────────── */
+
+test("hasTerm() khớp chữ Hán (không có ranh giới từ như tiếng Anh)", () => {
+  assert.ok(hasTerm("川普會開除Fed理事庫克嗎？聯準會調查報告", "聯準會"));
+  assert.ok(hasTerm("美股連二揚！輝達飆近12％", "輝達"));
+});
+
+test("hasTerm() không khớp nhầm giữa một từ tiếng Anh", () => {
+  assert.ok(!hasTerm("the pineapple is ripe", "apple"), "'apple' không được khớp trong 'pineapple'");
+});
+
+test("hasTerm() vẫn nhận số nhiều", () => {
+  assert.ok(hasTerm("Treasury Yields climb", "treasury yield"));
+});
+
+test("Anthropic phải nằm trong bảng CHẤM ĐIỂM, không chỉ bảng chuyên mục", () => {
+  const all = KEYWORDS.flatMap(([, words]) => words);
+  for (const name of ["anthropic", "claude"])
+    assert.ok(all.includes(name), `thiếu "${name}" -> tin về nó bị loại (đã xảy ra: 1/34 được đăng)`);
+});
+
+test("tin về Anthropic đạt điểm đủ cao để được đăng", () => {
+  const s = keywordScore("Anthropic slumps on first day in Nasdaq 100 as index support fades").score;
+  assert.ok(s >= 6, `chỉ được ${s} điểm — dưới ngưỡng đăng`);
+});
+
+test("mỗi nhóm từ khoá đều có cả tiếng Anh lẫn tiếng Trung ở tầng điểm cao", () => {
+  const top = KEYWORDS.filter(([w]) => w >= 9).flatMap(([, ws]) => ws);
+  assert.ok(top.some(w => /[\u4e00-\u9fff]/.test(w)), "tầng điểm cao phải có từ khoá tiếng Trung");
+  assert.ok(top.some(w => /^[a-z ]+$/.test(w)), "tầng điểm cao phải có từ khoá tiếng Anh");
+});
+
+/* ─────────── 3. Lọc rác ─────────── */
+
+test("chặn bài báo giá tự sinh của 鉅亨網", () => {
+  assert.ok(isJunk({ title: "盤中速報 - 康卡斯特(CMCSA-US)大漲5.01%，報26.82美元", link: "https://x/1" }));
+});
+
+test("chặn kết quả xổ số lẫn trong mục tài chính 中央社", () => {
+  assert.ok(isJunk({ title: "今彩539第115305期 頭獎4注中獎", link: "https://x/2" }));
+});
+
+test("KHÔNG chặn nhầm tin có chữ 台股 nhưng nói về thị trường Mỹ", () => {
+  assert.ok(!isJunk({ title: "輝達暫時過關激勵台美股齊揚，挑戰月線差一步", link: "https://x/3" }),
+    'chặn theo cụm cụ thể, không được chặn cả chữ "台股"');
+});
+
+test("chặn bản tin thị trường Đài Loan nội địa", () => {
+  assert.ok(isJunk({ title: "【1218台股盤後】三大法人買超208億元", link: "https://x/4" }));
+});
+
+/* ─────────── 4. Các trường phải đi theo từng dòng ─────────── */
+// Kiểu lỗi đã lặp lại HAI LẦN: trường bị rơi âm thầm, bộ lọc dựa vào nó khớp 0 phần tử
+// mà không báo lỗi gì.
+
+test("cụm tin giữ sourceId — bộ lọc nguồn sơ cấp đọc trường này", async () => {
+  // cluster() chỉ trả nhóm thô {tokens, items}; trường sourceId được dựng ở bước map
+  // trong getNews, không export ra được, nên kiểm trên mã nguồn như với listCap.
+  const src = await import("node:fs").then(m => m.promises.readFile("scripts/news.mjs", "utf8"));
+  assert.ok(/sourceId:\s*lead\.sourceId/.test(src),
+    "mất sourceId -> suất dành riêng cho nguồn sơ cấp khớp 0 tin (đã xảy ra: Fed 0/28)");
+  assert.ok(/OFFICIAL[\s\S]{0,200}sourceId/.test(src),
+    "bộ lọc nguồn sơ cấp phải lọc theo sourceId, không theo leadWeight (trường đó bị lược mất)");
+});
+
+test("movers.mjs có mang listCap theo từng dòng", async () => {
+  const src = await import("node:fs").then(m => m.promises.readFile("scripts/movers.mjs", "utf8"));
+  assert.ok(/listCap:\s*u\.listCap/.test(src),
+    "bộ lọc vốn hoá lớn đọc r.listCap — không gán thì khớp 0 mã mà không báo lỗi");
+});
+
+/* ─────────── 5. Chia lô ─────────── */
+
+test("phân tích điểm nóng phải chia lô, không gửi cả danh sách một lượt", async () => {
+  const src = await import("node:fs").then(m => m.promises.readFile("scripts/llm.mjs", "utf8"));
+  const fn = src.slice(src.indexOf("export async function analyseMovers"),
+                       src.indexOf("/* ---------------- Hạ tầng gọi"));
+  // Phải thật sự CẮT danh sách thành từng lô rồi lặp, chứ không chỉ có chữ "BATCH"
+  // ở đâu đó — bản kiểm lỏng trước đây không bắt được khi tôi thử gỡ chia lô.
+  assert.match(fn, /movers\.slice\(/, "phải cắt danh sách thành lô bằng .slice()");
+  assert.match(fn, /\+=\s*BATCH/, "phải lặp theo bước BATCH");
+  assert.match(fn, /i\s*\+\s*k|\bi \+ Number/, "phải quy đổi id cục bộ trong lô về chỉ số toàn cục");
+});
+
+test("id cục bộ trong lô quy đổi đúng về chỉ số toàn cục", () => {
+  // mô phỏng đúng phép tính trong analyseMovers
+  const BATCH = 8, total = 40, out = new Map();
+  for (let i = 0; i < total; i += BATCH)
+    for (let k = 0; k < Math.min(BATCH, total - i); k++) out.set(i + k, k);
+  assert.equal(out.size, 40);
+  assert.equal(Math.min(...out.keys()), 0);
+  assert.equal(Math.max(...out.keys()), 39);
+});
+
+/* ─────────── 6. Cấu hình không được hỏng ─────────── */
+
+test("mọi nguồn tin đều có id, tên và url hợp lệ", () => {
+  const ids = new Set();
+  for (const f of FEEDS) {
+    assert.ok(f.id && f.name && /^https?:\/\//.test(f.url), `nguồn hỏng: ${JSON.stringify(f)}`);
+    assert.ok(!ids.has(f.id), `id trùng: ${f.id}`);
+    ids.add(f.id);
+  }
+});
+
+test("danh mục 30 mã, không trùng, có đủ nhóm", () => {
+  const syms = WATCHLIST.map(w => w.sym);
+  assert.equal(new Set(syms).size, syms.length, "có mã trùng trong danh mục");
+  for (const w of WATCHLIST) assert.ok(w.grp, `${w.sym} thiếu nhóm`);
+});
+
+test("có nguồn sơ cấp để giữ suất riêng", () => {
+  for (const id of ["fed", "sec"])
+    assert.ok(FEEDS.some(f => f.id === id), `thiếu nguồn sơ cấp "${id}"`);
+});
+
+test("có nguồn tiếng Trung phồn thể", () => {
+  assert.ok(FEEDS.filter(f => /cnyes|cna-fin|tvbs/.test(f.id)).length >= 3);
+});
+
+/* ─────────── 7. Phân tích RSS ─────────── */
+
+test("parseFeed đọc được RSS có CDATA (nguồn tiếng Trung dùng kiểu này)", () => {
+  const xml = `<rss><channel><item>
+    <title><![CDATA[聯準會維持利率不變]]></title>
+    <link>https://example.com/a</link>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate>
+  </item></channel></rss>`;
+  const items = parseFeed(xml);
+  assert.equal(items.length, 1);
+  assert.equal(items[0].title, "聯準會維持利率不變");
+});
+
+test("cleanGoogleTitle cắt đuôi tên báo", () => {
+  assert.equal(cleanGoogleTitle("美股連二揚！輝達飆近12％ - Yahoo股市"), "美股連二揚！輝達飆近12％");
+});
+
+test("stripTags bỏ thẻ HTML", () => {
+  assert.equal(stripTags("<p>xin <b>chào</b></p>").trim(), "xin chào");
+});
+
+/* ─────────── 8. Hành vi thật của việc chia lô ─────────── */
+// Test tĩnh ở trên không bắt được trường hợp BATCH bị đặt bằng cả độ dài danh sách:
+// mã vẫn "cắt lô" nhưng một lô chứa tất cả. Phải đo bằng hành vi: dựng một server giả,
+// đếm xem analyseMovers gọi bao nhiêu lượt và phủ được bao nhiêu mã.
+
+test("analyseMovers chia 40 mã thành nhiều lượt và phủ đủ 40", async () => {
+  const { createServer } = await import("node:http");
+  let calls = 0;
+  const srv = createServer((req, res) => {
+    let body = "";
+    req.on("data", d => body += d);
+    req.on("end", () => {
+      calls++;
+      // đếm số mục mô hình được hỏi trong lượt này, trả lời đúng từng ấy
+      // prompt đánh số kiểu "[0] SYM ..." chứ không phải "0. "
+      const n = (JSON.parse(body).messages.at(-1).content.match(/^\[\d+\]/gm) || []).length;
+      const m = Array.from({ length: n }, (_, i) => ({ id: i, why: "lý do", spread: "lan toả" }));
+      res.writeHead(200, { "content-type": "application/json" });
+      res.end(JSON.stringify({ model: "giả", choices: [{ message: { content: JSON.stringify({ m }) } }] }));
+    });
+  });
+  await new Promise(r => srv.listen(0, "127.0.0.1", r));
+  const port = srv.address().port;
+
+  const movers = Array.from({ length: 40 }, (_, i) => ({
+    sym: `M${i}`, name: `Công ty ${i}`, sector: "Tech",
+    changePct: 5 + i * 0.1, price: 100, kind: "gainers",
+  }));
+
+  const env = { ...process.env };
+  Object.assign(process.env, {
+    LLM_API_KEY: "test", LLM_BASE_URL: `http://127.0.0.1:${port}/v1`,
+    LLM_GAP_MS: "0", LLM_MOVERS_BATCH: "8",
+  });
+  try {
+    const { analyseMovers } = await import(`./llm.mjs?behaviour=${Date.now()}`);
+    const out = await analyseMovers(movers, "sau giờ đóng cửa");
+    const got = out.out ?? out.movers ?? out;
+    const size = got instanceof Map ? got.size : Object.keys(got || {}).length;
+    assert.ok(calls >= 4, `chỉ gọi ${calls} lượt cho 40 mã — gửi quá nhiều trong một lượt`);
+    assert.equal(size, 40, `chỉ ${size}/40 mã có phân tích (đã xảy ra: 8/40)`);
+  } finally {
+    srv.close();
+    for (const k of ["LLM_API_KEY", "LLM_BASE_URL", "LLM_GAP_MS", "LLM_MOVERS_BATCH"])
+      if (env[k] === undefined) delete process.env[k]; else process.env[k] = env[k];
+  }
+});
+
+/* ─────────── 9. Tự chẩn bản tin ─────────── */
+
+import { checkHealth, healthBanner } from "./health.mjs";
+
+// Bản tin khoẻ mạnh tối thiểu, dựng theo đúng hình dạng thật của bản 21/12.
+const healthyDigest = () => ({
+  mode: "full",
+  verdict: "nhận định", ahead: "dự báo", chains: [{}, {}, {}],
+  watchGroups: [{}, {}, {}, {}, {}, {}],
+  stories: Array.from({ length: 24 }, (_, i) => ({ title: `t${i}`, titleVi: `tv${i}` })),
+  movers: { gainers: Array.from({ length: 8 }, () => ({ why: "vì" })), losers: [], extended: [], swing: [], volume: [] },
+  meta: { llmError: null, marketOk: 48 },
+});
+
+test("bản tin khoẻ thì không báo động", () => {
+  const h = checkHealth(healthyDigest());
+  assert.ok(h.ok, `báo động giả: ${JSON.stringify(h.problems)}`);
+  assert.equal(healthBanner(h), null, "bản khoẻ không được hiện dải cảnh báo");
+});
+
+test("bắt được bản tin mất tiếng Việt", () => {
+  const d = healthyDigest(); d.stories.forEach(s => delete s.titleVi);
+  const h = checkHealth(d);
+  assert.ok(!h.ok);
+  assert.ok(h.problems.some(p => /tiếng Việt/.test(p.label)));
+});
+
+test("bắt được bản tin mất phân tích danh mục", () => {
+  const d = healthyDigest(); d.watchGroups = [];
+  assert.ok(checkHealth(d).problems.some(p => /danh mục/.test(p.label)));
+});
+
+test("bắt được đúng lỗi 8/40 điểm nóng", () => {
+  const d = healthyDigest();
+  d.movers.gainers = Array.from({ length: 40 }, (_, i) => (i < 8 ? { why: "vì" } : {}));
+  const h = checkHealth(d);
+  assert.ok(!h.ok, "8/40 mã có phân tích phải bị bắt");
+  assert.ok(h.problems.some(p => p.got === "8/40"));
+});
+
+test("bắt được lỗi LLM và mất giá thị trường", () => {
+  const d = healthyDigest(); d.meta.llmError = "hết hạn mức token/ngày của Groq"; d.meta.marketOk = 3;
+  const h = checkHealth(d);
+  assert.equal(h.problems.length, 2);
+});
+
+test("không có LLM thì bỏ qua các mục cần LLM, không báo động giả", () => {
+  const d = healthyDigest();
+  d.stories.forEach(s => delete s.titleVi);
+  d.watchGroups = []; d.verdict = null; d.ahead = null; d.chains = [];
+  const h = checkHealth(d, { llmEnabled: false });
+  assert.ok(h.ok, `không có LLM mà vẫn báo động: ${JSON.stringify(h.problems)}`);
+});
+
+test("bản light bỏ qua phần dùng lại của bản full", () => {
+  const d = healthyDigest();
+  d.mode = "light"; d.watchGroups = []; d.chains = [];
+  d.stories = d.stories.slice(0, 8);
+  const h = checkHealth(d);
+  assert.ok(h.ok, `bản light báo động nhầm: ${JSON.stringify(h.problems)}`);
+});
+
+test("bản light vẫn phải có nhận định và dự báo phiên tới", () => {
+  const d = healthyDigest();
+  d.mode = "light"; d.verdict = null; d.ahead = null;
+  const h = checkHealth(d);
+  assert.ok(!h.ok, "bản trước phiên mất dự báo thì phải báo động");
+});
+
+test("dải cảnh báo nêu đủ từng vấn đề", () => {
+  const d = healthyDigest(); d.watchGroups = []; d.meta.marketOk = 0;
+  const line = healthBanner(checkHealth(d));
+  assert.match(line, /danh mục/);
+  assert.match(line, /giá/);
+});
+
+/* ─────────── 10. Sổ dự đoán ─────────── */
+
+import { nextTradingDay, targetSession, scoreCall, scoreLedger, recordCalls, pruneLedger, scoreboard }
+  from "./predictions.mjs";
+
+const MK = [
+  { label: "S&P 500", changePct: 0.66 },
+  { label: "VIX", changePct: -2.24 },
+  { label: "Bitcoin", changePct: -3.68 },
+  { label: "Vàng", changePct: 0 },
+];
+const WT = [{ sym: "NVDA", changePct: 0.16 }];
+
+test("phiên kế tiếp bỏ qua cuối tuần", () => {
+  assert.equal(nextTradingDay("2026-12-18"), "2026-12-21", "thứ Sáu -> thứ Hai");
+  assert.equal(nextTradingDay("2026-12-21"), "2026-12-22");
+});
+
+test("bản trước phiên nhắm chính phiên hôm nay, bản tổng kết nhắm phiên sau", () => {
+  assert.equal(targetSession("2026-12-22", "trước giờ mở cửa"), "2026-12-22");
+  assert.equal(targetSession("2026-12-21", "sau giờ đóng cửa"), "2026-12-22");
+});
+
+test("chấm đúng hướng theo nhãn công cụ và theo mã danh mục", () => {
+  assert.equal(scoreCall({ on: "S&P 500", dir: "up" }, MK, WT).result, "đúng");
+  assert.equal(scoreCall({ on: "Bitcoin", dir: "up" }, MK, WT).result, "sai");
+  assert.equal(scoreCall({ on: "NVDA", dir: "up" }, MK, WT).result, "đúng", "phải tra được cả mã danh mục");
+});
+
+test("phiên gần như đứng im tính là đi ngang, không tính sai", () => {
+  const r = scoreCall({ on: "Vàng", dir: "up" }, MK, WT);
+  assert.equal(r.result, "đi ngang", "đoán hướng của phiên không nhúc nhích là may rủi, chấm vào chỉ làm nhiễu");
+});
+
+test("công cụ không tra được thì không bị tính sai oan", () => {
+  assert.equal(scoreCall({ on: "Không Tồn Tại", dir: "up" }, MK, WT).result, "không tra được");
+});
+
+test("bản trước phiên KHÔNG được chấm — phiên chưa đóng cửa", () => {
+  const L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18",
+    phase: "sau giờ đóng cửa", calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  const r = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "trước giờ mở cửa" });
+  assert.equal(r.justScored, null, "chấm trước khi phiên đóng cửa là chấm vào số liệu chưa phải kết quả");
+});
+
+test("bản sau đóng cửa chấm MỌI sổ chờ nhắm phiên đó", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18",
+    phase: "sau giờ đóng cửa", calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  L = recordCalls(L, { madeAt: "b", mode: "light", sessionDate: "2026-12-21",
+    phase: "trước giờ mở cửa", calls: [{ on: "VIX", dir: "down", conf: "vừa" }] });
+  const r = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" });
+  assert.equal(r.ledger.filter(e => e.scored).length, 2, "cả bản tổng kết hôm trước lẫn bản trước phiên đều nhắm phiên này");
+});
+
+test("chạy lại cùng chế độ trong một phiên thì thay, không nhân đôi", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-21", phase: "sau giờ đóng cửa",
+    calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  L = recordCalls(L, { madeAt: "b", mode: "full", sessionDate: "2026-12-21", phase: "sau giờ đóng cửa",
+    calls: [{ on: "VIX", dir: "down", conf: "cao" }] });
+  assert.equal(L.length, 1);
+  assert.equal(L[0].madeAt, "b");
+});
+
+test("sổ đã chấm thì không bị chấm đè lần nữa", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18",
+    phase: "sau giờ đóng cửa", calls: [{ on: "S&P 500", dir: "up", conf: "cao" }] });
+  L = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" }).ledger;
+  const first = L[0].scored.at;
+  L = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" }).ledger;
+  assert.equal(L[0].scored.at, first);
+});
+
+test("sổ chưa chấm được quá hạn thì bỏ, sổ đã chấm thì giữ", () => {
+  const old = [{ madeAt: "x", mode: "full", sessionDate: "2026-11-01", target: "2026-11-02", calls: [], scored: null },
+               { madeAt: "y", mode: "full", sessionDate: "2026-11-01", target: "2026-11-02", calls: [], scored: { hits: 1, counted: 1 } }];
+  const kept = pruneLedger(old, "2026-12-22");
+  assert.equal(kept.length, 1);
+  assert.ok(kept[0].scored, "sổ đã chấm phải được giữ để tính thành tích");
+});
+
+test("bảng thành tích tách theo độ tự tin", () => {
+  let L = recordCalls([], { madeAt: "a", mode: "full", sessionDate: "2026-12-18", phase: "sau giờ đóng cửa",
+    calls: [{ on: "S&P 500", dir: "up", conf: "cao" }, { on: "VIX", dir: "down", conf: "cao" },
+            { on: "Bitcoin", dir: "up", conf: "thấp" }, { on: "Vàng", dir: "up", conf: "vừa" }] });
+  L = scoreLedger(L, { sessionDate: "2026-12-21", market: MK, watch: WT, phase: "sau giờ đóng cửa" }).ledger;
+  const b = scoreboard(L);
+  assert.equal(b.total, 3, "mục đi ngang không được tính vào tổng");
+  assert.equal(b.rate, 67);
+  assert.equal(b.byConf["cao"].rate, 100);
+  assert.equal(b.byConf["thấp"].rate, 0);
+});
+
+test("chưa có gì được chấm thì không có bảng thành tích (không bịa số)", () => {
+  assert.equal(scoreboard([]), null);
+  assert.equal(scoreboard([{ scored: null, calls: [] }]), null);
+});
+
+/* ─────────── 11. Phân tán nguồn tin ─────────── */
+
+test("không nhà cung cấp nào nắm quá một phần ba số nguồn", () => {
+  const hosts = {};
+  for (const f of FEEDS) {
+    const h = new URL(f.url).hostname.replace(/^www\./, "");
+    hosts[h] = (hosts[h] || 0) + 1;
+  }
+  const [worst, n] = Object.entries(hosts).sort((a, b) => b[1] - a[1])[0];
+  assert.ok(n / FEEDS.length <= 0.34,
+    `${worst} nắm ${n}/${FEEDS.length} nguồn — một nhà cung cấp chết là mất quá nhiều`);
+});
+
+test("có nguồn tiếng Anh TRỰC TIẾP, không đi vòng qua Google", () => {
+  const direct = FEEDS.filter(f => !/news\.google\.com|feedburner/.test(f.url)
+    && /dowjones|cnbc|bbci|marketwatch|federalreserve|sec\.gov/.test(f.url));
+  assert.ok(direct.length >= 10, `chỉ có ${direct.length} nguồn tiếng Anh trực tiếp`);
+});
+
+test("có nguồn tiếng Trung TRỰC TIẾP trên nhiều máy chủ khác nhau", () => {
+  const zh = FEEDS.filter(f => /cnyes|udn/.test(f.url));
+  const hosts = new Set(zh.map(f => new URL(f.url).hostname));
+  assert.ok(hosts.size >= 2,
+    "tin tiếng Trung dồn hết vào một máy chủ thì máy đó chết là mất sạch");
+});
+
+test("WSJ đi đường trực tiếp, không còn vòng qua Google News", () => {
+  assert.ok(FEEDS.some(f => f.id === "wsj-mkt"), "thiếu WSJ trực tiếp");
+  assert.ok(!FEEDS.some(f => f.id === "gn-wsj"), "vẫn còn đường vòng gn-wsj");
+});

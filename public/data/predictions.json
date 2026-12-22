@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-22T23:01:13.542Z",
+    "mode": "full",
+    "sessionDate": "2026-12-22",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-23",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Futures không thay đổi (7383.5) và lợi suất 10 năm ở mức 5% thường gây áp lực giảm lên chỉ số lớn."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Công nghệ ETF giảm -2.28% và Nvidia -4.60% cho thấy áp lực giảm mạnh hơn trên Nasdaq."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "VIX đã tăng 2.06% trong phiên và không có tín hiệu giảm trong dữ liệu tương lai."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Bitcoin tăng +8.82% trong phiên, cho thấy sức mua vẫn còn mạnh dù cổ phiếu giảm."
+      },
+      {
+        "on": "Ether",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Ether tăng +6.38% trong phiên, có thể tiếp tục kéo theo nếu rủi ro thị trường tăng."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-22T12:00:25.801Z",
     "mode": "light",
     "sessionDate": "2026-12-22",
@@ -37,6 +77,53 @@
         "why": "Giá WTI tăng 1.37% và dữ liệu kho dầu API sẽ được công bố, có thể duy trì xu hướng tăng."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-22T23:13:18.841Z",
+      "hits": 4,
+      "counted": 4,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Futures S&P 500 giảm 0.35% và VIX futures tăng 1.80% cho thấy áp lực bán trước mở phiên.",
+          "actualPct": -0.4230415448840431,
+          "result": "đúng"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "down",
+          "conf": "cao",
+          "why": "Nasdaq 100 futures giảm 1.18% mạnh, phản ánh lo ngại công nghệ ngay trước mở cửa.",
+          "actualPct": -1.084466243417951,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "cao",
+          "why": "VIX futures tăng 1.80% và cấu trúc biến động đang chuyển sang \"bình lặng\" nhưng tăng lên, dự báo biến động sẽ cao hơn.",
+          "actualPct": 2.058823529411773,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "Bitcoin đã tăng 1.40% trong phiên trước, nhưng không có tín hiệu futures hỗ trợ, nên chỉ là khả năng nhẹ.",
+          "actualPct": 8.822016858581653,
+          "result": "đúng"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Giá WTI tăng 1.37% và dữ liệu kho dầu API sẽ được công bố, có thể duy trì xu hướng tăng.",
+          "actualPct": 0,
+          "result": "đi ngang"
+        }
+      ]
+    }
   }
 ]

@@ -119,6 +119,9 @@ export async function getMovers({ top = 8 } = {}) {
     const peakPct = rel(num(q.high)), troughPct = rel(num(q.low)), gapPct = rel(num(q.open));
     return {
       sym: q.symbol, name: u.name || q.shortName || q.symbol, sector: u.sector || "",
+      // Phải mang theo: bộ lọc vốn hoá lớn ở dưới đọc trường này. Thiếu nó thì bộ lọc
+      // khớp 0 mã mà không báo lỗi gì — đúng cái bẫy đã gặp với leadWeight ở news.mjs.
+      listCap: u.listCap || null,
       price: num(q.last), changePct: num(q.change_pct), change: num(q.change),
       gapPct, peakPct, troughPct,
       swing: peakPct != null && troughPct != null ? peakPct - troughPct : null,
@@ -149,11 +152,19 @@ export async function getMovers({ top = 8 } = {}) {
   // Dao động dữ dội: biên độ đỉnh-đáy lớn, và cách xa mức đóng cửa — tức mã đã vọt lên
   // hoặc rơi sâu rồi quay đầu. Loại mã nào đã nằm trong top tăng/giảm để khỏi trùng.
   const topSyms = new Set([...byPct.slice(0, top), ...byPct.slice(-top)].map(r => r.sym));
-  const bySwing = !regularOpen ? [] : liquid
-    .filter(r => r.swing != null && r.swing >= 8 && !topSyms.has(r.sym))
-    .filter(r => Math.max(Math.abs((r.peakPct ?? 0) - (r.changePct ?? 0)),
-                          Math.abs((r.troughPct ?? 0) - (r.changePct ?? 0))) >= 5)
-    .sort((a, b) => b.swing - a.swing);
+  const swingOk = r => r.swing != null && !topSyms.has(r.sym)
+    && Math.max(Math.abs((r.peakPct ?? 0) - (r.changePct ?? 0)),
+                Math.abs((r.troughPct ?? 0) - (r.changePct ?? 0))) >= 5;
+  const swingAll = !regularOpen ? [] : liquid.filter(swingOk).sort((a, b) => b.swing - a.swing);
+  // Xếp thuần theo biên độ thì mã tí hon nuốt hết chỗ: phiên 21/12 Anthropic (ANT, vốn
+  // hoá 2 nghìn tỷ, vừa vào Nasdaq-100) rơi tới -11,9% trong phiên rồi hồi về -4,2% sau
+  // tin hạn chế dịch vụ AI — biên độ 9,1% — mà bị tám mã biến động 14-17% đẩy ra ngoài.
+  // Một đại công ty rơi 11% đáng chú ý hơn một mã vi mô dao động 16%. Giữ 3 suất cho
+  // nhóm vốn hoá lớn, với ngưỡng biên độ thấp hơn.
+  const BIG_CAP = Number(process.env.MOVERS_BIG_CAP || 1e11);   // 100 tỷ USD
+  const big = swingAll.filter(r => (r.listCap || 0) >= BIG_CAP && r.swing >= 6).slice(0, 3);
+  const bigSyms = new Set(big.map(r => r.sym));
+  const bySwing = [...big, ...swingAll.filter(r => r.swing >= 8 && !bigSyms.has(r.sym))];
 
   return {
     marketStatus: status,

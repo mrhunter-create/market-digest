@@ -138,6 +138,11 @@ export const KEYWORDS = [
   [9,  ["tariff", "trade war", "government shutdown", "debt ceiling", "credit rating", "recession", "yield curve", "treasury yield"]],
   [7,  ["earnings beat", "earnings miss", "cuts guidance", "raises guidance", "profit warning", "revenue forecast", "quarterly results"]],
   [6,  ["nvidia", "apple", "microsoft", "amazon", "tesla", "meta platforms", "alphabet", "broadcom", "semiconductor", "ai chip", "openai"]],
+  // Anthropic (mã ANT) vốn hoá 2 nghìn tỷ, vừa vào Nasdaq-100, nhưng tên nó chỉ nằm ở
+  // bảng CHUYÊN MỤC chứ không có trong bảng CHẤM ĐIỂM này — nên mọi tin về nó chỉ được
+  // 5-12 điểm và gần như không bao giờ được đăng: đo được 1/34 cụm. Báo tiếng Trung
+  // viết tên Latinh nên từ khoá này khớp được cả hai thứ tiếng.
+  [6,  ["anthropic", "claude", "deepmind", "mistral ai", "perplexity ai", "nasdaq-100", "nasdaq 100"]],
   [6,  ["opec", "oil price", "crude", "oil output", "output cut", "sanction", "export control", "stimulus", "bank failure", "credit market", "middle east", "supply chain"]],
   [4,  ["fed", "powell", "central bank", "bond yield", "10-year", "hawkish", "dovish"]],
   [3,  ["s&p 500", "nasdaq", "dow jones", "wall street", "stock market", "stocks", "selloff", "rally", "bond market", "dollar index", "gold price", "investor", "futures", "bonds", "yields", "equities", "index fund"]],
@@ -147,7 +152,7 @@ export const CATEGORIES = [
   { id: "fed",     label: "Fed & Vĩ mô",           match: ["聯準會","美聯儲","降息","升息","鮑爾","通膨","通脹","非農","失業率","利率決議","公債殖利率","fomc","federal reserve","powell","rate cut","rate hike","cpi","inflation","pce","payroll","jobs report","unemployment","gdp","ppi","treasury yield","yield curve","recession","basis point","fed","fomc minutes","rate decision"] },
   { id: "policy",  label: "Chính sách & Địa chính trị", match: ["關稅","貿易戰","制裁","出口管制","白宮","國會","反壟斷","地緣政治","tariff","trade war","shutdown","debt ceiling","sanction","white house","congress","regulation","antitrust","election","war","middle east","ukraine","taiwan"] },
   { id: "earnings",label: "Doanh nghiệp & Earnings", match: ["財報","財測","營收","獲利","併購","股利","庫藏股","earnings","guidance","results","revenue","profit","ipo","merger","acquisition","buyback","dividend","ceo"] },
-  { id: "tech",    label: "Big Tech & AI",          match: ["輝達","台積電","半導體","晶片","人工智慧","資料中心","微軟","蘋果","特斯拉","nvidia","apple","microsoft","amazon","tesla","meta","alphabet","google","broadcom","semiconductor","chip","ai ","artificial intelligence","openai","data center"] },
+  { id: "tech",    label: "Big Tech & AI",          match: ["輝達","台積電","半導體","晶片","人工智慧","資料中心","微軟","蘋果","特斯拉","anthropic","claude","nvidia","apple","microsoft","amazon","tesla","meta","alphabet","google","broadcom","semiconductor","chip","ai ","artificial intelligence","openai","data center"] },
   { id: "commod",  label: "Hàng hoá & Tiền tệ",     match: ["油價","原油","黃金","比特幣","加密貨幣","以太坊","美元指數","oil","crude","opec","gold","copper","dollar index","currency","bitcoin","crypto","ether","natural gas"] },
   { id: "markets", label: "Thị trường chung",       match: [] },
 ];

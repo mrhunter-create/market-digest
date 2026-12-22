@@ -24,7 +24,7 @@ async function pullFeed(feed) {
 
 const reCache = new Map();
 /** Khớp theo biên từ, không phải chuỗi con — nếu không "fed" sẽ dính vào "defensive", "fatigue"... */
-function hasTerm(text, term) {
+export function hasTerm(text, term) {
   let re = reCache.get(term);
   if (!re) {
     // Cho phép số nhiều ở cuối: "treasury yield" phải khớp được "Treasury Yields".
@@ -34,7 +34,7 @@ function hasTerm(text, term) {
   return re.test(text);
 }
 
-function keywordScore(text) {
+export function keywordScore(text) {
   let score = 0;
   const hits = [];
   for (const [w, words] of KEYWORDS) {
@@ -44,7 +44,7 @@ function keywordScore(text) {
   return { score, hits };
 }
 
-function categorize(text) {
+export function categorize(text) {
   for (const c of CATEGORIES) {
     if (c.match.length && c.match.some(k => hasTerm(text, k))) return c.id;
   }
@@ -63,7 +63,7 @@ function redundantSummary(title, summary) {
 }
 
 /** Rác rõ ràng: review, podcast, trang mục lifestyle... lọt vào feed tổng hợp. */
-function isJunk(it) {
+export function isJunk(it) {
   const t = it.title.toLowerCase();
   if (BLOCK_TITLE.some(b => t.includes(b))) return true;
   const u = it.link.toLowerCase();
@@ -72,7 +72,7 @@ function isJunk(it) {
 }
 
 /** Gom các bài cùng một sự kiện lại thành cụm bằng độ trùng từ khoá tiêu đề. */
-function cluster(items) {
+export function cluster(items) {
   const clusters = [];
   for (const it of items) {
     const tk = tokens(it.title);

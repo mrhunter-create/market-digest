@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-22",
+    "generatedAt": "2026-12-22T12:00:25.801Z",
+    "headline": "Fed có thể tăng lãi suất do chi tiêu AI, lợi suất 10 năm trở lại 5%",
+    "count": 9
+  },
+  {
     "id": "2026-12-21",
     "generatedAt": "2026-12-21T23:01:11.747Z",
     "headline": "Hạ viện Mỹ thông qua luật kiểm soát xuất khẩu chip, Nasdaq trở lại 25.000 điểm",
@@ -172,11 +178,5 @@
     "generatedAt": "2026-11-21T03:48:49.611Z",
     "headline": "Thương vụ bán hơn 879,000 chip AI cho Trung Quốc được Bộ Thương mại chấp thuận",
     "count": 27
-  },
-  {
-    "id": "2026-11-19",
-    "generatedAt": "2026-11-20T03:53:24.046Z",
-    "headline": "J.P. Morgan dự báo Fed sẽ tăng lãi suất trong ba cuộc họp tới do lạm phát kéo dài",
-    "count": 22
   }
 ]

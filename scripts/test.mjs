@@ -238,3 +238,79 @@ test("analyseMovers chia 40 mã thành nhiều lượt và phủ đủ 40", asyn
       if (env[k] === undefined) delete process.env[k]; else process.env[k] = env[k];
   }
 });
+
+/* ─────────── 9. Tự chẩn bản tin ─────────── */
+
+import { checkHealth, healthBanner } from "./health.mjs";
+
+// Bản tin khoẻ mạnh tối thiểu, dựng theo đúng hình dạng thật của bản 21/12.
+const healthyDigest = () => ({
+  mode: "full",
+  verdict: "nhận định", ahead: "dự báo", chains: [{}, {}, {}],
+  watchGroups: [{}, {}, {}, {}, {}, {}],
+  stories: Array.from({ length: 24 }, (_, i) => ({ title: `t${i}`, titleVi: `tv${i}` })),
+  movers: { gainers: Array.from({ length: 8 }, () => ({ why: "vì" })), losers: [], extended: [], swing: [], volume: [] },
+  meta: { llmError: null, marketOk: 48 },
+});
+
+test("bản tin khoẻ thì không báo động", () => {
+  const h = checkHealth(healthyDigest());
+  assert.ok(h.ok, `báo động giả: ${JSON.stringify(h.problems)}`);
+  assert.equal(healthBanner(h), null, "bản khoẻ không được hiện dải cảnh báo");
+});
+
+test("bắt được bản tin mất tiếng Việt", () => {
+  const d = healthyDigest(); d.stories.forEach(s => delete s.titleVi);
+  const h = checkHealth(d);
+  assert.ok(!h.ok);
+  assert.ok(h.problems.some(p => /tiếng Việt/.test(p.label)));
+});
+
+test("bắt được bản tin mất phân tích danh mục", () => {
+  const d = healthyDigest(); d.watchGroups = [];
+  assert.ok(checkHealth(d).problems.some(p => /danh mục/.test(p.label)));
+});
+
+test("bắt được đúng lỗi 8/40 điểm nóng", () => {
+  const d = healthyDigest();
+  d.movers.gainers = Array.from({ length: 40 }, (_, i) => (i < 8 ? { why: "vì" } : {}));
+  const h = checkHealth(d);
+  assert.ok(!h.ok, "8/40 mã có phân tích phải bị bắt");
+  assert.ok(h.problems.some(p => p.got === "8/40"));
+});
+
+test("bắt được lỗi LLM và mất giá thị trường", () => {
+  const d = healthyDigest(); d.meta.llmError = "hết hạn mức token/ngày của Groq"; d.meta.marketOk = 3;
+  const h = checkHealth(d);
+  assert.equal(h.problems.length, 2);
+});
+
+test("không có LLM thì bỏ qua các mục cần LLM, không báo động giả", () => {
+  const d = healthyDigest();
+  d.stories.forEach(s => delete s.titleVi);
+  d.watchGroups = []; d.verdict = null; d.ahead = null; d.chains = [];
+  const h = checkHealth(d, { llmEnabled: false });
+  assert.ok(h.ok, `không có LLM mà vẫn báo động: ${JSON.stringify(h.problems)}`);
+});
+
+test("bản light bỏ qua phần dùng lại của bản full", () => {
+  const d = healthyDigest();
+  d.mode = "light"; d.watchGroups = []; d.chains = [];
+  d.stories = d.stories.slice(0, 8);
+  const h = checkHealth(d);
+  assert.ok(h.ok, `bản light báo động nhầm: ${JSON.stringify(h.problems)}`);
+});
+
+test("bản light vẫn phải có nhận định và dự báo phiên tới", () => {
+  const d = healthyDigest();
+  d.mode = "light"; d.verdict = null; d.ahead = null;
+  const h = checkHealth(d);
+  assert.ok(!h.ok, "bản trước phiên mất dự báo thì phải báo động");
+});
+
+test("dải cảnh báo nêu đủ từng vấn đề", () => {
+  const d = healthyDigest(); d.watchGroups = []; d.meta.marketOk = 0;
+  const line = healthBanner(checkHealth(d));
+  assert.match(line, /danh mục/);
+  assert.match(line, /giá/);
+});

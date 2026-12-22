@@ -82,6 +82,25 @@ jobs:
           echo "::error::Không đẩy được bản tin sau 5 lần thử."
           exit 1
 
+      # Đặt SAU bước lưu và TRƯỚC bước đăng trang, cố ý: bản tin thiếu dữ liệu vẫn được
+      # lưu và vẫn lên trang (còn hơn không có bản tin nào), nhưng lần chạy phải đỏ để
+      # GitHub gửi email. Trước đây bản tin tàn tật ra hoàn toàn lặng lẽ và chỉ người đọc
+      # phát hiện — đã xảy ra ba lần trong tuần 18-22/12.
+      - name: Báo động nếu bản tin thiếu dữ liệu
+        if: always() && github.event_name != 'push'
+        run: |
+          node -e '
+            const fs = require("fs");
+            const f = "./public/data/latest.json";
+            if (!fs.existsSync(f)) { console.log("Chưa có bản tin nào."); process.exit(0); }
+            const h = JSON.parse(fs.readFileSync(f, "utf8")).meta?.health;
+            if (!h) { console.log("Bản tin không có kết quả tự chẩn."); process.exit(0); }
+            console.log("Tự chẩn: " + (h.ok ? "đạt " : "CÓ VẤN ĐỀ ") + h.score);
+            if (h.ok) process.exit(0);
+            for (const p of h.problems) console.log("  - " + p.label + ": " + p.got + " (cần " + p.want + ")");
+            process.exit(1);
+          '
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

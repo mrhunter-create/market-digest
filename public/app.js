@@ -97,6 +97,18 @@ function renderHead(d) {
   $("#generated").textContent = line;
 }
 
+/* ── dải cảnh báo khi bản tin thiếu dữ liệu ──
+   Trước đây bản tin tàn tật (0 mã có phân tích, không tiếng Việt) trông y hệt bản bình
+   thường, nên người đọc không biết mình đang đọc bản thiếu. Nay nói thẳng. */
+function healthWarn(d) {
+  const h = d.meta?.health;
+  if (!h || h.ok || !h.problems?.length) return "";
+  const items = h.problems.map(p => `<li>${esc(p.label)}: <b>${esc(p.got)}</b> <span class="g">(cần ${esc(p.want)})</span></li>`).join("");
+  return `<div class="warn" role="status"><div class="warn-h">Bản tin này thiếu dữ liệu <span class="g">${esc(h.score)}</span></div>
+    <ul class="warn-l">${items}</ul>
+    <div class="g">Phần còn lại vẫn dùng được. Bản tin kế tiếp thường tự khỏi; nếu lặp lại nhiều phiên thì có lỗi thật.</div></div>`;
+}
+
 /* ── các khối ── */
 function tape(rows) {
   return rows.map(m => {
@@ -454,7 +466,7 @@ async function mount(page) {
       t.innerHTML = tape((d.market || []).filter(m => !m.g || m.g === "core"));
       if (d.weekend) t.insertAdjacentHTML("afterend", `<div class="wrap" style="font-size:11.5px;color:var(--ink-3);padding:8px 0 0">Cuối tuần: giá cổ phiếu và chỉ số là giá chốt phiên thứ Sáu; Bitcoin, Ether và hợp đồng tương lai là giá đang giao dịch.</div>`);
     }
-    $("#main").innerHTML = RENDER[page](d);
+    $("#main").innerHTML = healthWarn(d) + RENDER[page](d);
     rendered = true;
     stats(d);
     loadArchive(d.id);

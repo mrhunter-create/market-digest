@@ -442,3 +442,12 @@ details.deep .dg div.w b{color:var(--calm)} details.deep .dg div.l b{color:var(-
 .mv li a{color:var(--ink-2); text-decoration:none}
 .mv li a:hover{text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:3px}
 @media (max-width:860px){ .hot-grid{grid-template-columns:1fr} }
+
+/* Dải cảnh báo khi bản tin thiếu dữ liệu — đủ nổi để không bỏ qua, không đến mức hoảng. */
+.warn{margin:0 0 18px;padding:13px 15px;border-radius:10px;font-size:13px;line-height:1.55;
+  background:color-mix(in srgb, var(--down) 9%, var(--card));
+  border:1px solid color-mix(in srgb, var(--down) 32%, transparent)}
+.warn-h{font-weight:650;color:var(--down);margin-bottom:5px}
+.warn-l{margin:4px 0 7px;padding-left:18px}
+.warn-l li{margin:2px 0}
+.warn-l b{font-variant-numeric:tabular-nums}

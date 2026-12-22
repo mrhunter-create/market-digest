@@ -17,6 +17,16 @@ export const FEEDS = [
   { id: "cnbc-pol",   name: "CNBC Politics",   weight: 2,  url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000113" },
   { id: "mw-top",     name: "MarketWatch",     weight: 4,  url: "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
   { id: "mw-rt",      name: "MarketWatch RT",  weight: 3,  url: "https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines" },
+  // Thêm nguồn TRỰC TIẾP để bớt lệ thuộc Google News. Đo được: 50% tin đăng đang đi qua
+  // news.google.com, nên Google chặn truy cập tự động là mất nửa bản tin. WSJ thay hẳn
+  // đường vòng gn-wsj (61 + 85 bài, phần lớn trong 36 giờ); BBC và 經濟日報 nằm trên máy
+  // chủ hoàn toàn khác. Reuters, Bloomberg, FT, Treasury thì KHÔNG có đường trực tiếp nào
+  // còn sống (đã thử: 404, hoặc FT chỉ trả 1 bài), nên vẫn phải đi vòng.
+  { id: "wsj-mkt",  name: "WSJ Markets",     weight: 5, url: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain" },
+  { id: "wsj-biz",  name: "WSJ Business",    weight: 4, url: "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness" },
+  { id: "bbc-biz",  name: "BBC Business",    weight: 3, url: "https://feeds.bbci.co.uk/news/business/rss.xml" },
+  { id: "udn-top",  name: "經濟日報 要聞",      weight: 4, url: "https://money.udn.com/rssfeed/news/1001/5589?ch=money" },
+  { id: "udn-intl", name: "經濟日報 國際股市",   weight: 4, url: "https://money.udn.com/rssfeed/news/1001/5590?ch=money" },
   { id: "yahoo",      name: "Yahoo Finance",   weight: 2,  url: "https://finance.yahoo.com/news/rssindex" },
   { id: "investing",  name: "Investing.com",   weight: 2,  url: "https://www.investing.com/rss/news_25.rss" },
   { id: "nasdaq",     name: "Nasdaq",          weight: 3,  url: "https://www.nasdaq.com/feed/rssoutbound?category=Markets" },
@@ -25,7 +35,6 @@ export const FEEDS = [
 
   // Các báo không còn RSS công khai -> đi vòng qua Google News
   { id: "gn-reuters", name: "Reuters",         weight: 5,  url: "https://news.google.com/rss/search?q=when:1d+site:reuters.com+(%22Wall+Street%22+OR+%22Federal+Reserve%22+OR+inflation+OR+tariffs+OR+earnings+OR+stocks+OR+treasury)&hl=en-US&gl=US&ceid=US:en" },
-  { id: "gn-wsj",     name: "WSJ",             weight: 5,  url: "https://news.google.com/rss/search?q=when:1d+site:wsj.com+(%22Wall+Street%22+OR+%22Federal+Reserve%22+OR+inflation+OR+tariffs+OR+earnings+OR+stocks+OR+treasury)&hl=en-US&gl=US&ceid=US:en" },
   { id: "gn-bberg",   name: "Bloomberg",       weight: 5,  url: "https://news.google.com/rss/search?q=when:1d+site:bloomberg.com&hl=en-US&gl=US&ceid=US:en" },
   { id: "gn-ft",      name: "Financial Times", weight: 5,  url: "https://news.google.com/rss/search?q=when:1d+site:ft.com&hl=en-US&gl=US&ceid=US:en" },
   { id: "gn-barrons", name: "Barron's",        weight: 4,  url: "https://news.google.com/rss/search?q=when:1d+site:barrons.com&hl=en-US&gl=US&ceid=US:en" },

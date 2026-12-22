@@ -88,7 +88,16 @@ export function cluster(items) {
 }
 
 export async function getNews(now = new Date()) {
-  const all = (await Promise.all(FEEDS.map(pullFeed))).flat();
+  // Tắt nguồn không cần sửa mã: FEEDS_DISABLE="gn-,cnbc" tắt theo id hoặc theo tên máy chủ.
+  // Dùng khi một nguồn giở chứng giữa chừng, và để đo xem mất một nhà cung cấp thì bản
+  // tin còn lại bao nhiêu.
+  const off = (process.env.FEEDS_DISABLE || "").split(",").map(x => x.trim()).filter(Boolean);
+  const live = off.length
+    ? FEEDS.filter(f => !off.some(o => f.id.startsWith(o) || f.url.includes(o)))
+    : FEEDS;
+  if (live.length !== FEEDS.length)
+    console.log(`  tắt ${FEEDS.length - live.length} nguồn theo FEEDS_DISABLE`);
+  const all = (await Promise.all(live.map(pullFeed))).flat();
   const cutoff = now.getTime() - WINDOW_HOURS * 3600e3;
 
   const fresh = all.filter(it => {

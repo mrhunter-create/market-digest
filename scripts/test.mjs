@@ -411,3 +411,34 @@ test("chưa có gì được chấm thì không có bảng thành tích (không 
   assert.equal(scoreboard([]), null);
   assert.equal(scoreboard([{ scored: null, calls: [] }]), null);
 });
+
+/* ─────────── 11. Phân tán nguồn tin ─────────── */
+
+test("không nhà cung cấp nào nắm quá một phần ba số nguồn", () => {
+  const hosts = {};
+  for (const f of FEEDS) {
+    const h = new URL(f.url).hostname.replace(/^www\./, "");
+    hosts[h] = (hosts[h] || 0) + 1;
+  }
+  const [worst, n] = Object.entries(hosts).sort((a, b) => b[1] - a[1])[0];
+  assert.ok(n / FEEDS.length <= 0.34,
+    `${worst} nắm ${n}/${FEEDS.length} nguồn — một nhà cung cấp chết là mất quá nhiều`);
+});
+
+test("có nguồn tiếng Anh TRỰC TIẾP, không đi vòng qua Google", () => {
+  const direct = FEEDS.filter(f => !/news\.google\.com|feedburner/.test(f.url)
+    && /dowjones|cnbc|bbci|marketwatch|federalreserve|sec\.gov/.test(f.url));
+  assert.ok(direct.length >= 10, `chỉ có ${direct.length} nguồn tiếng Anh trực tiếp`);
+});
+
+test("có nguồn tiếng Trung TRỰC TIẾP trên nhiều máy chủ khác nhau", () => {
+  const zh = FEEDS.filter(f => /cnyes|udn/.test(f.url));
+  const hosts = new Set(zh.map(f => new URL(f.url).hostname));
+  assert.ok(hosts.size >= 2,
+    "tin tiếng Trung dồn hết vào một máy chủ thì máy đó chết là mất sạch");
+});
+
+test("WSJ đi đường trực tiếp, không còn vòng qua Google News", () => {
+  assert.ok(FEEDS.some(f => f.id === "wsj-mkt"), "thiếu WSJ trực tiếp");
+  assert.ok(!FEEDS.some(f => f.id === "gn-wsj"), "vẫn còn đường vòng gn-wsj");
+});

@@ -76,6 +76,13 @@ export function checkHealth(digest, { llmEnabled = true, expectedGroups = 6 } = 
   if (!err) add("lỗi LLM", true, "không", "không");
   else if (systemic || nErr >= 3) add("lỗi LLM", false, `${nErr} lượt — ${String(err).slice(0, 70)}`, "không");
   else add("lỗi LLM", null, `${nErr} lượt, đã tự khắc phục`, "bỏ qua nếu nội dung vẫn đủ");
+  // Cấu hình LLM sai thì PHẢI báo, kể cả khi mọi mục khác bỏ qua. Ngày 23/12 gõ
+  // "Cloudflare" viết hoa làm cả tầng LLM biến mất, bản tin vẫn tự chấm "đạt 3/3" vì
+  // không có nhà cung cấp nào thì các mục cần LLM đều được bỏ qua. Im lặng kiểu đó
+  // nguy hiểm hơn hẳn một bản tin thiếu vài mục.
+  const cfg = digest.meta?.llmConfigError;
+  if (cfg) add("cấu hình LLM", false, String(cfg).slice(0, 90), "đúng");
+
   const mk = digest.meta?.marketOk ?? 0;
   add("mã lấy được giá", mk >= 40, mk, ">= 40");
 

@@ -6,7 +6,7 @@ import { getNews, matchWatchlist, fetchTickerNews, matchThemes, matchMovers } fr
 import { getMovers } from "./movers.mjs";
 import { getCalendar } from "./calendar.mjs";
 import { computeSignals } from "./signals.mjs";
-import { editorialize, analyseMovers, llmEnabled, llmUsage, llmProviders } from "./llm.mjs";
+import { editorialize, analyseMovers, llmEnabled, llmUsage, llmProviders, llmConfigError } from "./llm.mjs";
 import { CATEGORIES, FEEDS, TICKER_GROUPS, WATCHLIST, WATCH_GROUPS } from "./sources.mjs";
 import { checkHealth } from "./health.mjs";
 import { recordCalls, scoreLedger, pruneLedger, scoreboard } from "./predictions.mjs";
@@ -222,6 +222,7 @@ async function main() {
       // còn cách hạn mức miễn phí bao xa, và tuần trước đã trả giá đúng vì chuyện đó.
       llmUsage: llmUsage(),
       llmProviders: llmProviders(),
+      llmConfigError: llmConfigError(),
       mode: MODE,
       llmError: edited.llmError || null,
       marketOk: okCount,

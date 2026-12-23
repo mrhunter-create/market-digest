@@ -58,12 +58,36 @@ const PROVIDERS = [
 // LLM_ONLY="cloudflare" giới hạn vào đúng những nhà cung cấp nêu tên, theo thứ tự đó.
 // Dùng để kiểm chứng một nhà cung cấp mới (chạy bình thường thì nhà đầu tiên còn khoẻ
 // nên nhà sau không bao giờ được gọi), và để ép đổi khi một nhà đang chập chờn.
-const ONLY = (process.env.LLM_ONLY || "").split(",").map(x => x.trim()).filter(Boolean);
+// Chữ hoa hay gõ sai một ký tự thì KHÔNG được âm thầm tắt sạch mọi nhà cung cấp — đã xảy
+// ra thật: gõ "Cloudflare" làm cả tầng LLM biến mất, bản tin vẫn ra và vẫn tự chấm "đạt"
+// vì bộ tự chẩn thấy không có nhà nào thì bỏ qua các mục cần LLM. Một công tắc an toàn
+// mà hỏng kiểu đó thì còn tệ hơn không có.
+const ONLY = (process.env.LLM_ONLY || "").toLowerCase().split(",").map(x => x.trim()).filter(Boolean);
+let configError = null;
 if (ONLY.length) {
+  const known = new Set(PROVIDERS.map(p => p.id));
+  const bad = ONLY.filter(id => !known.has(id));
   const picked = ONLY.map(id => PROVIDERS.find(p => p.id === id)).filter(Boolean);
-  PROVIDERS.length = 0;
-  PROVIDERS.push(...picked);
+  if (!picked.length) {
+    // Không khớp cái nào: giữ nguyên cả chuỗi và kêu to, thay vì chạy câm.
+    configError = `LLM_ONLY="${process.env.LLM_ONLY}" không khớp nhà cung cấp nào `
+      + `(có: ${[...known].join(", ") || "không có nhà nào"}) — dùng cả chuỗi như bình thường`;
+    console.warn(`  ! ${configError}`);
+  } else {
+    if (bad.length) console.warn(`  ! LLM_ONLY bỏ qua tên không nhận ra: ${bad.join(", ")}`);
+    PROVIDERS.length = 0;
+    PROVIDERS.push(...picked);
+  }
 }
+
+// Có khoá mà không có nhà cung cấp nào là cấu hình sai, phải báo — khác hẳn với việc
+// cố ý không đặt khoá nào (khi đó bỏ qua LLM là đúng).
+const ANY_KEY = ["LLM_API_KEY", "GROQ_API_KEY", "CF_API_TOKEN", "OPENROUTER_API_KEY"]
+  .some(k => process.env[k]);
+if (!PROVIDERS.length && ANY_KEY && !configError)
+  configError = "có khoá LLM nhưng không nhà cung cấp nào dùng được — thiếu CF_ACCOUNT_ID, hoặc base URL rỗng";
+
+export const llmConfigError = () => configError;
 
 // LLM_MODEL ép dùng đúng một model, chỉ trên nhà cung cấp đầu tiên — để gỡ lỗi.
 if (process.env.LLM_MODEL && PROVIDERS[0]) PROVIDERS[0].models = [process.env.LLM_MODEL];

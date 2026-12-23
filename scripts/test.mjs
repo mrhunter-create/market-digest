@@ -620,3 +620,45 @@ test("workflow truyền khoá của mọi nhà cung cấp vào bước tổng h�
     assert.match(yml, new RegExp(`${k}:\\s*\\$\\{\\{\\s*secrets\\.${k}`),
       `thiếu ${k} — khai báo secret trên GitHub thôi chưa đủ, phải truyền vào bước chạy`);
 });
+
+/* ─────────── 14. Công tắc chọn nhà cung cấp không được thành bẫy ─────────── */
+// Ngày 23/12: gõ "Cloudflare" viết hoa vào ô only làm PROVIDERS rỗng -> cả tầng LLM biến
+// mất -> bản tin ra không có tiếng Việt, không phân tích, không dự đoán, mà vẫn tự chấm
+// "đạt 3/3" vì bộ tự chẩn thấy không có nhà cung cấp thì bỏ qua các mục cần LLM.
+
+test("LLM_ONLY không phân biệt chữ hoa chữ thường", async () => {
+  for (const v of ["cloudflare", "Cloudflare", "CLOUDFLARE", " CloudFlare "]) {
+    await withProviders({ LLM_API_KEY: "k", CF_ACCOUNT_ID: "a", CF_API_TOKEN: "t", LLM_ONLY: v },
+      async m => assert.deepEqual(m.llmProviders(), ["cloudflare"], `"${v}" phải nhận ra`));
+  }
+});
+
+test("tên không nhận ra thì GIỮ cả chuỗi và kêu to, không tắt sạch", async () => {
+  await withProviders({ LLM_API_KEY: "k", CF_ACCOUNT_ID: "a", CF_API_TOKEN: "t", LLM_ONLY: "clouflare" },
+    async m => {
+      assert.deepEqual(m.llmProviders(), ["groq", "cloudflare"], "gõ sai không được làm mất nhà cung cấp");
+      assert.ok(m.llmConfigError(), "phải ghi lại lỗi cấu hình để bộ tự chẩn bắt");
+    });
+});
+
+test("có khoá mà không nhà cung cấp nào dùng được thì báo lỗi cấu hình", async () => {
+  // CF_API_TOKEN có nhưng thiếu CF_ACCOUNT_ID -> base rỗng -> bị loại
+  await withProviders({ LLM_API_KEY: "", GROQ_API_KEY: "", CF_API_TOKEN: "t", CF_ACCOUNT_ID: "" },
+    async m => {
+      assert.deepEqual(m.llmProviders(), []);
+      assert.ok(m.llmConfigError(), "có khoá mà không dùng được là cấu hình sai, phải báo");
+    });
+});
+
+test("không đặt khoá nào thì KHÔNG phải lỗi cấu hình", async () => {
+  await withProviders({ LLM_API_KEY: "", GROQ_API_KEY: "", CF_API_TOKEN: "", CF_ACCOUNT_ID: "", OPENROUTER_API_KEY: "" },
+    async m => assert.equal(m.llmConfigError(), null, "cố ý không dùng LLM là lựa chọn hợp lệ"));
+});
+
+test("bộ tự chẩn phải bắt lỗi cấu hình LLM, không được chấm 'đạt'", () => {
+  const d = healthyDigest();
+  d.meta.llmConfigError = 'LLM_ONLY="Cloudflare" không khớp nhà cung cấp nào';
+  const h = checkHealth(d, { llmEnabled: false });   // đúng tình huống 23/12
+  assert.ok(!h.ok, "cấu hình sai mà chấm đạt thì bộ tự chẩn vô dụng");
+  assert.ok(h.problems.some(p => /cấu hình/.test(p.label)));
+});

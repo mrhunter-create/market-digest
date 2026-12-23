@@ -13,7 +13,7 @@ const OWNER = "mrhunter-create";
 const REPO = "market-digest";
 const WORKFLOW = "digest.yml";
 
-async function dispatch(env, mode) {
+async function dispatch(env, mode, only = "") {
   const r = await fetch(
     `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`,
     {
@@ -24,7 +24,7 @@ async function dispatch(env, mode) {
         "user-agent": "market-digest-trigger",
         "content-type": "application/json",
       },
-      body: JSON.stringify({ ref: "main", inputs: { mode } }),
+      body: JSON.stringify({ ref: "main", inputs: { mode, only } }),
     },
   );
   // 204 = đã nhận. Mọi mã khác đều là lỗi cần biết.
@@ -44,14 +44,18 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname !== "/run") {
-      return new Response("Worker bấm nút bản tin.\n/run        chạy đầy đủ\n/run?mode=light  chỉ làm mới tin và giá\n", {
+      return new Response("Worker bấm nút bản tin.\n/run                     chạy đầy đủ\n/run?mode=light          chỉ làm mới tin và giá\n/run?only=cloudflare     ép dùng một nhà cung cấp LLM (groq/cloudflare/openrouter)\n", {
         headers: { "content-type": "text/plain; charset=utf-8" },
       });
     }
     const mode = url.searchParams.get("mode") === "light" ? "light" : "full";
+    // Ép một nhà cung cấp LLM: để kiểm chứng nhà mới (chạy thường thì nhà đầu còn khoẻ
+    // nên nhà sau không bao giờ được gọi), hoặc để né khi một nhà đang chập chờn.
+    const only = ["groq", "cloudflare", "openrouter"].includes(url.searchParams.get("only"))
+      ? url.searchParams.get("only") : "";
     try {
-      await dispatch(env, mode);
-      return new Response(`Đã yêu cầu GitHub chạy workflow (${mode}).\n`, {
+      await dispatch(env, mode, only);
+      return new Response(`Đã yêu cầu GitHub chạy workflow (${mode}${only ? `, chỉ ${only}` : ""}).\n`, {
         headers: { "content-type": "text/plain; charset=utf-8" },
       });
     } catch (e) {

@@ -186,6 +186,17 @@ async function main() {
   for (const st of edited.stories) st.afterClose = !weekend && !!(st.date && Date.parse(st.date) > closeUtc);
   if (edited.llm) console.log(`  ${edited.stories.length} tin sau biên tập (${edited.llm})`);
 
+  // Canary: thử nhẹ các nhà dự phòng để biết chúng CÒN SỐNG trước khi cần tới, thay vì
+  // phát hiện ra lúc nhà chính đã chết. Hỏng ở đây không ảnh hưởng gì tới bản tin.
+  let llmPing = null;
+  if (llmEnabled() && llmProviders().length > 1) {
+    llmPing = await pingProviders().catch(e => ({ _error: String(e.message).slice(0, 120) }));
+    for (const [id, r] of Object.entries(llmPing)) {
+      if (id === "_error") continue;
+      console.log(`  canary ${id}: ${r.ok ? `sống (${r.ms}ms${r.json === false ? ", không nhận json_object" : ""})` : `HỎNG — ${r.error}`}`);
+    }
+  }
+
   const digest = {
     id: sessionDate,
     sessionDate,
@@ -229,17 +240,6 @@ async function main() {
       marketOk: okCount,
     },
   };
-
-  // Canary: thử nhẹ các nhà dự phòng để biết chúng CÒN SỐNG trước khi cần tới, thay vì
-  // phát hiện ra lúc nhà chính đã chết. Hỏng ở đây không ảnh hưởng gì tới bản tin.
-  let llmPing = null;
-  if (llmEnabled() && llmProviders().length > 1) {
-    llmPing = await pingProviders().catch(e => ({ _error: String(e.message).slice(0, 120) }));
-    for (const [id, r] of Object.entries(llmPing)) {
-      if (id === "_error") continue;
-      console.log(`  canary ${id}: ${r.ok ? `sống (${r.ms}ms${r.json === false ? ", không nhận json_object" : ""})` : `HỎNG — ${r.error}`}`);
-    }
-  }
 
   // ── Sổ dự đoán ──
   // Chấm trước, ghi sau: nếu ghi trước thì dự đoán vừa tạo cho phiên tới có thể bị chính

@@ -719,3 +719,20 @@ test("dự phòng còn sống thì không báo gì", () => {
   d.meta.llmPing = { cloudflare: { ok: true, json: true, ms: 300 } };
   assert.ok(checkHealth(d).ok);
 });
+
+/* ─────────── 16. Thứ tự khai báo trong build.mjs ─────────── */
+// Lỗi thật 23/12: `let llmPing` đặt SAU `const digest = {...}` dùng nó. Cú pháp hợp lệ,
+// node --check sạch, 74 test đơn vị đạt — mà build vỡ ngay trên GitHub vì vùng chết của
+// let. Chốt chặn rẻ; chốt chặn thật là scripts/smoke.mjs, chạy build từ đầu tới cuối.
+test("biến dùng trong digest phải được khai báo trước khi dựng digest", async () => {
+  const { readFileSync } = await import("node:fs");
+  const src = readFileSync(new URL("./build.mjs", import.meta.url), "utf8");
+  const atDigest = src.indexOf("const digest = {");
+  assert.ok(atDigest > 0);
+  const head = src.slice(0, atDigest);
+  const body = src.slice(atDigest, src.indexOf("\n  };", atDigest));
+  for (const name of [...body.matchAll(/^\s{6}(\w+),$/gm)].map(m => m[1])) {
+    assert.ok(new RegExp(`\\b(let|const|var|function)\\s+${name}\\b`).test(head),
+      `"${name}" dùng trong digest nhưng không khai báo phía trên — vùng chết của let`);
+  }
+});

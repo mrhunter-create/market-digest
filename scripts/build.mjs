@@ -6,7 +6,7 @@ import { getNews, matchWatchlist, fetchTickerNews, matchThemes, matchMovers } fr
 import { getMovers } from "./movers.mjs";
 import { getCalendar } from "./calendar.mjs";
 import { computeSignals } from "./signals.mjs";
-import { editorialize, analyseMovers, llmEnabled, llmUsage, llmProviders, llmConfigError } from "./llm.mjs";
+import { editorialize, analyseMovers, llmEnabled, llmUsage, llmProviders, llmConfigError, pingProviders } from "./llm.mjs";
 import { CATEGORIES, FEEDS, TICKER_GROUPS, WATCHLIST, WATCH_GROUPS } from "./sources.mjs";
 import { checkHealth } from "./health.mjs";
 import { recordCalls, scoreLedger, pruneLedger, scoreboard } from "./predictions.mjs";
@@ -223,11 +223,23 @@ async function main() {
       llmUsage: llmUsage(),
       llmProviders: llmProviders(),
       llmConfigError: llmConfigError(),
+      llmPing,
       mode: MODE,
       llmError: edited.llmError || null,
       marketOk: okCount,
     },
   };
+
+  // Canary: thử nhẹ các nhà dự phòng để biết chúng CÒN SỐNG trước khi cần tới, thay vì
+  // phát hiện ra lúc nhà chính đã chết. Hỏng ở đây không ảnh hưởng gì tới bản tin.
+  let llmPing = null;
+  if (llmEnabled() && llmProviders().length > 1) {
+    llmPing = await pingProviders().catch(e => ({ _error: String(e.message).slice(0, 120) }));
+    for (const [id, r] of Object.entries(llmPing)) {
+      if (id === "_error") continue;
+      console.log(`  canary ${id}: ${r.ok ? `sống (${r.ms}ms${r.json === false ? ", không nhận json_object" : ""})` : `HỎNG — ${r.error}`}`);
+    }
+  }
 
   // ── Sổ dự đoán ──
   // Chấm trước, ghi sau: nếu ghi trước thì dự đoán vừa tạo cho phiên tới có thể bị chính

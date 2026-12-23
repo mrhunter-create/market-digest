@@ -109,6 +109,52 @@ function addUsage(id, u) {
 }
 export const llmUsage = () => Object.fromEntries(usage);
 
+// --- Canary: mỗi lần chạy thử gọi NHẸ các nhà cung cấp dự phòng -------------------
+// Vì sao: nhà dự phòng chỉ được gọi khi nhà chính chết, nên nếu nó hỏng thì ta chỉ phát
+// hiện đúng vào lúc tệ nhất. Công tắc bấm tay không giải quyết được — nó chỉ kiểm tra
+// khi có người nhớ ra mà bấm. Đây là phép thử tự động mỗi phiên.
+// Rất rẻ: khoảng 40 token vào, 5 token ra cho mỗi nhà — chưa tới 1% hạn mức ngày.
+export async function pingProviders() {
+  const out = {};
+  for (const prov of PROVIDERS.slice(1)) {        // nhà đầu tiên đã được dùng thật rồi
+    const model = prov.models[0];
+    const t0 = Date.now();
+    try {
+      const r = await fetch(`${prov.base}/chat/completions`, {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: `Bearer ${prov.key}` },
+        body: JSON.stringify({
+          model,
+          messages: [{ role: "user", content: 'Trả về đúng JSON này, không thêm gì: {"ok":1}' }],
+          max_tokens: 16, temperature: 0,
+          response_format: { type: "json_object" },
+        }),
+        signal: AbortSignal.timeout(30000),
+      });
+      const body = await r.text();
+      if (!r.ok) {
+        // Thử lại không dùng chế độ JSON: biết được nhà này sống nhưng không nhận json_object.
+        const r2 = await fetch(`${prov.base}/chat/completions`, {
+          method: "POST",
+          headers: { "content-type": "application/json", authorization: `Bearer ${prov.key}` },
+          body: JSON.stringify({ model, messages: [{ role: "user", content: "Nói: ok" }], max_tokens: 16 }),
+          signal: AbortSignal.timeout(30000),
+        });
+        out[prov.id] = r2.ok
+          ? { ok: true, json: false, ms: Date.now() - t0, model, note: "sống, nhưng KHÔNG nhận json_object" }
+          : { ok: false, ms: Date.now() - t0, model, error: `HTTP ${r.status} — ${body.slice(0, 110)}` };
+      } else {
+        const j = JSON.parse(body);
+        addUsage(prov.id, j?.usage);
+        out[prov.id] = { ok: true, json: true, ms: Date.now() - t0, model };
+      }
+    } catch (e) {
+      out[prov.id] = { ok: false, ms: Date.now() - t0, model, error: String(e.message).slice(0, 110) };
+    }
+  }
+  return out;
+}
+
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // --- Chặn treo ---------------------------------------------------------------

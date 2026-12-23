@@ -662,3 +662,60 @@ test("bộ tự chẩn phải bắt lỗi cấu hình LLM, không được chấ
   assert.ok(!h.ok, "cấu hình sai mà chấm đạt thì bộ tự chẩn vô dụng");
   assert.ok(h.problems.some(p => /cấu hình/.test(p.label)));
 });
+
+/* ─────────── 15. Canary: tự kiểm nhà dự phòng mỗi phiên ─────────── */
+// Nhà dự phòng chỉ được gọi khi nhà chính chết, nên nếu nó hỏng thì ta chỉ phát hiện
+// đúng vào lúc tệ nhất. Công tắc bấm tay không giải quyết được — nó chỉ kiểm tra khi có
+// người nhớ ra mà bấm, và chính nó vừa là nguồn gây lỗi (gõ hoa một chữ là tắt sạch).
+
+test("canary phát hiện nhà dự phòng còn sống hay đã hỏng", async () => {
+  const alive = await fakeLLM((res, body) => okReply(res, body));
+  const broken = await fakeLLM(res => { res.writeHead(401); res.end("Unauthorized"); });
+  try {
+    await withProviders({ LLM_API_KEY: "k", CF_ACCOUNT_ID: "a", CF_API_TOKEN: "t", CF_BASE_URL: alive.url,
+      OPENROUTER_API_KEY: "o", OR_BASE_URL: broken.url }, async m => {
+      const p = await m.pingProviders();
+      assert.equal(p.cloudflare.ok, true);
+      assert.equal(p.openrouter.ok, false);
+      assert.match(p.openrouter.error, /401/);
+    });
+  } finally { alive.close(); broken.close(); }
+});
+
+test("canary KHÔNG thử nhà cung cấp chính (nó vừa được dùng thật rồi)", async () => {
+  const srv = await fakeLLM((res, body) => okReply(res, body));
+  try {
+    await withProviders({ LLM_API_KEY: "k", LLM_BASE_URL: srv.url, CF_API_TOKEN: "", CF_ACCOUNT_ID: "" },
+      async m => assert.deepEqual(await m.pingProviders(), {}, "chỉ có một nhà thì không cần canary"));
+  } finally { srv.close(); }
+});
+
+test("canary nhận ra nhà sống nhưng không hỗ trợ json_object", async () => {
+  // Chính là điều chưa xác minh được với Cloudflare: tài liệu không nói rõ.
+  const srv = await fakeLLM((res, body) => {
+    if (body.response_format) { res.writeHead(400); res.end("response_format not supported"); }
+    else okReply(res, body);
+  });
+  try {
+    await withProviders({ LLM_API_KEY: "k", CF_ACCOUNT_ID: "a", CF_API_TOKEN: "t", CF_BASE_URL: srv.url },
+      async m => {
+        const p = await m.pingProviders();
+        assert.equal(p.cloudflare.ok, true, "vẫn phải coi là sống");
+        assert.equal(p.cloudflare.json, false, "và phải ghi rõ là không nhận json_object");
+      });
+  } finally { srv.close(); }
+});
+
+test("bộ tự chẩn báo khi nhà dự phòng hỏng", () => {
+  const d = healthyDigest();
+  d.meta.llmPing = { cloudflare: { ok: false, error: "HTTP 401" } };
+  const h = checkHealth(d);
+  assert.ok(!h.ok, "dự phòng hỏng phải thấy được TRƯỚC khi cần tới nó");
+  assert.ok(h.problems.some(p => /dự phòng/.test(p.label)));
+});
+
+test("dự phòng còn sống thì không báo gì", () => {
+  const d = healthyDigest();
+  d.meta.llmPing = { cloudflare: { ok: true, json: true, ms: 300 } };
+  assert.ok(checkHealth(d).ok);
+});

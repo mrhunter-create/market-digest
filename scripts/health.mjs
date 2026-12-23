@@ -83,6 +83,16 @@ export function checkHealth(digest, { llmEnabled = true, expectedGroups = 6 } = 
   const cfg = digest.meta?.llmConfigError;
   if (cfg) add("cấu hình LLM", false, String(cfg).slice(0, 90), "đúng");
 
+  // Nhà dự phòng chết thì chưa ảnh hưởng bản tin hôm nay, nhưng phải thấy được — nếu
+  // không thì tới lúc nhà chính hết hạn mức mới biết là đã quá muộn.
+  const ping = digest.meta?.llmPing;
+  if (ping && !ping._error) {
+    const broken = Object.entries(ping).filter(([, r]) => !r.ok).map(([id]) => id);
+    const names = Object.keys(ping);
+    if (names.length) add("nhà cung cấp dự phòng", broken.length === 0,
+      broken.length ? `${broken.join(", ")} hỏng` : `${names.join(", ")} còn sống`, "còn sống");
+  }
+
   const mk = digest.meta?.marketOk ?? 0;
   add("mã lấy được giá", mk >= 40, mk, ">= 40");
 

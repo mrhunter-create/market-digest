@@ -549,3 +549,45 @@ test("không có khoá nào thì không có nhà cung cấp nào, bản tin vẫ
     async m => { assert.equal(m.llmEnabled(), false); return edit(m); });
   assert.equal(r.verdict, null, "không có LLM thì bản tin vẫn ra, chỉ là không có phân tích");
 });
+
+/* ─────────── 13. Tự chẩn phải đo hậu quả, không đo chuỗi lỗi ─────────── */
+// Ngày 23/12: một lô tin lỗi JSON rồi hệ thống tự thử lại thành công. Nội dung đầy đủ
+// (22/22 tiếng Việt, 24/24 điểm nóng), vậy mà bản tin bị đánh hỏng, bước báo động làm
+// đỏ job build, và vì một bước hỏng chặn các bước sau nên CẢ TRANG không được cập nhật.
+
+test("lỗi LLM thoáng qua đã tự khắc phục thì không tính là hỏng", () => {
+  const d = healthyDigest();
+  d.meta.llmError = "tin 1/3/openai/gpt-oss-120b: Expected ',' or ']' after array element";
+  const h = checkHealth(d);
+  assert.ok(h.ok, `một lô lỗi rồi tự hồi phục không phải bản tin tàn tật: ${JSON.stringify(h.problems)}`);
+});
+
+test("nhưng lỗi hết hạn mức thì vẫn phải báo động", () => {
+  const d = healthyDigest();
+  d.meta.llmError = "phân tích: bỏ qua — groq: hết hạn mức ngày";
+  assert.ok(!checkHealth(d).ok, "hết hạn mức là lỗi hệ thống, phải báo");
+});
+
+test("nhiều lượt cùng hỏng thì vẫn phải báo động", () => {
+  const d = healthyDigest();
+  d.meta.llmError = ["a: hỏng", "b: hỏng", "c: hỏng"].join(" | ");
+  assert.ok(!checkHealth(d).ok, "3 lượt hỏng không còn là chuyện ngẫu nhiên");
+});
+
+test("nội dung thiếu thật thì vẫn bị bắt, dù không có lỗi LLM nào", () => {
+  const d = healthyDigest();
+  d.watchGroups = []; d.meta.llmError = null;
+  assert.ok(!checkHealth(d).ok, "nới lỏng lỗi LLM không được làm mù các mục đo nội dung");
+});
+
+test("bước báo động KHÔNG được nằm trong job build (nó chặn việc đăng trang)", async () => {
+  const yml = await import("node:fs").then(m => m.promises.readFile(".github/workflows/digest.yml", "utf8"));
+  // Bỏ dòng chú thích trước khi so, nếu không chính lời giải thích đặt ngay trên job
+  // alert lại bị tính là một bước nằm trong build.
+  const code = yml.split("\n").filter(l => !/^\s*#/.test(l)).join("\n");
+  const build = code.slice(code.indexOf("  build:"), code.indexOf("  alert:"));
+  assert.ok(!/Báo động|tự chẩn của bản tin/i.test(build),
+    "một bước thất bại chặn mọi bước sau nó -> trang không được cập nhật (đã xảy ra 23/12)");
+  assert.match(yml, /^  alert:$/m, "phải có job alert riêng");
+  assert.match(yml, /needs: build/, "job alert phải chạy sau build");
+});

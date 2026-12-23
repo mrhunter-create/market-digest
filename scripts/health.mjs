@@ -64,8 +64,18 @@ export function checkHealth(digest, { llmEnabled = true, expectedGroups = 6 } = 
   }
 
   // --- Hạ tầng ---
+  // Đo HẬU QUẢ, không đo sự tồn tại của chuỗi lỗi. Ngày 23/12 một lô tin lỗi JSON rồi
+  // hệ thống tự thử lại thành công; các mục trên đều đạt, nội dung đầy đủ — vậy mà bản
+  // tin bị đánh là hỏng và cả trang không được cập nhật. Một lỗi thoáng qua đã được khắc
+  // phục là chuyện bình thường, không phải bản tin tàn tật.
+  // Chỉ báo động khi lỗi mang tính HỆ THỐNG: hết hạn mức, hết thời gian, hoặc nhiều lượt
+  // cùng hỏng (3 lượt trở lên nghĩa là không còn là chuyện ngẫu nhiên).
   const err = digest.meta?.llmError;
-  add("lỗi LLM", !err, err ? String(err).slice(0, 80) : "không", "không");
+  const nErr = err ? String(err).split(" | ").filter(Boolean).length : 0;
+  const systemic = err && /hạn mức|quota|hết thời gian|không có nhà cung cấp/i.test(String(err));
+  if (!err) add("lỗi LLM", true, "không", "không");
+  else if (systemic || nErr >= 3) add("lỗi LLM", false, `${nErr} lượt — ${String(err).slice(0, 70)}`, "không");
+  else add("lỗi LLM", null, `${nErr} lượt, đã tự khắc phục`, "bỏ qua nếu nội dung vẫn đủ");
   const mk = digest.meta?.marketOk ?? 0;
   add("mã lấy được giá", mk >= 40, mk, ">= 40");
 

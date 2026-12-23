@@ -6,7 +6,7 @@ import { getNews, matchWatchlist, fetchTickerNews, matchThemes, matchMovers } fr
 import { getMovers } from "./movers.mjs";
 import { getCalendar } from "./calendar.mjs";
 import { computeSignals } from "./signals.mjs";
-import { editorialize, analyseMovers, llmEnabled } from "./llm.mjs";
+import { editorialize, analyseMovers, llmEnabled, llmUsage, llmProviders } from "./llm.mjs";
 import { CATEGORIES, FEEDS, TICKER_GROUPS, WATCHLIST, WATCH_GROUPS } from "./sources.mjs";
 import { checkHealth } from "./health.mjs";
 import { recordCalls, scoreLedger, pruneLedger, scoreboard } from "./predictions.mjs";
@@ -216,6 +216,10 @@ async function main() {
       relevant: news.relevant,
       published: edited.stories.length,
       llm: edited.llm,
+      // Đo thật lượng token tiêu thụ theo từng nhà cung cấp: không đo thì không biết
+      // còn cách hạn mức miễn phí bao xa, và tuần trước đã trả giá đúng vì chuyện đó.
+      llmUsage: llmUsage(),
+      llmProviders: llmProviders(),
       mode: MODE,
       llmError: edited.llmError || null,
       marketOk: okCount,

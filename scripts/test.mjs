@@ -442,3 +442,110 @@ test("WSJ đi đường trực tiếp, không còn vòng qua Google News", () =>
   assert.ok(FEEDS.some(f => f.id === "wsj-mkt"), "thiếu WSJ trực tiếp");
   assert.ok(!FEEDS.some(f => f.id === "gn-wsj"), "vẫn còn đường vòng gn-wsj");
 });
+
+/* ─────────── 12. Chuỗi nhiều nhà cung cấp LLM ─────────── */
+// Sự cố tệ nhất từng gặp: hết hạn mức token/NGÀY của Groq -> bản tin treo 6 tiếng rồi ra
+// tay trắng, vì chỉ có một chỗ để gọi. Các test dưới đây chứng minh nay nó rơi sang nhà
+// cung cấp kế tiếp thay vì chết cả bản tin.
+
+import { createServer } from "node:http";
+
+// Server giả: trả theo kịch bản, đếm số lượt bị gọi, tự đóng khi xong.
+async function fakeLLM(handler) {
+  const srv = createServer((req, res) => {
+    let body = "";
+    req.on("data", d => body += d);
+    req.on("end", () => { srv.hits++; handler(res, JSON.parse(body || "{}"), srv.hits); });
+  });
+  srv.hits = 0;
+  await new Promise(r => srv.listen(0, "127.0.0.1", r));
+  srv.url = `http://127.0.0.1:${srv.address().port}/v1`;
+  return srv;
+}
+const okReply = (res, body) => {
+  res.writeHead(200, { "content-type": "application/json" });
+  res.end(JSON.stringify({ model: body.model, usage: { prompt_tokens: 120, completion_tokens: 60 },
+    choices: [{ message: { content: JSON.stringify({ verdict: "xong", chains: [], overlooked: [], ahead: "x", calls: [] }) } }] }));
+};
+const quotaReply = res => {
+  res.writeHead(429, { "content-type": "application/json" });
+  res.end(JSON.stringify({ error: { message: "Rate limit reached: tokens per day (TPD) exceeded" } }));
+};
+
+async function withProviders(env, fn) {
+  const saved = { ...process.env };
+  Object.assign(process.env, env, { LLM_GAP_MS: "0" });
+  try { return await fn(await import(`./llm.mjs?p=${Math.random()}`)); }
+  finally {
+    for (const k of Object.keys(env)) {
+      if (saved[k] === undefined) delete process.env[k]; else process.env[k] = saved[k];
+    }
+  }
+}
+const edit = m => m.editorialize({ market: [], stories: [], calendar: { date: "2026-12-24", economic: [], earnings: [] },
+  signals: [], watch: [], groups: [], skipDeep: true, groupNews: {}, sessionDate: "2026-12-24" });
+
+test("hết hạn mức ngày ở nhà thứ nhất thì rơi sang nhà thứ hai", async () => {
+  const A = await fakeLLM(quotaReply);        // Groq: hết hạn mức ngày
+  const B = await fakeLLM(okReply);           // Cloudflare: bình thường
+  try {
+    const r = await withProviders({
+      LLM_API_KEY: "a", LLM_BASE_URL: A.url,
+      CF_API_TOKEN: "b", CF_BASE_URL: B.url, CF_ACCOUNT_ID: "acct",
+    }, async m => {
+      assert.deepEqual(m.llmProviders(), ["groq", "cloudflare"]);
+      return edit(m);
+    });
+    assert.equal(r.verdict, "xong", "phải lấy được kết quả từ nhà thứ hai");
+    assert.equal(A.hits, 1, "nhà hết hạn mức chỉ bị gọi MỘT lần rồi bỏ, không thử hết model của nó");
+    assert.ok(B.hits >= 1, "nhà thứ hai phải được gọi");
+  } finally { A.close(); B.close(); }
+});
+
+test("cả hai nhà đều hết hạn mức thì báo lỗi, không treo", async () => {
+  const A = await fakeLLM(quotaReply);
+  const B = await fakeLLM(quotaReply);
+  try {
+    const r = await withProviders({
+      LLM_API_KEY: "a", LLM_BASE_URL: A.url,
+      CF_API_TOKEN: "b", CF_BASE_URL: B.url, CF_ACCOUNT_ID: "acct",
+    }, edit);
+    assert.equal(r.verdict, null);
+    assert.ok(r.llmError, "phải ghi lại lỗi để bộ tự chẩn bắt được");
+    assert.equal(A.hits, 1); assert.equal(B.hits, 1);
+  } finally { A.close(); B.close(); }
+});
+
+test("một nhà hết hạn mức thì KHÔNG bị gọi lại ở các lượt sau", async () => {
+  const A = await fakeLLM(quotaReply);
+  const B = await fakeLLM(okReply);
+  try {
+    await withProviders({
+      LLM_API_KEY: "a", LLM_BASE_URL: A.url,
+      CF_API_TOKEN: "b", CF_BASE_URL: B.url, CF_ACCOUNT_ID: "acct",
+    }, async m => {
+      // skipDeep:false -> nhiều lượt gọi hơn
+      await m.editorialize({ market: [], stories: [{ title: "t", link: "l", source: "s", sourceId: "x", category: "policy", score: 9 }],
+        calendar: { date: "2026-12-24", economic: [], earnings: [] }, signals: [], watch: [], groups: [],
+        skipDeep: false, groupNews: {}, sessionDate: "2026-12-24" });
+    });
+    assert.equal(A.hits, 1, `nhà chết bị gọi lại ${A.hits} lần — mỗi lượt phí một vòng chờ`);
+    assert.ok(B.hits >= 2, "các lượt sau phải đi thẳng sang nhà còn sống");
+  } finally { A.close(); B.close(); }
+});
+
+test("đếm được token thực tiêu thụ theo từng nhà cung cấp", async () => {
+  const B = await fakeLLM(okReply);
+  try {
+    const u = await withProviders({ CF_API_TOKEN: "b", CF_BASE_URL: B.url, CF_ACCOUNT_ID: "acct" },
+      async m => { await edit(m); return m.llmUsage(); });
+    assert.ok(u.cloudflare, "phải ghi lượng dùng cho cloudflare");
+    assert.ok(u.cloudflare.out > 0, "không đo thì không biết có vừa hạn mức miễn phí không");
+  } finally { B.close(); }
+});
+
+test("không có khoá nào thì không có nhà cung cấp nào, bản tin vẫn ra", async () => {
+  const r = await withProviders({ LLM_API_KEY: "", GROQ_API_KEY: "", CF_API_TOKEN: "", OPENROUTER_API_KEY: "" },
+    async m => { assert.equal(m.llmEnabled(), false); return edit(m); });
+  assert.equal(r.verdict, null, "không có LLM thì bản tin vẫn ra, chỉ là không có phân tích");
+});

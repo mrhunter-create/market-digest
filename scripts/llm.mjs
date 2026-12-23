@@ -13,16 +13,67 @@
 //                    bao lâu, ai được/mất, tiếp theo
 // Không lưu gì qua ngày: mỗi sáng tự nối tin của chính ngày đó.
 
-const BASE = process.env.LLM_BASE_URL || "https://api.groq.com/openai/v1";
-const KEY  = process.env.LLM_API_KEY  || process.env.GROQ_API_KEY || "";
+// --- Chuỗi nhà cung cấp ------------------------------------------------------
+// Vì sao nhiều nhà cung cấp: sự cố tệ nhất từng gặp là hết hạn mức token/NGÀY của Groq —
+// bản tin treo 6 tiếng rồi ra tay trắng, vì chỉ có một chỗ để gọi. Nay hết hạn mức ở một
+// nơi thì rơi sang nơi kế tiếp, không chết cả bản tin.
+//
+// Tất cả đều dùng giao thức OpenAI-compatible nên chỉ khác base URL, khoá và tên model.
+// Nhà cung cấp nào KHÔNG có khoá thì tự bỏ qua — thêm được bao nhiêu thì chắc bấy nhiêu.
+//
+// Hạn mức miễn phí (tra tài liệu chính thức 24/12/2026):
+//   Groq        200.000 token/ngày, 8.000 token/phút
+//   Cloudflare  10.000 Neuron/ngày, reset 00:00 UTC. gpt-oss-120b tốn 31.818 neuron/triệu
+//               token vào và 68.182/triệu token ra -> khoảng 147k token ra mỗi ngày.
+//   OpenRouter  50 lượt gọi/ngày với model đuôi :free (20 lượt/phút)
+const CF_ACCOUNT = process.env.CF_ACCOUNT_ID || "";
 
-// Nhà cung cấp hay khai tử model (llama-3.3-70b-versatile bị Groq gỡ 16/08/2026),
-// nên thử lần lượt vài model thay vì chết cứng vào một cái.
-const MODELS = process.env.LLM_MODEL
-  ? [process.env.LLM_MODEL]
-  : ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b", "llama-3.1-8b-instant"];
+const PROVIDERS = [
+  {
+    id: "groq",
+    base: process.env.LLM_BASE_URL || "https://api.groq.com/openai/v1",
+    key: process.env.LLM_API_KEY || process.env.GROQ_API_KEY || "",
+    tpm: Number(process.env.LLM_TPM || 8000),
+    models: ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b", "llama-3.1-8b-instant"],
+  },
+  {
+    id: "cloudflare",
+    // CF_BASE_URL để trỏ qua AI Gateway của Cloudflare (có bộ nhớ đệm, thống kê), hoặc để kiểm thử.
+    base: process.env.CF_BASE_URL || (CF_ACCOUNT ? `https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT}/ai/v1` : ""),
+    key: process.env.CF_API_TOKEN || "",
+    tpm: Number(process.env.CF_TPM || 20000),   // Cloudflare chặn theo neuron/ngày, không theo phút
+    models: ["@cf/openai/gpt-oss-120b", "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+             "@cf/openai/gpt-oss-20b", "@cf/qwen/qwen3.8-27b"],
+  },
+  {
+    id: "openrouter",
+    base: process.env.OR_BASE_URL || "https://openrouter.ai/api/v1",
+    key: process.env.OPENROUTER_API_KEY || "",
+    tpm: Number(process.env.OR_TPM || 20000),
+    models: (process.env.OR_MODELS || "openai/gpt-oss-120b:free,meta-llama/llama-3.3-70b-instruct:free")
+      .split(",").map(x => x.trim()).filter(Boolean),
+  },
+].filter(p => p.key && p.base);
 
-export const llmEnabled = () => !!KEY;
+// LLM_MODEL ép dùng đúng một model, chỉ trên nhà cung cấp đầu tiên — để gỡ lỗi.
+if (process.env.LLM_MODEL && PROVIDERS[0]) PROVIDERS[0].models = [process.env.LLM_MODEL];
+
+// Nhà cung cấp đã hết hạn mức trong lần chạy này: id -> lý do. Trước đây là một biến
+// chung cho cả hệ thống, nên một nhà cung cấp hết quota là tắt luôn mọi lượt gọi.
+const dead = new Map();
+
+export const llmEnabled = () => PROVIDERS.length > 0;
+export const llmProviders = () => PROVIDERS.map(p => p.id);
+
+// Đếm token thực tiêu thụ, theo nhà cung cấp — không đo thì không biết có vừa hạn mức không.
+const usage = new Map();
+function addUsage(id, u) {
+  if (!u) return;
+  const cur = usage.get(id) || { calls: 0, in: 0, out: 0 };
+  cur.calls++; cur.in += u.prompt_tokens || 0; cur.out += u.completion_tokens || 0;
+  usage.set(id, cur);
+}
+export const llmUsage = () => Object.fromEntries(usage);
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -35,14 +86,12 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const MAX_WAIT_MS = Number(process.env.LLM_MAX_WAIT_MS || 150000);
 const LLM_BUDGET_MS = Number(process.env.LLM_BUDGET_MS || 25 * 60 * 1000);
 const LLM_START = Date.now();
-let quotaDead = null;   // lý do, khi hạn mức ngày đã cạn
 const llmLeft = () => LLM_BUDGET_MS - (Date.now() - LLM_START);
 
 
 // Groq gói miễn phí: 8.000 token/PHÚT, và max_tokens (đầu ra dự trữ) ĐƯỢC TÍNH VÀO hạn
 // mức đó cùng với đầu vào. Lượt dịch cũ xin 24.000 token đầu ra nên bị 413 ngay khi gửi,
 // bất kể prompt dài bao nhiêu. Giữ (đầu vào ước tính + max_tokens) <= ~6.500 cho an toàn.
-const TPM = Number(process.env.LLM_TPM || 8000);
 const estTokens = text => Math.ceil(text.length / 3);   // tiếng Việt + Anh trộn, xấp xỉ
 
 const RULES = `Nguyên tắc bắt buộc:
@@ -191,7 +240,9 @@ ${RULES}`;
 
 function linkPrompt(stories, market, signals, watch, sessionDate, weekend) {
   const list = stories.slice(0, 18).map((s, i) =>
-    `[${i + 1}] (${s.sources[0]}) ${s.title}${s.summary ? " — " + s.summary.slice(0, 110) : ""}`).join("\n");
+    // s.sources?.[0] chứ không phải s.sources[0]: thiếu một trường thì chỉ mất tên nguồn
+    // trong prompt, không được ném lỗi ra ngoài làm hỏng cả lượt biên tập.
+    `[${i + 1}] (${s.sources?.[0] || s.source || "?"}) ${s.title}${s.summary ? " — " + s.summary.slice(0, 110) : ""}`).join("\n");
   return `${weekend ? "CUỐI TUẦN" : "PHIÊN"}: ${sessionDate}
 
 SỐ LIỆU:
@@ -435,7 +486,7 @@ export async function analyseMovers(movers, session) {
   const out = new Map();
   const errors = [];
   let model = null;
-  if (!KEY || !movers.length) return { out, errors, model };
+  if (!llmEnabled() || !movers.length) return { out, errors, model };
   // Trước đây gửi CẢ 40 mã trong một lượt với trần đầu ra 3.000 token: mô hình trả được
   // khoảng 8 mục thì hết chỗ, nên nhóm Giảm sâu / Ngoài giờ / Dao động trống trơn mà
   // log không báo lỗi gì. Chia lô như các lượt khác; lô nào hỏng thì chỉ mất lô đó.
@@ -467,15 +518,15 @@ function extractJson(text) {
   return JSON.parse(raw.slice(start, end + 1));
 }
 
-async function callModel(model, system, user, maxTokens, jsonMode = true) {
+async function callModel(prov, model, system, user, maxTokens, jsonMode = true) {
   // Cắt max_tokens cho vừa hạn mức phút, chừa 1.500 token biên an toàn.
-  const room = TPM - estTokens(system) - estTokens(user) - 1500;
+  const room = prov.tpm - estTokens(system) - estTokens(user) - 1500;
   let budget = Math.max(800, Math.min(maxTokens, room));
   // Gói miễn phí giới hạn token/phút: 429 thì chờ, 413 thì hạ ngân sách rồi thử lại.
   for (let attempt = 0; attempt < 3; attempt++) {
-    const r = await fetch(`${BASE}/chat/completions`, {
+    const r = await fetch(`${prov.base}/chat/completions`, {
       method: "POST",
-      headers: { "content-type": "application/json", authorization: `Bearer ${KEY}` },
+      headers: { "content-type": "application/json", authorization: `Bearer ${prov.key}` },
       body: JSON.stringify({
         model,
         messages: [{ role: "system", content: system }, { role: "user", content: user }],
@@ -488,11 +539,14 @@ async function callModel(model, system, user, maxTokens, jsonMode = true) {
       const body = await r.text().catch(() => "");
       const wait = Number(r.headers.get("retry-after")) * 1000 || 65000;
       // "tokens per day" / TPD, hoặc một khoảng chờ dài bất thường = hết hạn mức ngày.
-      if (/per day|\bTPD\b/i.test(body) || wait > MAX_WAIT_MS) {
-        quotaDead = /per day|\bTPD\b/i.test(body)
-          ? "hết hạn mức token/ngày của Groq"
-          : `Groq yêu cầu chờ ${Math.round(wait / 1000)}s — coi như hết hạn mức ngày`;
-        throw new Error(quotaDead);
+      // Hết hạn mức NGÀY: đánh dấu riêng nhà cung cấp này rồi rơi sang nhà kế tiếp.
+      // Trước đây đặt một cờ chung nên một nhà hết quota là tắt luôn mọi lượt gọi.
+      if (/per day|\bTPD\b|daily limit|neuron/i.test(body) || wait > MAX_WAIT_MS) {
+        const why = /per day|\bTPD\b|daily limit|neuron/i.test(body)
+          ? `${prov.id}: hết hạn mức ngày`
+          : `${prov.id}: yêu cầu chờ ${Math.round(wait / 1000)}s — coi như hết hạn mức ngày`;
+        dead.set(prov.id, why);
+        throw new Error(why);
       }
       if (wait > llmLeft()) throw new Error("hết thời gian dành cho LLM");
       console.warn(`    429 — chờ ${Math.round(wait / 1000)}s rồi thử lại`);
@@ -510,11 +564,18 @@ async function callModel(model, system, user, maxTokens, jsonMode = true) {
       // tự bóc JSON thường vẫn lấy được kết quả, thay vì tụt xuống model yếu hơn.
       if (r.status === 400 && jsonMode && /(validate|generate) JSON/i.test(body)) {
         console.warn("    400 JSON — thử lại không dùng chế độ json_object");
-        return callModel(model, system, user, budget, false);
+        return callModel(prov, model, system, user, budget, false);
+      }
+      // Cloudflare trả 403 kèm chữ "neuron"/"quota" khi hết phần miễn phí trong ngày.
+      if ((r.status === 403 || r.status === 402) && /neuron|quota|limit|credit/i.test(body)) {
+        const why = `${prov.id}: hết phần miễn phí trong ngày`;
+        dead.set(prov.id, why);
+        throw new Error(why);
       }
       throw new Error(`HTTP ${r.status} — ${body.slice(0, 160)}`);
     }
     const j = await r.json();
+    addUsage(prov.id, j?.usage);
     const text = j?.choices?.[0]?.message?.content;
     if (!text) throw new Error("phản hồi rỗng");
     return extractJson(text);
@@ -524,18 +585,31 @@ async function callModel(model, system, user, maxTokens, jsonMode = true) {
 
 async function callWithFallback(tag, system, user, maxTokens) {
   const errors = [];
-  if (quotaDead) return { out: null, model: null, errors: [`${tag}: bỏ qua — ${quotaDead}`] };
+  // Thử lần lượt: nhà cung cấp 1 với từng model của nó, rồi nhà cung cấp 2... Nhà nào đã
+  // hết hạn mức trong lần chạy này thì bỏ qua ngay, không gọi phí thời gian.
+  const live = PROVIDERS.filter(p => !dead.has(p.id));
+  if (!live.length) {
+    const why = [...dead.values()].join("; ") || "không có nhà cung cấp nào";
+    return { out: null, model: null, errors: [`${tag}: bỏ qua — ${why}`] };
+  }
   if (llmLeft() <= 0) return { out: null, model: null, errors: [`${tag}: bỏ qua — hết thời gian dành cho LLM`] };
-  for (const model of MODELS) {
-    if (quotaDead) { errors.push(`${tag}: dừng — ${quotaDead}`); break; }
-    try {
-      const out = await callModel(model, system, user, maxTokens);
-      console.log(`  ${tag} · ${model}: ok`);
-      return { out, model, errors };
-    } catch (e) {
-      console.warn(`  ! ${tag} · ${model}: ${e.message}`);
-      errors.push(`${tag}/${model}: ${e.message}`);
+
+  for (const prov of live) {
+    if (dead.has(prov.id)) continue;
+    for (const model of prov.models) {
+      if (dead.has(prov.id)) break;           // model trước vừa làm lộ ra hết hạn mức
+      if (llmLeft() <= 0) { errors.push(`${tag}: hết thời gian dành cho LLM`); return { out: null, model: null, errors }; }
+      try {
+        const out = await callModel(prov, model, system, user, maxTokens);
+        console.log(`  ${tag} · ${prov.id}/${model}: ok`);
+        return { out, model: `${prov.id}/${model}`, errors };
+      } catch (e) {
+        console.warn(`  ! ${tag} · ${prov.id}/${model}: ${e.message}`);
+        errors.push(`${tag}/${prov.id}/${model}: ${e.message}`);
+      }
     }
+    if (dead.has(prov.id) && live.indexOf(prov) < live.length - 1)
+      console.warn(`  → ${dead.get(prov.id)}, chuyển sang nhà cung cấp kế tiếp`);
   }
   return { out: null, model: null, errors };
 }
@@ -595,7 +669,7 @@ function cleanFeature(f, links) {
  */
 export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false, skipDeep = false, phase = null }) {
   const bare = { verdict: null, chains: [], overlooked: [], ahead: null, calls: [], stories, watch, watchGroups: [], links: [], feature: null, llm: null, llmError: null };
-  if (!KEY) return bare;
+  if (!llmEnabled()) return bare;
 
   // Trước đây tin danh mục cũng đi qua lượt biên tập, chỉ để lấy mỗi tiêu đề tiếng Việt:
   // 85 bài / 9 lô, trong khi chỉ 28 bài lên mục Tin. Hai phần ba token của lượt này chi

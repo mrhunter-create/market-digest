@@ -591,3 +591,32 @@ test("bước báo động KHÔNG được nằm trong job build (nó chặn vi�
   assert.match(yml, /^  alert:$/m, "phải có job alert riêng");
   assert.match(yml, /needs: build/, "job alert phải chạy sau build");
 });
+
+test("nhà cung cấp không nhận json_object thì tự lui về JSON thường", async () => {
+  // Tài liệu Cloudflare không nói rõ có hỗ trợ response_format hay không, mà cả hệ thống
+  // phụ thuộc vào JSON. Mỗi nơi lại báo lỗi một kiểu, nên phải nhận diện rộng.
+  let withJson = 0, withoutJson = 0;
+  const srv = await fakeLLM((res, body) => {
+    if (body.response_format) {
+      withJson++;
+      res.writeHead(400, { "content-type": "application/json" });
+      res.end(JSON.stringify({ error: { message: "response_format is not supported by this model" } }));
+    } else {
+      withoutJson++;
+      okReply(res, body);
+    }
+  });
+  try {
+    const r = await withProviders({ CF_ACCOUNT_ID: "a", CF_API_TOKEN: "t", CF_BASE_URL: srv.url,
+      LLM_API_KEY: "", GROQ_API_KEY: "" }, edit);
+    assert.equal(r.verdict, "xong", "phải lấy được kết quả dù không dùng được chế độ JSON");
+    assert.ok(withJson >= 1 && withoutJson >= 1, "phải thử json_object trước rồi mới lui");
+  } finally { srv.close(); }
+});
+
+test("workflow truyền khoá của mọi nhà cung cấp vào bước tổng hợp", async () => {
+  const yml = await import("node:fs").then(m => m.promises.readFile(".github/workflows/digest.yml", "utf8"));
+  for (const k of ["LLM_API_KEY", "CF_ACCOUNT_ID", "CF_API_TOKEN", "OPENROUTER_API_KEY"])
+    assert.match(yml, new RegExp(`${k}:\\s*\\$\\{\\{\\s*secrets\\.${k}`),
+      `thiếu ${k} — khai báo secret trên GitHub thôi chưa đủ, phải truyền vào bước chạy`);
+});

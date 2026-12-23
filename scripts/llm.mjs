@@ -562,8 +562,13 @@ async function callModel(prov, model, system, user, maxTokens, jsonMode = true) 
       const body = await r.text();
       // Groq đôi khi từ chối chính đầu ra của model ở chế độ json_object. Bỏ chế độ đó và
       // tự bóc JSON thường vẫn lấy được kết quả, thay vì tụt xuống model yếu hơn.
-      if (r.status === 400 && jsonMode && /(validate|generate) JSON/i.test(body)) {
-        console.warn("    400 JSON — thử lại không dùng chế độ json_object");
+      // Không phải nhà cung cấp nào cũng nhận response_format: json_object, và mỗi nơi
+      // báo lỗi một kiểu. Groq nói "failed to validate/generate JSON"; nơi khác có thể
+      // chỉ nói không hỗ trợ tham số đó. Bỏ chế độ JSON rồi tự bóc vẫn thường lấy được
+      // kết quả, hơn hẳn việc tụt xuống model yếu hơn hoặc bỏ cả lượt gọi.
+      if ((r.status === 400 || r.status === 422) && jsonMode
+          && /(validate|generate) JSON|response_format|json_object|not supported|unsupported|unrecognized/i.test(body)) {
+        console.warn(`    ${r.status} — ${prov.id} không nhận chế độ json_object, thử lại không dùng`);
         return callModel(prov, model, system, user, budget, false);
       }
       // Cloudflare trả 403 kèm chữ "neuron"/"quota" khi hết phần miễn phí trong ngày.

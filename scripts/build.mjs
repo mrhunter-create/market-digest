@@ -120,7 +120,9 @@ async function main() {
     ? `  ${calendar.date}: ${calendar.economic.length} sự kiện vĩ mô, ${calendar.earnings.length} báo cáo lợi nhuận`
     : "  (không có lịch)");
 
-  console.log(llmEnabled() ? "• Biên tập bằng LLM…" : "• Không có LLM_API_KEY — giữ tiêu đề gốc");
+  console.log(llmEnabled()
+    ? `• Biên tập bằng LLM… (nhà cung cấp: ${llmProviders().join(" → ")})`
+    : "• Không có khoá LLM nào — giữ tiêu đề gốc");
   const prevFull = await readJson(join(DATA, "latest.json"), null);
   const edited = await editorialize({
     market, stories: news.stories, calendar, signals, watch,

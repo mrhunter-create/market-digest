@@ -51,6 +51,11 @@ jobs:
           LLM_API_KEY:  ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL:    ${{ vars.LLM_MODEL }}
+          # Nhà cung cấp dự phòng. Thiếu khoá thì tự bỏ qua, không ảnh hưởng gì —
+          # nên để sẵn ở đây kể cả khi chưa khai báo secret.
+          CF_ACCOUNT_ID:      ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN:       ${{ secrets.CF_API_TOKEN }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           FORCE_BUILD:  ${{ inputs.force && '1' || '' }}
           MODE:         ${{ inputs.mode || 'full' }}
           GH_EVENT:     ${{ github.event_name }}

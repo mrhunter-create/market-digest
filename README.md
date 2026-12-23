@@ -124,6 +124,25 @@ npm run serve     # xem tại http://localhost:4321
 
 Muốn thử nhánh tóm tắt tiếng Việt: `LLM_API_KEY=... npm run build`
 
+## Kiểm trước khi đẩy
+
+```bash
+node --test scripts/test.mjs     # 81 test, ~1 giây, không gọi mạng
+```
+
+**Nếu bạn sửa `scripts/build.mjs` thì test đơn vị KHÔNG đủ.** Ngày 23/12 cả 74 test
+đều xanh, `node --check` sạch, mà bản tin vẫn vỡ trên GitHub: một biến khai báo sau
+chỗ dùng nó (vùng chết của `let`). Cú pháp hợp lệ nên không công cụ tĩnh nào bắt được.
+Phải chạy build thật:
+
+```bash
+node scripts/smoke.mjs
+```
+
+Nó chạy trọn `build.mjs` với hai nhà cung cấp LLM giả, mất khoảng một phút, thoát 0 là
+chạy được. **Chạy trong một bản sao repo** — nó ghi đè `public/data`. Nó không kiểm chất
+lượng nội dung: LLM giả trả rỗng nên các mục tự chẩn về tiếng Việt sẽ báo thiếu, bình thường.
+
 ## Lưu ý khi sửa code
 
 Workflow tự commit bản tin vào `public/data/` mỗi ngày, nên máy cá nhân sẽ luôn
@@ -223,123 +242,38 @@ Bản `light` dùng lại phần giải thích của lần `full`, giá thì v�
 
 Hiện ở trang **Tổng quan** (rút gọn, 3 mã mỗi nhóm) và trang **Thị trường** (đầy đủ).
 
+## Toàn cảnh thị trường
+
+Mỗi phiên đã quét ~2.600 mã để tìm điểm nóng, và mỗi dòng mang sẵn ngành lẫn vốn hoá.
+Thay vì vứt đi sau khi lấy 8 mã đầu, ta gom lại thành bức tranh ngành — **không tốn thêm
+một lượt gọi mạng hay LLM nào**, chỉ là phép cộng trên dữ liệu đã có.
+
+Mỗi ngành bốn con số: số mã tăng trên tổng, **trung vị**, **gia quyền vốn hoá**, đầu tàu.
+
+Giá trị nằm ở khoảng cách giữa hai số giữa. Trung vị cho thấy cổ phiếu *thường* ra sao;
+gia quyền cho thấy tiền thật đi đâu. Lệch từ 0,5 điểm trở lên được gắn nhãn *ông lớn gánh*:
+ngành xanh nhờ vài mã khổng lồ trong khi đa số cổ phiếu đỏ là tín hiệu rất khác với ngành
+xanh đều — và bảng 30 mã không bao giờ cho thấy điều đó.
+
+Khối này cũng đi vào prompt phân tích để phần nhận định nói được về cả thị trường.
+
 ## Danh mục theo dõi — phân tích theo nhóm ngành
 
-`WATCHLIST` + `WATCH_GROUPS` trong `scripts/sources.mjs`. 30 mã chia 6 nhóm: bán dẫn &
-hạ tầng AI, Big Tech & phần mềm, tài chính, quốc phòng & vũ trụ, tiêu dùng & xe điện,
-chỉ số & năng lượng.
-
-**Cả 30 mã đều được phân tích mỗi ngày**, không chỉ mã có tin. Mỗi nhóm một lượt LLM:
-
-- **Cấp nhóm** (lý do *khách quan*, viết một lần cho cả nhóm): nhóm hôm nay ra sao →
-  vì sao (ngành, vĩ mô, chính sách) → kéo dài bao lâu → ai được lợi ai mất → rủi ro
-  chính & điều kiện kích hoạt → sau này có thể
-- **Cấp mã** (lý do *chủ quan*): đang ở đâu (biến động, vị trí so với đỉnh/đáy 52 tuần,
-  khối lượng bất thường) → vì sao — nội tại công ty → vị thế cơ bản → định giá → rủi ro
-  riêng → sau này → đổi cách nhìn khi
-
-Số liệu cơ bản lấy từ CNBC cùng lúc với giá: P/E hiện tại và dự phóng, EPS, doanh thu,
-vốn hoá, đỉnh/đáy 52 tuần kèm ngày, cổ tức, beta, khối lượng so với trung bình 10 phiên.
-Đây là căn cứ để nói "đắt hay rẻ" thay vì đoán.
-
-**Kiến thức nền:** LLM được dùng hiểu biết chung về ngành/công ty (cung–cầu, sức mạnh tài
-chính, lợi thế cạnh tranh) vì tin trong ngày không nói được "RAM tăng 10 lần nhưng vẫn
-không có hàng mà bán". Điều kiện: câu nào là kiến thức nền phải mở đầu bằng **(nền)**,
-không được nêu con số nào không có trong input, và tin hôm nay thắng kiến thức nền nếu
-mâu thuẫn.
-
-Tin được khớp trên **toàn bộ** cụm bài quét trong ngày (~600). Quy tắc khớp: alias viết
-thường không phân biệt hoa thường; alias viết hoa phân biệt (`Apple` ≠ "the apple"); mã
-ngắn chỉ nhận `(GS)` / `$GS`; ETF `aliases: []`.
-
-**Mã không có tin trong ngày** vẫn biến động, nên tìm thêm **tin 7 ngày gần nhất theo mã**
-(Google News theo tên công ty, Yahoo RSS theo mã dự phòng), lọc rác theo tiêu đề và tên
-nguồn (`BLOCK_TITLE`, `BLOCK_SOURCE`), khử trùng lặp, lấy 3 bài mới nhất — có ghi "N ngày
-trước" để phân biệt với tin hôm nay.
-
-Tiêu đề tin ngành được dịch bằng một lượt riêng (`translateHeadlines`, lô 20 tiêu đề),
-vì chúng không đi qua lượt biên tập tin chính. Lỗi lượt này chỉ làm tiêu đề giữ nguyên
-tiếng Anh, không ảnh hưởng phần còn lại.
-
-**Tin ngành** (`themes` trong `WATCH_GROUPS`): quốc phòng không có tin công ty nhưng có tin
-chiến tranh; bán dẫn có tin kiểm soát xuất khẩu. Mỗi nhóm lấy tối đa 6 tin ngành từ cụm
-trong ngày, nạp vào phân tích cấp nhóm và hiện dưới khối phân tích nhóm.
-
-## Tin nóng — mổ xẻ
-
-Lượt LLM riêng cho tối đa 6 tin nóng, theo khung: vì sao (chủ quan — động cơ chủ thể /
-khách quan — bối cảnh) → kéo dài bao lâu → ai được lợi → ai mất → tiếp theo có thể (hai
-hướng kèm điều kiện) → dấu hiệu cần quan sát. Hiện dưới mỗi tin nóng, mở ra khi bấm.
-
-## Hôm nay sẽ thế nào
-
-Khối đầu trang Tổng quan: 4 hợp đồng tương lai (S&P, Nasdaq 100, Dow, VIX) đang giao dịch
-+ đoạn nhận định trước giờ mở cửa do lượt phân tích viết từ futures, thị trường châu Á
-đang chạy, và lịch trong ngày.
-
-## Tín hiệu suy ra
-
-Sáu chênh lệch được tính trong `scripts/signals.mjs` bằng **công thức cố định**, không
-qua LLM — nên mọi con số và nhãn trạng thái đều tái lập được, và trang có ghi kèm dữ
-liệu đầu vào để kiểm tra lại:
-
-| Tín hiệu | Công thức | Đọc thế nào |
-|---|---|---|
-| Đường cong 2–10 năm | lợi suất 10 năm − 2 năm | âm = trái phiếu định giá tăng trưởng suy yếu |
-| Cấu trúc biến động | VIX 9 ngày − VIX 30 ngày | dương = phòng hộ dồn vào một sự kiện gần |
-| Phòng thủ vs thị trường | (XLU% + XLP%)/2 − S&P 500% | dương = dòng tiền chuyển sang thế phòng ngự |
-| Bán dẫn vs S&P 500 | SOXX% − S&P 500% | âm = nhóm dẫn dắt chu kỳ mất động lực |
-| Cổ phiếu nhỏ vs S&P 500 | IWM% − S&P 500% | âm nhiều = đà tăng dựa vào nhóm hẹp |
-| Tín dụng rủi ro cao vs hạng đầu tư | HYG% − LQD% | âm = căng thẳng tín dụng, thường đi trước cổ phiếu |
-
-Các tín hiệu này vừa hiện trên trang, vừa được nạp vào prompt làm bằng chứng cho phần
-chuỗi suy luận. Chúng không phụ thuộc LLM: không có `LLM_API_KEY` thì vẫn đủ 6 tín hiệu.
-
-## Chuỗi suy luận
-
-Phần phân tích cố tình **không phán đoán thị trường**. Mỗi mạch gồm:
-
-1. **Tín hiệu gốc** — sự kiện hoặc chênh lệch khởi đầu
-2. **Ẩn ý** — điều tiêu đề hoặc con số bề mặt không nói ra
-3. **Các bước** — 3–4 mắt suy luận tuần tự, mỗi mắt là một cơ chế truyền dẫn
-4. **Bằng chứng** — số liệu cụ thể lấy từ dữ liệu trên trang
-5. **Điều kiện phủ định** — cái gì xảy ra thì chuỗi đó sai
-
-Mạch nào không có bước hoặc không có bằng chứng số liệu thì bị loại ở
-`scripts/llm.mjs`, không hiển thị.
-
-## Điều chỉnh
-
-Gần như mọi thứ đáng chỉnh nằm trong `scripts/sources.mjs`:
-
-| Muốn đổi | Sửa ở |
-|---|---|
-| Thêm/bớt nguồn tin | `FEEDS` (`weight` = độ ưu tiên của nguồn) |
-| Thêm/bớt mã theo dõi | `TICKERS` (`g` = khối hiển thị) |
-| Khối bảng thị trường | `TICKER_GROUPS` |
-| Tin nào được coi là quan trọng | `KEYWORDS` (số đầu dòng = trọng số) |
-| Nhóm hiển thị | `CATEGORIES` |
-| Chặn rác | `BLOCK_TITLE`, `BLOCK_URL` |
-| Sự kiện vĩ mô nào đáng đưa | `EVENT_RULES` trong `scripts/calendar.mjs` |
-
-Ngưỡng lọc và số tin tối đa nằm đầu `scripts/news.mjs`
-(`WINDOW_HOURS`, `MAX_STORIES`, `MAX_PER_CATEGORY`).
-
-Đổi giờ chạy: sửa dòng `cron` trong `.github/workflows/digest.yml`
-(GitHub dùng UTC; giờ Đài Bắc = UTC + 8).
-
-## Cấu trúc
-
-```
-scripts/sources.mjs   cấu hình: nguồn, mã, từ khoá, nhóm, blocklist
+`WATCHLIST` + `WATCH_GROUPS` trong `scripts/sources.mjs   cấu hình: nguồn, mã, từ khoá, nhóm, blocklist
 scripts/lib.mjs       fetch, parse RSS, tách từ, so trùng
 scripts/market.mjs    giá chốt phiên (CNBC chính, Yahoo dự phòng)
+scripts/movers.mjs    quét ~2.600 mã: điểm nóng + bản đồ ngành toàn thị trường
 scripts/news.mjs      gom tin, khử trùng lặp, chấm điểm, lọc
 scripts/calendar.mjs  lịch số liệu vĩ mô + earnings phiên tới (Nasdaq API)
-scripts/llm.mjs       biên tập tiếng Việt (tuỳ chọn)
+scripts/llm.mjs       biên tập tiếng Việt; chuỗi nhiều nhà cung cấp + canary
+scripts/health.mjs    tự chẩn bản tin, nuôi dải cảnh báo và job báo động
+scripts/predictions.mjs  sổ dự đoán: ghi, chấm lại, thành tích
 scripts/build.mjs     ghép lại và ghi JSON
-public/index.html     toàn bộ giao diện, không cần build
-public/data/          bản tin theo ngày + latest.json + index.json
+scripts/test.mjs      81 test, chạy bằng node --test, không gọi mạng
+scripts/smoke.mjs     chạy build thật với LLM giả — BẮT BUỘC trước khi đẩy build.mjs
+public/*.html         5 trang, dùng chung app.js + app.css, không cần build
+public/app.js         toàn bộ giao diện; mỗi trang gọi Page.mount("<tên>")
+public/data/          bản tin theo ngày + latest.json + index.json + predictions.json
 ```
 
 Không có dependency ngoài nào — chỉ cần Node 20+.

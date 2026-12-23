@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-23T23:01:12.379Z",
+    "mode": "full",
+    "sessionDate": "2026-12-23",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-24",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Futures S&P 500 tương lai đang ở mức 7441.5 (+0.00%) và VIX giảm mạnh, hỗ trợ xu hướng tăng."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Nasdaq futures bằng 28142.5 (+0.00%) và công nghệ đang được dẫn dắt bởi Nvidia (+4.36%)."
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "VIX đã giảm 9.63% trong phiên và cấu trúc biến động đang \"bình lặng\" (-2.93)."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Bitcoin tăng +0.97% trong phiên và không có tin tiêu cực ngay trước khi dữ liệu PCE công bố."
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Giá WTI ổn định ở 81.29 và các tin về không có hành động quân sự ngay lập tức làm giảm áp lực tăng giá."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-23T18:28:07.155Z",
     "mode": "light",
     "sessionDate": "2026-12-23",

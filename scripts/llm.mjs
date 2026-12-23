@@ -255,11 +255,32 @@ Nhiệm vụ: tổng kết trọn phiên vừa rồi, rồi nhìn sang phiên k�
   return "";
 }
 
-function analysisPrompt(market, stories, calendar, signals, weekend, phase) {
+// Bức tranh toàn thị trường, gói gọn ~12 dòng. Không có nó thì mô hình chỉ nhìn thấy
+// 30 mã và vài chỉ số, nên không thể nói "cả thị trường thế nào" mà không bịa. Chỗ đáng
+// giá nhất là khoảng cách giữa trung vị và gia quyền: ngành xanh nhờ vài ông lớn trong
+// khi đa số cổ phiếu đỏ là chuyện khác hẳn ngành xanh đều.
+function breadthBlock(b) {
+  if (!b || !b.sectors?.length) return "";
+  const n = v => (v == null ? "?" : (v > 0 ? "+" : "") + v.toFixed(2) + "%");
+  const lines = b.sectors.map(s => {
+    const gap = s.wAvg != null && s.med != null ? s.wAvg - s.med : 0;
+    const flag = Math.abs(gap) >= 0.5
+      ? (gap > 0 ? "  <- vài mã vốn hoá lớn kéo ngành LÊN, đa số cổ phiếu không theo"
+                 : "  <- vài mã vốn hoá lớn kéo ngành XUỐNG, đa số cổ phiếu khá hơn") : "";
+    return `${s.name}: ${s.up}/${s.up + s.down} mã tăng, trung vị ${n(s.med)}, `
+      + `gia quyền vốn hoá ${n(s.wAvg)}, đầu tàu ${s.lead ? s.lead.sym + " " + n(s.lead.changePct) : "?"}${flag}`;
+  }).join("\n");
+  return `\nĐỘ RỘNG TOÀN THỊ TRƯỜNG (${b.counted} mã, không chỉ danh mục):
+${b.up} mã tăng / ${b.down} mã giảm (${Math.round(b.breadth * 100)}% tăng), trung vị ${n(b.med)}, ${b.big5} mã biến động >=5%
+${lines}
+`;
+}
+
+function analysisPrompt(market, stories, calendar, signals, weekend, phase, breadth) {
   const heads = stories.slice(0, 16).map((s, i) => `${i + 1}. ${s.title}`).join("\n");
   return `${phaseBlock(phase)}SỐ LIỆU:
 ${marketBlock(market, weekend)}
-${signalBlock(signals)}
+${breadthBlock(breadth)}${signalBlock(signals)}
 ${calendarBlock(calendar)}
 
 TIN CHÍNH TRONG PHIÊN:
@@ -282,7 +303,7 @@ Nhiệm vụ: tìm 2-3 mạch quan trọng nhất của phiên và trình bày m
       "why": "1 câu ngắn: căn cứ, bám vào số liệu trong input" } ],
   "ahead": "3-5 câu: HÔM NAY SẼ THẾ NÀO — đọc hợp đồng tương lai và thị trường châu Á/thế giới đang giao dịch để nói phiên Mỹ tối nay có thể mở cửa ra sao và vì sao; sự kiện/số liệu nào trong lịch hôm nay có thể đảo cục diện; điều gì cần quan sát trước giờ mở cửa. Cuối tuần thì nói: tin cuối tuần định hướng phiên thứ Hai ra sao, và crypto đang phản ứng thế nào. Chỉ dùng số trong input."
 }
-Yêu cầu: "chains" 2-3 mạch, "steps" 3-4 bước, "evidence" phải là số có thật trong input. "overlooked" 1-3 mục, có thể rỗng. "ahead" bắt buộc.
+Yêu cầu: "chains" 2-3 mạch, "steps" 3-4 bước, "evidence" phải là số có thật trong input. Nếu ĐỘ RỘNG TOÀN THỊ TRƯỜNG cho thấy trung vị lệch nhiều khỏi gia quyền vốn hoá, hãy nói rõ điều đó: chỉ số xanh mà đa số cổ phiếu đỏ là một trong những tín hiệu đáng chú ý nhất, và bảng chỉ số không cho thấy. "overlooked" 1-3 mục, có thể rỗng. "ahead" bắt buộc.
 "calls" 3-5 dự đoán, BẮT BUỘC. Đây là dự đoán sẽ được ĐỐI CHIẾU với kết quả thật của phiên tới và chấm đúng/sai công khai, nên hãy đặt "conf" trung thực: để "cao" chỉ khi thật sự có căn cứ, để "thấp" khi chỉ là phỏng đoán. Tên ở "on" phải khớp TỪNG CHỮ với tên trong SỐ LIỆU, nếu không sẽ không tra được. Không đoán hướng cho công cụ không có trong input.`;
 }
 
@@ -752,7 +773,7 @@ function cleanFeature(f, links) {
  * Trả về { verdict, chains, overlooked, stories, watch, links, feature, llm, llmError }.
  * Mọi lỗi đều được nuốt và ghi vào llmError — bản tin không bao giờ hỏng vì LLM.
  */
-export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false, skipDeep = false, phase = null }) {
+export async function editorialize({ market, stories, calendar = null, signals = [], watch = [], groups = [], groupNews = {}, sessionDate, weekend = false, skipDeep = false, phase = null, breadth = null }) {
   const bare = { verdict: null, chains: [], overlooked: [], ahead: null, calls: [], stories, watch, watchGroups: [], links: [], feature: null, llm: null, llmError: null };
   if (!llmEnabled()) return bare;
 
@@ -768,7 +789,7 @@ export async function editorialize({ market, stories, calendar = null, signals =
 
   // Tuần tự, có giãn cách — xem ghi chú đầu file.
   const GAP = Number(process.env.LLM_GAP_MS || 15000);
-  const analysis = await callWithFallback("phân tích", ANALYSIS_SYSTEM, analysisPrompt(market, stories, calendar, signals, weekend, phase), 3500);
+  const analysis = await callWithFallback("phân tích", ANALYSIS_SYSTEM, analysisPrompt(market, stories, calendar, signals, weekend, phase, breadth), 3500);
   const storyOut = new Map();          // chỉ số trong toTranslate -> bản dịch
   const storyErrors = [];
   let storyModel = null;

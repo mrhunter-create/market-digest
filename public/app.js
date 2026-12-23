@@ -446,14 +446,58 @@ function overview(d) {
   return `<div class="lead-grid">${cards.join("")}</div>`;
 }
 
+/* Toàn cảnh thị trường: dựng từ ~2.600 mã đã quét sẵn mỗi phiên, không tốn thêm lượt
+   gọi nào. Điểm đáng giá nhất là chỗ TRUNG VỊ lệch khỏi GIA QUYỀN vốn hoá: ngành xanh
+   nhờ vài ông lớn trong khi đa số cổ phiếu đỏ là tín hiệu rất khác với ngành xanh đều. */
+const VI_SECTOR = {
+  "Technology": "Công nghệ", "Health Care": "Y tế & Dược", "Finance": "Tài chính",
+  "Consumer Discretionary": "Tiêu dùng không thiết yếu", "Consumer Staples": "Tiêu dùng thiết yếu",
+  "Industrials": "Công nghiệp", "Energy": "Năng lượng", "Utilities": "Tiện ích",
+  "Real Estate": "Bất động sản", "Basic Materials": "Vật liệu cơ bản",
+  "Telecommunications": "Viễn thông", "Miscellaneous": "Khác",
+};
+const pct1 = v => (v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(2) + "%");
+const pcls = v => (v == null ? "" : v > 0.0005 ? "up" : v < -0.0005 ? "down" : "flat");
+
+function breadth(d) {
+  const b = d.movers?.breadth;
+  if (!b || !b.sectors?.length) return "";
+  const pc = Math.round(b.breadth * 100);
+  const rows = b.sectors.map(s => {
+    // Lệch >= 0,5 điểm phần trăm giữa gia quyền và trung vị: vài mã lớn đang gánh (hoặc
+    // kéo) cả ngành. Đây là thứ bảng giá 30 mã không bao giờ cho thấy.
+    const gap = s.wAvg != null && s.med != null ? s.wAvg - s.med : null;
+    const split = gap != null && Math.abs(gap) >= 0.5;
+    const note = !split ? "" :
+      `<span class="sp-note" title="Gia quyền vốn hoá lệch ${pct1(gap)} so với trung vị">${gap > 0 ? "ông lớn gánh" : "ông lớn kéo xuống"}</span>`;
+    const w = Math.round((s.breadth ?? 0) * 100);
+    return `<tr>
+      <td class="sp-n">${esc(VI_SECTOR[s.name] || s.name)}<span class="sp-c">${s.count}</span>${note}</td>
+      <td class="sp-bar" style="--w:${w}%">${w}%</td>
+      <td class="pc ${pcls(s.med)}">${pct1(s.med)}</td>
+      <td class="pc ${pcls(s.wAvg)}">${pct1(s.wAvg)}</td>
+      <td class="sp-l">${s.lead ? `<b>${esc(s.lead.sym)}</b> <span class="pc ${pcls(s.lead.changePct)}">${pct1(s.lead.changePct)}</span>` : ""}</td>
+    </tr>`;
+  }).join("");
+  return `<section class="pad"><h2 class="sec">Toàn cảnh thị trường<span class="n">${b.counted} mã</span></h2>
+    <p class="sp-sum"><b class="${pcls(b.breadth - 0.5)}">${pc}%</b> số mã tăng
+      (${b.up} tăng · ${b.down} giảm) · trung vị <b class="pc ${pcls(b.med)}">${pct1(b.med)}</b>
+      · <b>${b.big5}</b> mã biến động từ 5% trở lên</p>
+    <div class="sp-wrap"><table class="sp">
+      <thead><tr><th>Ngành</th><th>Số mã tăng</th><th title="Mức thay đổi của mã nằm giữa — cổ phiếu thường ra sao">Trung vị</th><th title="Bình quân có trọng số vốn hoá — dòng tiền thật đi đâu">Gia quyền</th><th>Đầu tàu</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    <p class="sp-hint">Trung vị cho thấy cổ phiếu <em>thường</em> ra sao; gia quyền cho thấy tiền thật đi đâu. Hai số lệch nhau nhiều nghĩa là vài mã vốn hoá lớn đang quyết định cả ngành.</p>
+  </section>`;
+}
+
 /* ── trang ── */
 const RENDER = {
-  index: d => `${verdict(d)}${today(d)}${hotNow(d, true)}${overview(d)}${calendar(d, false)}${chains(d)}`,
+  index: d => `${verdict(d)}${today(d)}${hotNow(d, true)}${breadth(d)}${overview(d)}${calendar(d, false)}${chains(d)}`,
   news: d => { const h = pickHot(d.stories || []); return `${hot(h)}${categories(d, new Set(h.map(s => s.link)))}` || `<div class="state">Không có tin trong phiên này.</div>`; },
   watchlist: d => watch(d) || `<div class="state">Chưa có danh mục.</div>`,
   analysis: d => `${verdict(d)}${feature(d)}${links(d)}${chains(d)}${overlooked(d)}${signals(d, false)}`
     || `<div class="state">Phiên này chưa có phân tích.</div>`,
-  market: d => `${hotNow(d, false)}${signals(d, true)}${board(d)}${calendar(d, false)}`,
+  market: d => `${hotNow(d, false)}${breadth(d)}${signals(d, true)}${board(d)}${calendar(d, false)}`,
 };
 
 function stats(d) {

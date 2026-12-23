@@ -90,6 +90,53 @@ async function quoteBatch(symbols) {
  * - volume: khối lượng vượt trung bình 10 phiên nhiều nhất (dấu hiệu "đột biến")
  * - extended: biến động mạnh nhất NGOÀI GIỜ (phiên đêm / trước giờ mở cửa)
  */
+// ── Bản đồ toàn thị trường ────────────────────────────────────────────────────────
+// Trang vốn chỉ soi 30 mã trong khi mỗi phiên đã quét sẵn ~2.600 mã, và MỖI dòng đã
+// mang theo ngành lẫn vốn hoá — ta vứt hết, chỉ giữ 8 mã đầu mỗi bảng. Gom lại thành
+// bức tranh ngành thì không tốn thêm một lượt gọi mạng hay LLM nào: chỉ là phép cộng
+// trên dữ liệu đã có trong tay.
+const median = xs => { if (!xs.length) return null; const a = [...xs].sort((x, y) => x - y);
+  const m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; };
+
+export function sectorMap(liquid) {
+  const rows = liquid.filter(r => r.changePct != null && r.sector);
+  if (rows.length < 50) return null;          // quá ít thì con số không nói lên gì
+  const by = new Map();
+  for (const r of rows) {
+    if (!by.has(r.sector)) by.set(r.sector, []);
+    by.get(r.sector).push(r);
+  }
+  const sectors = [...by.entries()].map(([name, rs]) => {
+    const up = rs.filter(r => r.changePct > 0).length;
+    const down = rs.filter(r => r.changePct < 0).length;
+    const capSum = rs.reduce((t, r) => t + (r.listCap || 0), 0);
+    // Bình quân gia quyền theo vốn hoá mới phản ánh tiền thật; trung vị cho thấy mã
+    // thường ra sao. Hai số lệch nhau nhiều = vài ông lớn kéo cả ngành, đáng chú ý.
+    const wAvg = capSum ? rs.reduce((t, r) => t + r.changePct * (r.listCap || 0), 0) / capSum : null;
+    const lead = rs.filter(r => r.listCap).sort((a, b) =>
+      Math.abs(b.changePct * b.listCap) - Math.abs(a.changePct * a.listCap))[0] || null;
+    return {
+      name, count: rs.length, up, down,
+      breadth: up + down ? up / (up + down) : null,
+      med: median(rs.map(r => r.changePct)),
+      wAvg,
+      lead: lead ? { sym: lead.sym, name: lead.name, changePct: lead.changePct } : null,
+    };
+  }).filter(s => s.count >= 8).sort((a, b) => (b.wAvg ?? -99) - (a.wAvg ?? -99));
+
+  const up = rows.filter(r => r.changePct > 0).length;
+  const down = rows.filter(r => r.changePct < 0).length;
+  return {
+    counted: rows.length,
+    up, down, flat: rows.length - up - down,
+    breadth: up + down ? up / (up + down) : null,
+    med: median(rows.map(r => r.changePct)),
+    // Bao nhiêu mã đi xa khỏi mốc: phiên "cả thị trường động" khác hẳn phiên "vài mã động"
+    big5: rows.filter(r => Math.abs(r.changePct) >= 5).length,
+    sectors,
+  };
+}
+
 export async function getMovers({ top = 8 } = {}) {
   let list;
   try { list = await universe(); }
@@ -171,6 +218,7 @@ export async function getMovers({ top = 8 } = {}) {
     session: SESSION[status] || null,
     scanned: shaped.length,
     liquid: liquid.length,
+    breadth: sectorMap(liquid),
     gainers: byPct.slice(0, top),
     losers: byPct.slice(-top).reverse(),
     volume: byVol.slice(0, top),

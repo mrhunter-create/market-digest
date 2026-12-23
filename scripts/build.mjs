@@ -130,6 +130,7 @@ async function main() {
     skipDeep: MODE === "light",                         // light: bỏ lượt liên kết + phân tích sâu
     groupNews, sessionDate, weekend,
     phase: movers?.session || null,
+    breadth: movers?.breadth || null,
   });
 
   // Light: khâu vá phần nặng từ lần full gần nhất, kèm mốc thời gian để người đọc biết

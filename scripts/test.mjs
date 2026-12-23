@@ -736,3 +736,87 @@ test("biến dùng trong digest phải được khai báo trước khi dựng di
       `"${name}" dùng trong digest nhưng không khai báo phía trên — vùng chết của let`);
   }
 });
+
+/* ─────────── 17. Bản đồ ngành toàn thị trường ─────────── */
+// Mỗi phiên đã quét ~2.600 mã và mỗi dòng đã mang sẵn ngành lẫn vốn hoá, nhưng trang chỉ
+// hiện 8 mã đầu mỗi bảng. Gom lại thành bức tranh ngành không tốn thêm lượt gọi nào.
+// Giá trị thật nằm ở chỗ TRUNG VỊ lệch khỏi GIA QUYỀN: ngành xanh nhờ vài ông lớn trong
+// khi đa số cổ phiếu đỏ là tín hiệu hoàn toàn khác với ngành xanh đều.
+const mkRows = (n, sector, pct, cap = 1e9) =>
+  Array.from({ length: n }, (_, i) => ({ sym: `${sector[0]}${i}`, name: `${sector} ${i}`,
+    sector, changePct: typeof pct === "function" ? pct(i) : pct, listCap: cap }));
+
+test("gom đúng số mã tăng giảm và trung vị theo ngành", async () => {
+  const { sectorMap } = await import("./movers.mjs");
+  const rows = [...mkRows(30, "Technology", i => (i < 9 ? 2 : -1)), ...mkRows(30, "Energy", 1)];
+  const b = sectorMap(rows);
+  const tech = b.sectors.find(s => s.name === "Technology");
+  assert.equal(tech.count, 30);
+  assert.equal(tech.up, 9);
+  assert.equal(tech.down, 21);
+  assert.equal(tech.med, -1, "đa số giảm thì trung vị phải âm");
+  assert.equal(b.up, 39);
+  assert.equal(b.down, 21);
+});
+
+test("gia quyền vốn hoá tách khỏi trung vị khi vài ông lớn gánh ngành", async () => {
+  const { sectorMap } = await import("./movers.mjs");
+  // 29 mã nhỏ giảm 1%, một mã khổng lồ tăng 10% -> trung vị âm, gia quyền dương.
+  const rows = [...mkRows(29, "Technology", -1, 1e9),
+    { sym: "BIG", name: "Khổng lồ", sector: "Technology", changePct: 10, listCap: 3e12 },
+    ...mkRows(20, "Energy", 0.5)];
+  const t = sectorMap(rows).sectors.find(s => s.name === "Technology");
+  assert.equal(t.med, -1);
+  assert.ok(t.wAvg > 9, `gia quyền phải theo ông lớn, nhận ${t.wAvg}`);
+  assert.equal(t.lead.sym, "BIG", "đầu tàu là mã tác động mạnh nhất lên ngành");
+});
+
+test("bỏ qua mã thiếu ngành hoặc thiếu biến động, không ném lỗi", async () => {
+  const { sectorMap } = await import("./movers.mjs");
+  const rows = [...mkRows(60, "Finance", 1),
+    { sym: "X", sector: "", changePct: 5, listCap: 1e9 },
+    { sym: "Y", sector: "Finance", changePct: null, listCap: 1e9 },
+    { sym: "Z", sector: "Finance", changePct: 2, listCap: null }];
+  const b = sectorMap(rows);
+  assert.equal(b.counted, 61, "chỉ đếm mã có cả ngành lẫn biến động");
+  assert.ok(b.sectors.every(s => s.wAvg != null), "vốn hoá rỗng không được làm hỏng gia quyền");
+});
+
+test("quá ít mã thì KHÔNG dựng bản đồ — con số sẽ không nói lên gì", async () => {
+  const { sectorMap } = await import("./movers.mjs");
+  assert.equal(sectorMap(mkRows(20, "Technology", 1)), null);
+  assert.equal(sectorMap([]), null);
+});
+
+test("ngành quá nhỏ bị loại khỏi bảng, nhưng vẫn tính vào tổng", async () => {
+  const { sectorMap } = await import("./movers.mjs");
+  const b = sectorMap([...mkRows(60, "Finance", 1), ...mkRows(3, "Miscellaneous", -9)]);
+  assert.ok(!b.sectors.some(s => s.name === "Miscellaneous"), "3 mã không đủ để nói về một ngành");
+  assert.equal(b.counted, 63, "nhưng vẫn nằm trong độ rộng toàn thị trường");
+});
+
+test("độ rộng thị trường phải THỰC SỰ tới được prompt phân tích", async () => {
+  // Cùng loại bẫy với listCap và leadWeight: trường bị rơi giữa đường thì không ai báo,
+  // prompt vẫn chạy, nội dung vẫn ra — chỉ là nghèo đi mà không ai biết. Bắt bằng cách
+  // chặn đúng lượt gọi đầu tiên và đọc những gì thật sự được gửi đi.
+  let seen = null;
+  const srv = await fakeLLM((res, body) => { seen ??= JSON.stringify(body); okReply(res, body); });
+  try {
+    await withProviders({ LLM_API_KEY: "k", LLM_BASE_URL: srv.url, CF_API_TOKEN: "", CF_ACCOUNT_ID: "" },
+      async m => {
+        await m.editorialize({
+          market: [{ ok: true, g: "core", label: "S&P 500", changePct: 0.5 }],
+          stories: [{ title: "tin thử", sources: ["x"], summary: "" }],
+          sessionDate: "2026-12-23", skipDeep: true,
+          breadth: { counted: 1800, up: 1100, down: 700, breadth: 0.61, med: 0.3, big5: 20,
+            sectors: [{ name: "Technology", count: 300, up: 100, down: 200,
+              breadth: 0.33, med: -0.5, wAvg: 0.9, lead: { sym: "ANT", changePct: 10 } }] },
+        });
+        assert.ok(seen, "phải có lượt gọi");
+        assert.match(seen, /ĐỘ RỘNG TOÀN THỊ TRƯỜNG/, "khối độ rộng không tới được prompt");
+        assert.match(seen, /1800 mã/);
+        assert.match(seen, /Technology/);
+        assert.match(seen, /vốn hoá lớn kéo ngành LÊN/, "phải nêu rõ chỗ trung vị lệch khỏi gia quyền");
+      });
+  } finally { srv.close(); }
+});

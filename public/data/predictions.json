@@ -1,6 +1,6 @@
 [
   {
-    "madeAt": "2026-12-23T18:17:24.959Z",
+    "madeAt": "2026-12-23T18:28:07.155Z",
     "mode": "light",
     "sessionDate": "2026-12-23",
     "phase": "trong phiên",
@@ -10,31 +10,31 @@
         "on": "S&P 500",
         "dir": "up",
         "conf": "vừa",
-        "why": "Hợp đồng tương lai S&P 500 +0.41% và ETF công nghệ +0.53% cho thấy áp lực mua vẫn còn."
+        "why": "Futures S&P 500 tương lai 7416.25 (+0.44%) và Core PCE dự báo giảm so với kỳ trước, giảm áp lực lạm phát."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Futures Nasdaq 100 tương lai 28016 (+0.72%) và VIX giảm, hỗ trợ rủi ro công nghệ."
       },
       {
         "on": "VIX",
         "dir": "down",
-        "conf": "vừa",
-        "why": "Cấu trúc biến động -2.94 và VIX giảm 7.20% phản ánh môi trường ít lo ngại."
+        "conf": "cao",
+        "why": "VIX futures 19.15 (-1.59%) và cấu trúc biến động -2.97 chỉ ra xu hướng giảm tiếp."
       },
       {
-        "on": "NVDA",
+        "on": "Dầu WTI",
         "dir": "down",
-        "conf": "thấp",
-        "why": "Tin giảm xếp hạng và kiểm soát xuất khẩu chip AI tạo áp lực tiêu cực dù cổ phiếu hôm nay lên +3.03%."
+        "conf": "vừa",
+        "why": "Giá WTI đã giảm 3.45% và không có dữ liệu hỗ trợ tăng, cùng với không có yếu tố cung cấp mới."
       },
       {
-        "on": "USD",
+        "on": "Bitcoin",
         "dir": "up",
         "conf": "vừa",
-        "why": "Lợi suất 10 năm tăng 2bp và USD index +0.22% cho thấy đồng USD đang được hỗ trợ."
-      },
-      {
-        "on": "Oil WTI",
-        "dir": "up",
-        "conf": "thấp",
-        "why": "Giá dầu giảm 3.41% sau thông tin không có hành động quân sự, nhưng nhu cầu cơ bản vẫn ổn định."
+        "why": "Bitcoin tăng 0.90% khi VIX giảm, cho thấy nhà đầu tư chuyển sang tài sản rủi ro."
       }
     ],
     "scored": null

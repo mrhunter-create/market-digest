@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-23T18:17:24.959Z",
+    "mode": "light",
+    "sessionDate": "2026-12-23",
+    "phase": "trong phiên",
+    "target": "2026-12-24",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Hợp đồng tương lai S&P 500 +0.41% và ETF công nghệ +0.53% cho thấy áp lực mua vẫn còn."
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Cấu trúc biến động -2.94 và VIX giảm 7.20% phản ánh môi trường ít lo ngại."
+      },
+      {
+        "on": "NVDA",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Tin giảm xếp hạng và kiểm soát xuất khẩu chip AI tạo áp lực tiêu cực dù cổ phiếu hôm nay lên +3.03%."
+      },
+      {
+        "on": "USD",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Lợi suất 10 năm tăng 2bp và USD index +0.22% cho thấy đồng USD đang được hỗ trợ."
+      },
+      {
+        "on": "Oil WTI",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Giá dầu giảm 3.41% sau thông tin không có hành động quân sự, nhưng nhu cầu cơ bản vẫn ổn định."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-23T12:00:28.877Z",
     "mode": "light",
     "sessionDate": "2026-12-23",

@@ -12,6 +12,10 @@ on:
         description: "Sinh lại dù bản tin gần nhất còn mới"
         type: boolean
         default: false
+      only:
+        description: "Chỉ dùng nhà cung cấp này (groq / cloudflare / openrouter). Để trống = dùng cả chuỗi."
+        required: false
+        default: ""
       mode:
         description: "full = tổng hợp đầy đủ; light = chỉ làm mới tin và giá"
         type: choice
@@ -56,6 +60,7 @@ jobs:
           CF_ACCOUNT_ID:      ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN:       ${{ secrets.CF_API_TOKEN }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LLM_ONLY:           ${{ inputs.only }}
           FORCE_BUILD:  ${{ inputs.force && '1' || '' }}
           MODE:         ${{ inputs.mode || 'full' }}
           GH_EVENT:     ${{ github.event_name }}

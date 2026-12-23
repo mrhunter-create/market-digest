@@ -55,6 +55,16 @@ const PROVIDERS = [
   },
 ].filter(p => p.key && p.base);
 
+// LLM_ONLY="cloudflare" giới hạn vào đúng những nhà cung cấp nêu tên, theo thứ tự đó.
+// Dùng để kiểm chứng một nhà cung cấp mới (chạy bình thường thì nhà đầu tiên còn khoẻ
+// nên nhà sau không bao giờ được gọi), và để ép đổi khi một nhà đang chập chờn.
+const ONLY = (process.env.LLM_ONLY || "").split(",").map(x => x.trim()).filter(Boolean);
+if (ONLY.length) {
+  const picked = ONLY.map(id => PROVIDERS.find(p => p.id === id)).filter(Boolean);
+  PROVIDERS.length = 0;
+  PROVIDERS.push(...picked);
+}
+
 // LLM_MODEL ép dùng đúng một model, chỉ trên nhà cung cấp đầu tiên — để gỡ lỗi.
 if (process.env.LLM_MODEL && PROVIDERS[0]) PROVIDERS[0].models = [process.env.LLM_MODEL];
 

@@ -1,5 +1,39 @@
 [
   {
+    "madeAt": "2026-12-24T23:01:14.952Z",
+    "mode": "full",
+    "sessionDate": "2026-12-24",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-25",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "cao",
+        "why": "S&P 500 futures tăng 0.66% và độ rộng thị trường 77% cổ phiếu tăng."
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "VIX futures giảm 2.39% và VIX spot đã giảm 5.48% trong phiên."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Bitcoin tăng 4.17% trong phiên và không có tin tiêu cực nào được nêu."
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Dầu WTI giảm 0.81% dù ETF năng lượng tăng 0.88%, cho thấy áp lực cung."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-24T12:00:24.061Z",
     "mode": "light",
     "sessionDate": "2026-12-24",
@@ -37,7 +71,54 @@
         "why": "Giá WTI giảm 0.17% và không có yếu tố hỗ trợ giá trong tin tức"
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-24T23:12:59.407Z",
+      "hits": 5,
+      "counted": 5,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "cao",
+          "why": "Futures tăng 0.28% và chỉ số đã lên 0.82% với độ rộng thị trường 69% cổ phiếu tăng",
+          "actualPct": 0.7113969890654487,
+          "result": "đúng"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures Nasdaq 100 tăng 0.37% và cổ phiếu công nghệ lớn như Nvidia tăng mạnh",
+          "actualPct": 0.6320238130530628,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "cao",
+          "why": "VIX tương lai giảm 1.71% và VIX hiện tại đã giảm 0.13%",
+          "actualPct": -5.484693877551017,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Bitcoin tăng 2.27% trong khi rủi ro thị trường giảm theo VIX",
+          "actualPct": 4.172250663449887,
+          "result": "đúng"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Giá WTI giảm 0.17% và không có yếu tố hỗ trợ giá trong tin tức",
+          "actualPct": -0.8119079837618535,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-23T23:01:12.379Z",
@@ -77,7 +158,54 @@
         "why": "Giá WTI ổn định ở 81.29 và các tin về không có hành động quân sự ngay lập tức làm giảm áp lực tăng giá."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-24T23:12:59.407Z",
+      "hits": 5,
+      "counted": 5,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures S&P 500 tương lai đang ở mức 7441.5 (+0.00%) và VIX giảm mạnh, hỗ trợ xu hướng tăng.",
+          "actualPct": 0.7113969890654487,
+          "result": "đúng"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Nasdaq futures bằng 28142.5 (+0.00%) và công nghệ đang được dẫn dắt bởi Nvidia (+4.36%).",
+          "actualPct": 0.6320238130530628,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "VIX đã giảm 9.63% trong phiên và cấu trúc biến động đang \"bình lặng\" (-2.93).",
+          "actualPct": -5.484693877551017,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "Bitcoin tăng +0.97% trong phiên và không có tin tiêu cực ngay trước khi dữ liệu PCE công bố.",
+          "actualPct": 4.172250663449887,
+          "result": "đúng"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Giá WTI ổn định ở 81.29 và các tin về không có hành động quân sự ngay lập tức làm giảm áp lực tăng giá.",
+          "actualPct": -0.8119079837618535,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-23T18:28:07.155Z",
@@ -117,7 +245,54 @@
         "why": "Bitcoin tăng 0.90% khi VIX giảm, cho thấy nhà đầu tư chuyển sang tài sản rủi ro."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-24T23:12:59.407Z",
+      "hits": 5,
+      "counted": 5,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures S&P 500 tương lai 7416.25 (+0.44%) và Core PCE dự báo giảm so với kỳ trước, giảm áp lực lạm phát.",
+          "actualPct": 0.7113969890654487,
+          "result": "đúng"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures Nasdaq 100 tương lai 28016 (+0.72%) và VIX giảm, hỗ trợ rủi ro công nghệ.",
+          "actualPct": 0.6320238130530628,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "cao",
+          "why": "VIX futures 19.15 (-1.59%) và cấu trúc biến động -2.97 chỉ ra xu hướng giảm tiếp.",
+          "actualPct": -5.484693877551017,
+          "result": "đúng"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Giá WTI đã giảm 3.45% và không có dữ liệu hỗ trợ tăng, cùng với không có yếu tố cung cấp mới.",
+          "actualPct": -0.8119079837618535,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Bitcoin tăng 0.90% khi VIX giảm, cho thấy nhà đầu tư chuyển sang tài sản rủi ro.",
+          "actualPct": 4.172250663449887,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-23T12:00:28.877Z",

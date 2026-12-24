@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-24T12:00:24.061Z",
+    "mode": "light",
+    "sessionDate": "2026-12-24",
+    "phase": "trước giờ mở cửa",
+    "target": "2026-12-24",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "cao",
+        "why": "Futures tăng 0.28% và chỉ số đã lên 0.82% với độ rộng thị trường 69% cổ phiếu tăng"
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Futures Nasdaq 100 tăng 0.37% và cổ phiếu công nghệ lớn như Nvidia tăng mạnh"
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "cao",
+        "why": "VIX tương lai giảm 1.71% và VIX hiện tại đã giảm 0.13%"
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Bitcoin tăng 2.27% trong khi rủi ro thị trường giảm theo VIX"
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Giá WTI giảm 0.17% và không có yếu tố hỗ trợ giá trong tin tức"
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-23T23:01:12.379Z",
     "mode": "full",
     "sessionDate": "2026-12-23",

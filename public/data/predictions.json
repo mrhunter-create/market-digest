@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-25T23:01:14.062Z",
+    "mode": "full",
+    "sessionDate": "2026-12-25",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-28",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "cao",
+        "why": "Futures +0.66% và 77% cổ phiếu tăng, trung vị +0.70% hỗ trợ xu hướng tăng."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Futures +0.37% và ETF công nghệ tăng +0.45% cho thấy sức mạnh tiếp tục."
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "VIX futures giảm -2.39% và cấu trúc biến động -3.11 chỉ ra kỳ vọng giảm biến động."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Bitcoin đã tăng +3.22% trong phiên, động lực tiền mã hoá vẫn mạnh."
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "WTI giảm -0.81% và năng lượng ETF tăng +0.88% nhưng giá dầu vẫn giảm."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-25T12:00:26.636Z",
     "mode": "light",
     "sessionDate": "2026-12-25",

@@ -1,5 +1,39 @@
 [
   {
+    "madeAt": "2026-12-25T12:00:26.636Z",
+    "mode": "light",
+    "sessionDate": "2026-12-25",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-28",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Futures S&P 500 +0.66% và độ rộng 77% mã tăng hỗ trợ xu hướng tăng tiếp."
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "VIX futures giảm -2.39% và cấu trúc biến động bình lặng (-3.11) cho thấy áp lực giảm biến động."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Bitcoin đã tăng +3.99% và Ether tăng +4.49%, cho thấy sức mạnh tiền mã hoá đang kéo lên."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Nasdaq futures +0.37% và ETF công nghệ +0.45% đồng thời các cổ phiếu công nghệ lớn tăng."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-24T23:01:14.952Z",
     "mode": "full",
     "sessionDate": "2026-12-24",
@@ -31,7 +65,46 @@
         "why": "Dầu WTI giảm 0.81% dù ETF năng lượng tăng 0.88%, cho thấy áp lực cung."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-25T12:04:03.696Z",
+      "hits": 3,
+      "counted": 3,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "cao",
+          "why": "S&P 500 futures tăng 0.66% và độ rộng thị trường 77% cổ phiếu tăng.",
+          "actualPct": 0.7113969890654364,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "VIX futures giảm 2.39% và VIX spot đã giảm 5.48% trong phiên.",
+          "actualPct": 0,
+          "result": "đi ngang"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Bitcoin tăng 4.17% trong phiên và không có tin tiêu cực nào được nêu.",
+          "actualPct": 3.9878645661780725,
+          "result": "đúng"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Dầu WTI giảm 0.81% dù ETF năng lượng tăng 0.88%, cho thấy áp lực cung.",
+          "actualPct": -0.8119079837618535,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-24T12:00:24.061Z",

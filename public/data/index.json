@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-26",
+    "generatedAt": "2026-12-26T12:00:28.651Z",
+    "headline": "Fed 2027 còn khả năng tăng lãi; AI chi tiêu 9,25 nghìn tỷ USD, S&P 500 có thể tăng 20%",
+    "count": 22
+  },
+  {
     "id": "2026-12-25",
     "generatedAt": "2026-12-25T23:01:14.062Z",
     "headline": "Wall Street dự đoán chênh lệch 125 điểm cơ bản trong đường lãi Fed 2027",
@@ -172,11 +178,5 @@
     "generatedAt": "2026-11-26T04:44:12.619Z",
     "headline": "Lợi suất trái phiếu Kho bạc Mỹ tăng, lợi suất trái phiếu châu Âu giảm",
     "count": 21
-  },
-  {
-    "id": "2026-11-24",
-    "generatedAt": "2026-11-24T06:48:51.066Z",
-    "headline": "Năm câu hỏi cấp bách tại Washington về việc Jensen Huang trở lại làm CEO Nvidia",
-    "count": 10
   }
 ]

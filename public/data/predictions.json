@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-26T12:00:28.651Z",
+    "mode": "light",
+    "sessionDate": "2026-12-26",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-28",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "S&P 500 futures +0.66% và chỉ số chốt +0.71%"
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Nasdaq futures +0.37% và chỉ số chốt +0.63%"
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "VIX futures giảm 2.39% trong khi VIX chốt không thay đổi"
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Bitcoin giảm 0.23% và không có tín hiệu tăng"
+      },
+      {
+        "on": "WTI",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "WTI giảm 0.81%"
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-25T23:01:14.062Z",
     "mode": "full",
     "sessionDate": "2026-12-25",

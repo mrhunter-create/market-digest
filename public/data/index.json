@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-27",
+    "generatedAt": "2026-12-27T12:00:24.307Z",
+    "headline": "Triển vọng 2027: Lạm phát kéo dài, Fed có thể tăng lãi, AI chi tiêu 9.25 nghìn tỷ USD",
+    "count": 12
+  },
+  {
     "id": "2026-12-26",
     "generatedAt": "2026-12-26T23:01:20.743Z",
     "headline": "Ngoại hối 2027: Lạm phát kéo dài, Fed có thể tiếp tục tăng lãi",
@@ -172,11 +178,5 @@
     "generatedAt": "2026-11-27T04:49:50.110Z",
     "headline": "Vàng giảm nhẹ khi dữ liệu lạm phát Mỹ làm tăng kỳ vọng tăng lãi suất",
     "count": 14
-  },
-  {
-    "id": "2026-11-25",
-    "generatedAt": "2026-11-26T04:44:12.619Z",
-    "headline": "Lợi suất trái phiếu Kho bạc Mỹ tăng, lợi suất trái phiếu châu Âu giảm",
-    "count": 21
   }
 ]

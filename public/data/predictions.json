@@ -1,5 +1,39 @@
 [
   {
+    "madeAt": "2026-12-27T12:00:24.307Z",
+    "mode": "light",
+    "sessionDate": "2026-12-27",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-28",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Futures đang ở mức +0.66% và độ rộng thị trường 77% mã tăng, hỗ trợ xu hướng tăng nhẹ."
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "cao",
+        "why": "VIX futures giảm -2.39% và cấu trúc biến động -3.11 chỉ ra xu hướng giảm biến động."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Bitcoin đã tăng 1.16% và Ether +1.22% khi rủi ro thị trường dự kiến giảm."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Nasdaq futures +0.37% và ngành công nghệ trung vị +0.73% dù bán dẫn yếu, cho thấy tiềm năng tăng."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-26T23:01:20.743Z",
     "mode": "full",
     "sessionDate": "2026-12-26",

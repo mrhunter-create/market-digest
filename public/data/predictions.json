@@ -1,5 +1,39 @@
 [
   {
+    "madeAt": "2026-12-28T23:01:17.593Z",
+    "mode": "full",
+    "sessionDate": "2026-12-28",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-29",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Futures S&P 500 7494.25 không thay đổi và VIX đang tăng, cho thấy áp lực bán có thể kéo chỉ số thấp hơn."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Mức VIX hiện tại 15.43 (+4.12%) và tin tức Trump sẽ phát biểu có thể làm tăng lo ngại rủi ro."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Giá Bitcoin đã giảm 2.84% trong phiên hôm qua, phản ánh tâm lý rủi ro tăng và có xu hướng tiếp tục giảm."
+      },
+      {
+        "on": "Năng lượng",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "ETF năng lượng tăng +0.35% khi dầu WTI ổn định, và môi trường rủi ro cao thường hỗ trợ hàng hoá."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-28T12:00:28.013Z",
     "mode": "light",
     "sessionDate": "2026-12-28",
@@ -37,7 +71,53 @@
         "why": "Vàng đã giảm 1.00% trong khi VIX tăng, tín hiệu rủi ro tăng."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-28T23:14:10.493Z",
+      "hits": 4,
+      "counted": 4,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Futures S&P 500 giảm 0.57% trong khi chỉ số đóng tăng, cho thấy áp lực bán ra.",
+          "actualPct": -0.1609488987246554,
+          "result": "đúng"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Nasdaq futures giảm 1.05% dù chỉ số đóng tăng 0.63%.",
+          "actualPct": -0.3832152354190461,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "cao",
+          "why": "VIX futures tăng 2.44% và VIX hiện tại lên 16%.",
+          "actualPct": 4.11605937921727,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Bitcoin đã giảm 3.77% và môi trường rủi ro tăng.",
+          "actualPct": -2.8372638998616155,
+          "result": "đúng"
+        },
+        {
+          "on": "Gold",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Vàng đã giảm 1.00% trong khi VIX tăng, tín hiệu rủi ro tăng.",
+          "result": "không tra được"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-27T12:00:24.307Z",
@@ -71,7 +151,46 @@
         "why": "Nasdaq futures +0.37% và ngành công nghệ trung vị +0.73% dù bán dẫn yếu, cho thấy tiềm năng tăng."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-28T23:14:10.493Z",
+      "hits": 0,
+      "counted": 4,
+      "rate": 0,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures đang ở mức +0.66% và độ rộng thị trường 77% mã tăng, hỗ trợ xu hướng tăng nhẹ.",
+          "actualPct": -0.1609488987246554,
+          "result": "sai"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "cao",
+          "why": "VIX futures giảm -2.39% và cấu trúc biến động -3.11 chỉ ra xu hướng giảm biến động.",
+          "actualPct": 4.11605937921727,
+          "result": "sai"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "Bitcoin đã tăng 1.16% và Ether +1.22% khi rủi ro thị trường dự kiến giảm.",
+          "actualPct": -2.8372638998616155,
+          "result": "sai"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Nasdaq futures +0.37% và ngành công nghệ trung vị +0.73% dù bán dẫn yếu, cho thấy tiềm năng tăng.",
+          "actualPct": -0.3832152354190461,
+          "result": "sai"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-26T23:01:20.743Z",
@@ -105,7 +224,46 @@
         "why": "Bitcoin hiện tại 49,275.95, giảm -0.15% trong phiên đóng."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-28T23:14:10.493Z",
+      "hits": 1,
+      "counted": 4,
+      "rate": 25,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures S&P 500 tăng +0.66% và chỉ số giao ngay đã lên +0.71%.",
+          "actualPct": -0.1609488987246554,
+          "result": "sai"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Nasdaq futures +0.37% và ETF công nghệ tăng +0.45%.",
+          "actualPct": -0.3832152354190461,
+          "result": "sai"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "VIX futures giảm -2.39 điểm dù VIX spot không đổi, cho thấy kỳ vọng giảm biến động.",
+          "actualPct": 4.11605937921727,
+          "result": "sai"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Bitcoin hiện tại 49,275.95, giảm -0.15% trong phiên đóng.",
+          "actualPct": -2.8372638998616155,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-26T12:00:28.651Z",
@@ -145,7 +303,53 @@
         "why": "WTI giảm 0.81%"
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-28T23:14:10.493Z",
+      "hits": 1,
+      "counted": 4,
+      "rate": 25,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "S&P 500 futures +0.66% và chỉ số chốt +0.71%",
+          "actualPct": -0.1609488987246554,
+          "result": "sai"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Nasdaq futures +0.37% và chỉ số chốt +0.63%",
+          "actualPct": -0.3832152354190461,
+          "result": "sai"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "VIX futures giảm 2.39% trong khi VIX chốt không thay đổi",
+          "actualPct": 4.11605937921727,
+          "result": "sai"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Bitcoin giảm 0.23% và không có tín hiệu tăng",
+          "actualPct": -2.8372638998616155,
+          "result": "đúng"
+        },
+        {
+          "on": "WTI",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "WTI giảm 0.81%",
+          "result": "không tra được"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-25T23:01:14.062Z",
@@ -185,7 +389,54 @@
         "why": "WTI giảm -0.81% và năng lượng ETF tăng +0.88% nhưng giá dầu vẫn giảm."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-28T23:14:10.493Z",
+      "hits": 0,
+      "counted": 4,
+      "rate": 0,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "cao",
+          "why": "Futures +0.66% và 77% cổ phiếu tăng, trung vị +0.70% hỗ trợ xu hướng tăng.",
+          "actualPct": -0.1609488987246554,
+          "result": "sai"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures +0.37% và ETF công nghệ tăng +0.45% cho thấy sức mạnh tiếp tục.",
+          "actualPct": -0.3832152354190461,
+          "result": "sai"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "VIX futures giảm -2.39% và cấu trúc biến động -3.11 chỉ ra kỳ vọng giảm biến động.",
+          "actualPct": 4.11605937921727,
+          "result": "sai"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Bitcoin đã tăng +3.22% trong phiên, động lực tiền mã hoá vẫn mạnh.",
+          "actualPct": -2.8372638998616155,
+          "result": "sai"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "WTI giảm -0.81% và năng lượng ETF tăng +0.88% nhưng giá dầu vẫn giảm.",
+          "actualPct": 0,
+          "result": "đi ngang"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-25T12:00:26.636Z",
@@ -219,7 +470,46 @@
         "why": "Nasdaq futures +0.37% và ETF công nghệ +0.45% đồng thời các cổ phiếu công nghệ lớn tăng."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-28T23:14:10.493Z",
+      "hits": 0,
+      "counted": 4,
+      "rate": 0,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures S&P 500 +0.66% và độ rộng 77% mã tăng hỗ trợ xu hướng tăng tiếp.",
+          "actualPct": -0.1609488987246554,
+          "result": "sai"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "VIX futures giảm -2.39% và cấu trúc biến động bình lặng (-3.11) cho thấy áp lực giảm biến động.",
+          "actualPct": 4.11605937921727,
+          "result": "sai"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "Bitcoin đã tăng +3.99% và Ether tăng +4.49%, cho thấy sức mạnh tiền mã hoá đang kéo lên.",
+          "actualPct": -2.8372638998616155,
+          "result": "sai"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Nasdaq futures +0.37% và ETF công nghệ +0.45% đồng thời các cổ phiếu công nghệ lớn tăng.",
+          "actualPct": -0.3832152354190461,
+          "result": "sai"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-24T23:01:14.952Z",

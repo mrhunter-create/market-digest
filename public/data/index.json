@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-29",
+    "generatedAt": "2026-12-29T12:00:25.812Z",
+    "headline": "Goldman Sachs dự báo Fed tăng lãi suất hai lần trong năm 2027",
+    "count": 16
+  },
+  {
     "id": "2026-12-28",
     "generatedAt": "2026-12-28T23:01:17.593Z",
     "headline": "Lạm phát Mỹ có thể mắc kẹt ở mức 3%: Fed đối mặt khó khăn giữa kiềm chế lạm phát và tránh suy thoái",
@@ -172,11 +178,5 @@
     "generatedAt": "2026-11-29T03:32:20.678Z",
     "headline": "United Fidelity khép cửa vụ phá sản ngân hàng lớn nhất Mỹ trong hai năm",
     "count": 24
-  },
-  {
-    "id": "2026-11-27",
-    "generatedAt": "2026-11-28T04:35:42.032Z",
-    "headline": "Biến động Nvidia thách thức cách tiếp cận thị trường của Fed",
-    "count": 21
   }
 ]

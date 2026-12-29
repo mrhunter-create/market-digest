@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-29T23:01:11.437Z",
+    "mode": "full",
+    "sessionDate": "2026-12-29",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-30",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Chỉ số chỉ giảm -0.34% trong khi các cổ phiếu vốn hoá lớn vẫn giữ sức, có thể tạo đà tăng nhẹ."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "cao",
+        "why": "VIX đã tăng 0.78% và cấu trúc biến động vẫn bình lặng, cho thấy áp lực rủi ro đang tăng."
+      },
+      {
+        "on": "NVDA",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "NVDA giảm -1.23% và ngành công nghệ đang chịu áp lực giảm chung."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Bitcoin giảm -0.92% và không có tin tức hỗ trợ, xu hướng tiêu cực có thể tiếp tục."
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Giá WTI ổn 78.93 và dự báo tồn kho giảm -2.1M, có thể đẩy giá lên."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-29T12:00:25.812Z",
     "mode": "light",
     "sessionDate": "2026-12-29",
@@ -37,7 +77,53 @@
         "why": "Bitcoin giảm -0.71% trong phiên trước và rủi ro tăng khi VIX lên"
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-29T23:12:56.273Z",
+      "hits": 4,
+      "counted": 4,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Futures S&P 500 giảm -0.16% và VIX tăng 3.82%",
+          "actualPct": -0.34465700764392654,
+          "result": "đúng"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Nasdaq futures giảm -0.36% và median sector Technology -0.26%",
+          "actualPct": -0.6149626374467381,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "cao",
+          "why": "VIX futures tăng +0.69% và VIX hiện tại lên 3.82%",
+          "actualPct": 0.7777057679844523,
+          "result": "đúng"
+        },
+        {
+          "on": "Energy",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "ETF Energy tăng +0.35% và dầu WTI tăng +0.55%",
+          "result": "không tra được"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Bitcoin giảm -0.71% trong phiên trước và rủi ro tăng khi VIX lên",
+          "actualPct": -0.918973944468113,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-28T23:01:17.593Z",
@@ -71,7 +157,46 @@
         "why": "ETF năng lượng tăng +0.35% khi dầu WTI ổn định, và môi trường rủi ro cao thường hỗ trợ hàng hoá."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-29T23:12:56.273Z",
+      "hits": 4,
+      "counted": 4,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Futures S&P 500 7494.25 không thay đổi và VIX đang tăng, cho thấy áp lực bán có thể kéo chỉ số thấp hơn.",
+          "actualPct": -0.34465700764392654,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "Mức VIX hiện tại 15.43 (+4.12%) và tin tức Trump sẽ phát biểu có thể làm tăng lo ngại rủi ro.",
+          "actualPct": 0.7777057679844523,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Giá Bitcoin đã giảm 2.84% trong phiên hôm qua, phản ánh tâm lý rủi ro tăng và có xu hướng tiếp tục giảm.",
+          "actualPct": -0.918973944468113,
+          "result": "đúng"
+        },
+        {
+          "on": "Năng lượng",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "ETF năng lượng tăng +0.35% khi dầu WTI ổn định, và môi trường rủi ro cao thường hỗ trợ hàng hoá.",
+          "actualPct": 1.3001605136436634,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-28T12:00:28.013Z",

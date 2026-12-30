@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2026-12-30T12:00:24.962Z",
+    "mode": "light",
+    "sessionDate": "2026-12-30",
+    "phase": "trước giờ mở cửa",
+    "target": "2026-12-30",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Futures S&P 500 +0.05% và VIX futures -0.14% cho thấy kỳ vọng mở cửa tăng nhẹ."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "up",
+        "conf": "cao",
+        "why": "Nasdaq futures +0.33% mạnh hơn, hỗ trợ tiềm năng tăng ngay khi mở cửa."
+      },
+      {
+        "on": "VIX",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "VIX futures giảm -0.14% dù VIX spot tăng, cho thấy kỳ vọng giảm biến động trong phiên."
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Dự báo tồn kho dầu giảm (0.5M so với 0.828M) và sector năng lượng tăng +1.30% có thể đẩy giá lên."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "up",
+        "conf": "thấp",
+        "why": "Bitcoin tăng +1.46% trong khi thị trường rủi ro giảm, thường đi kèm với xu hướng tăng crypto."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-29T23:01:11.437Z",
     "mode": "full",
     "sessionDate": "2026-12-29",

@@ -1,5 +1,39 @@
 [
   {
+    "madeAt": "2026-12-30T23:01:20.844Z",
+    "mode": "full",
+    "sessionDate": "2026-12-30",
+    "phase": "sau giờ đóng cửa",
+    "target": "2026-12-31",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "down",
+        "conf": "cao",
+        "why": "Biên bản Fed hawkish và lợi suất tăng 2bp khiến áp lực bán tiếp tục."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Chỉ số VIX đã tăng 8.17% và không có dấu hiệu giảm ngay lập tức."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Crypto đang tăng nhờ rủi ro thị trường, nhưng nếu rủi ro giảm hoặc thanh khoản chảy ra, giá có thể quay lại giảm."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Công nghệ giảm -0.83% và NVDA giảm 2.46% kéo ETF công nghệ xuống -0.63%."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-30T12:00:24.962Z",
     "mode": "light",
     "sessionDate": "2026-12-30",
@@ -37,7 +71,54 @@
         "why": "Bitcoin tăng +1.46% trong khi thị trường rủi ro giảm, thường đi kèm với xu hướng tăng crypto."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-30T23:12:35.175Z",
+      "hits": 1,
+      "counted": 4,
+      "rate": 25,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Futures S&P 500 +0.05% và VIX futures -0.14% cho thấy kỳ vọng mở cửa tăng nhẹ.",
+          "actualPct": -0.8380447426082728,
+          "result": "sai"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "up",
+          "conf": "cao",
+          "why": "Nasdaq futures +0.33% mạnh hơn, hỗ trợ tiềm năng tăng ngay khi mở cửa.",
+          "actualPct": -0.8281610944223835,
+          "result": "sai"
+        },
+        {
+          "on": "VIX",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "VIX futures giảm -0.14% dù VIX spot tăng, cho thấy kỳ vọng giảm biến động trong phiên.",
+          "actualPct": 8.167202572347264,
+          "result": "sai"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "Dự báo tồn kho dầu giảm (0.5M so với 0.828M) và sector năng lượng tăng +1.30% có thể đẩy giá lên.",
+          "actualPct": 0,
+          "result": "đi ngang"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "thấp",
+          "why": "Bitcoin tăng +1.46% trong khi thị trường rủi ro giảm, thường đi kèm với xu hướng tăng crypto.",
+          "actualPct": 3.7596195507483223,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-29T23:01:11.437Z",
@@ -77,7 +158,54 @@
         "why": "Giá WTI ổn 78.93 và dự báo tồn kho giảm -2.1M, có thể đẩy giá lên."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-30T23:12:35.175Z",
+      "hits": 2,
+      "counted": 4,
+      "rate": 50,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Chỉ số chỉ giảm -0.34% trong khi các cổ phiếu vốn hoá lớn vẫn giữ sức, có thể tạo đà tăng nhẹ.",
+          "actualPct": -0.8380447426082728,
+          "result": "sai"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "cao",
+          "why": "VIX đã tăng 0.78% và cấu trúc biến động vẫn bình lặng, cho thấy áp lực rủi ro đang tăng.",
+          "actualPct": 8.167202572347264,
+          "result": "đúng"
+        },
+        {
+          "on": "NVDA",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "NVDA giảm -1.23% và ngành công nghệ đang chịu áp lực giảm chung.",
+          "actualPct": -2.455213760616677,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Bitcoin giảm -0.92% và không có tin tức hỗ trợ, xu hướng tiêu cực có thể tiếp tục.",
+          "actualPct": 3.7596195507483223,
+          "result": "sai"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Giá WTI ổn 78.93 và dự báo tồn kho giảm -2.1M, có thể đẩy giá lên.",
+          "actualPct": 0,
+          "result": "đi ngang"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-29T12:00:25.812Z",

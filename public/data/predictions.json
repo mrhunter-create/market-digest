@@ -1,5 +1,39 @@
 [
   {
+    "madeAt": "2026-12-31T23:01:25.325Z",
+    "mode": "full",
+    "sessionDate": "2026-12-31",
+    "phase": "sau giờ đóng cửa",
+    "target": "2027-01-01",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Futures giảm -1.16% và lợi suất 10 năm tăng 14bp khiến áp lực bán tăng."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "cao",
+        "why": "VIX futures lên +3.81% và VIX đã tăng 5.17% trong phiên."
+      },
+      {
+        "on": "Oil WTI",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Giá tăng 5.61% lên 80.64 do lo ngại căng thẳng Trung Đông và nhu cầu tăng."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Rủi ro tăng khiến tài sản rủi ro giảm, trong khi VIX đang lên."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-31T12:00:21.816Z",
     "mode": "light",
     "sessionDate": "2026-12-31",
@@ -37,7 +71,54 @@
         "why": "NVDA đã giảm 2.46% và là đầu tàu công nghệ, khi ngành công nghệ chung giảm -0.63% và VIX tăng, áp lực bán sẽ kéo theo."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-31T23:13:30.502Z",
+      "hits": 5,
+      "counted": 5,
+      "rate": 100,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "down",
+          "conf": "cao",
+          "why": "Futures S&P 500 đã giảm 0.43% và lợi suất 10 năm tăng, cho thấy áp lực bán tiếp tục.",
+          "actualPct": -0.8979136431587782,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "cao",
+          "why": "VIX spot tăng 6.18% và futures VIX lên 2.62%, phản ánh tăng mức lo ngại.",
+          "actualPct": 5.172413793103455,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Bitcoin đã tăng 5.52% lên 50,944.92 USD trong khi rủi ro tài sản phi truyền thống đang được mua vào.",
+          "actualPct": 2.529814427249816,
+          "result": "đúng"
+        },
+        {
+          "on": "Dầu WTI",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Giá dầu đã tăng 6.14% lên 81.05 USD và thị trường năng lượng vẫn chịu áp lực giảm, nhưng giá cao hơn có thể kéo giá lên trong phiên.",
+          "actualPct": 5.605028810895758,
+          "result": "đúng"
+        },
+        {
+          "on": "NVDA",
+          "dir": "down",
+          "conf": "cao",
+          "why": "NVDA đã giảm 2.46% và là đầu tàu công nghệ, khi ngành công nghệ chung giảm -0.63% và VIX tăng, áp lực bán sẽ kéo theo.",
+          "actualPct": -1.3316748371990879,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-30T23:01:20.844Z",
@@ -71,7 +152,46 @@
         "why": "Công nghệ giảm -0.83% và NVDA giảm 2.46% kéo ETF công nghệ xuống -0.63%."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2026-12-31T23:13:30.502Z",
+      "hits": 3,
+      "counted": 4,
+      "rate": 75,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "down",
+          "conf": "cao",
+          "why": "Biên bản Fed hawkish và lợi suất tăng 2bp khiến áp lực bán tiếp tục.",
+          "actualPct": -0.8979136431587782,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Chỉ số VIX đã tăng 8.17% và không có dấu hiệu giảm ngay lập tức.",
+          "actualPct": 5.172413793103455,
+          "result": "đúng"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Crypto đang tăng nhờ rủi ro thị trường, nhưng nếu rủi ro giảm hoặc thanh khoản chảy ra, giá có thể quay lại giảm.",
+          "actualPct": 2.529814427249816,
+          "result": "sai"
+        },
+        {
+          "on": "Nasdaq",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Công nghệ giảm -0.83% và NVDA giảm 2.46% kéo ETF công nghệ xuống -0.63%.",
+          "actualPct": -0.9569459444891126,
+          "result": "đúng"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-30T12:00:24.962Z",

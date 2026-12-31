@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-31",
+    "generatedAt": "2026-12-31T12:00:21.816Z",
+    "headline": "Biên bản Fed cho tín hiệu thắt chặt, Dow giảm 493 điểm, Nvidia sụt 2,46%",
+    "count": 17
+  },
+  {
     "id": "2026-12-30",
     "generatedAt": "2026-12-30T23:01:20.844Z",
     "headline": "Biên bản Fed cho thấy tín hiệu thắt chặt, Dow giảm 493 điểm",
@@ -172,11 +178,5 @@
     "generatedAt": "2026-12-01T11:33:31.828Z",
     "headline": "Tesla và SpaceX đang tiến tới thương vụ sáp nhập",
     "count": 24
-  },
-  {
-    "id": "2026-11-29",
-    "generatedAt": "2026-11-30T03:59:18.392Z",
-    "headline": "Lợi suất trái phiếu Kho bạc Mỹ tăng khi Nvidia tái bổ nhiệm Jensen Huang làm CEO",
-    "count": 19
   }
 ]

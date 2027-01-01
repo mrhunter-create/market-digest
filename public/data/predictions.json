@@ -1,5 +1,27 @@
 [
   {
+    "madeAt": "2027-01-01T12:00:22.089Z",
+    "mode": "light",
+    "sessionDate": "2027-01-01",
+    "phase": "sau giờ đóng cửa",
+    "target": "2027-01-04",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Futures đã giảm -1.16% và lợi suất tăng, cho thấy áp lực bán."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "VIX futures tăng +3.81% cho thấy kỳ vọng biến động cao hơn."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2026-12-31T23:01:25.325Z",
     "mode": "full",
     "sessionDate": "2026-12-31",
@@ -31,7 +53,45 @@
         "why": "Rủi ro tăng khiến tài sản rủi ro giảm, trong khi VIX đang lên."
       }
     ],
-    "scored": null
+    "scored": {
+      "at": "2027-01-01T12:04:40.149Z",
+      "hits": 1,
+      "counted": 2,
+      "rate": 50,
+      "results": [
+        {
+          "on": "S&P 500",
+          "dir": "down",
+          "conf": "vừa",
+          "why": "Futures giảm -1.16% và lợi suất 10 năm tăng 14bp khiến áp lực bán tăng.",
+          "actualPct": -0.8979136431587782,
+          "result": "đúng"
+        },
+        {
+          "on": "VIX",
+          "dir": "up",
+          "conf": "cao",
+          "why": "VIX futures lên +3.81% và VIX đã tăng 5.17% trong phiên.",
+          "actualPct": 0,
+          "result": "đi ngang"
+        },
+        {
+          "on": "Oil WTI",
+          "dir": "up",
+          "conf": "vừa",
+          "why": "Giá tăng 5.61% lên 80.64 do lo ngại căng thẳng Trung Đông và nhu cầu tăng.",
+          "result": "không tra được"
+        },
+        {
+          "on": "Bitcoin",
+          "dir": "down",
+          "conf": "thấp",
+          "why": "Rủi ro tăng khiến tài sản rủi ro giảm, trong khi VIX đang lên.",
+          "actualPct": 0.4565789532532674,
+          "result": "sai"
+        }
+      ]
+    }
   },
   {
     "madeAt": "2026-12-31T12:00:21.816Z",

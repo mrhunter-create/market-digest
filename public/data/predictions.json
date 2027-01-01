@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2027-01-01T23:01:10.124Z",
+    "mode": "full",
+    "sessionDate": "2027-01-01",
+    "phase": "sau giờ đóng cửa",
+    "target": "2027-01-04",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "down",
+        "conf": "cao",
+        "why": "Hợp đồng tương lai S&P 500 giảm -1.16% và lợi suất trái phiếu tăng, cho thấy áp lực bán tiếp tục."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Nasdaq futures giảm -1.25% và ngành công nghệ có trung vị -0.93%."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "cao",
+        "why": "VIX futures tăng +3.81% lên 19.15, phản ánh kỳ vọng biến động tăng."
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "up",
+        "conf": "vừa",
+        "why": "Giá WTI đã tăng 5.61% và chưa có dấu hiệu giảm ngay lập tức."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Bitcoin đã giảm -3.54% và không có hỗ trợ từ các tài sản rủi ro."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2027-01-01T12:00:22.089Z",
     "mode": "light",
     "sessionDate": "2027-01-01",

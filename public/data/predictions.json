@@ -1,5 +1,45 @@
 [
   {
+    "madeAt": "2027-01-02T12:00:22.724Z",
+    "mode": "light",
+    "sessionDate": "2027-01-02",
+    "phase": "sau giờ đóng cửa",
+    "target": "2027-01-04",
+    "calls": [
+      {
+        "on": "S&P 500",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "S&P 500 futures giảm -1.16% cho thấy kỳ vọng thị trường sẽ tiếp tục giảm vào phiên mở cửa."
+      },
+      {
+        "on": "Nasdaq",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Nasdaq 100 futures giảm -1.25% phản ánh áp lực bán trên các cổ phiếu công nghệ."
+      },
+      {
+        "on": "VIX",
+        "dir": "up",
+        "conf": "cao",
+        "why": "VIX futures tăng 3.81% lên 19.15, cho thấy nhà giao dịch kỳ vọng biến động cao hơn trong ngày tới."
+      },
+      {
+        "on": "Bitcoin",
+        "dir": "down",
+        "conf": "vừa",
+        "why": "Bitcoin đã giảm -3.57% trong phiên cuối tuần, đồng thời môi trường rủi ro tăng (lãi suất, biến động) thường kéo giá crypto xuống."
+      },
+      {
+        "on": "Dầu WTI",
+        "dir": "down",
+        "conf": "thấp",
+        "why": "Giá dầu đã tăng 5.61% trong ngày cuối tuần; nếu căng thẳng Trung Đông không tiếp tục, áp lực giảm có thể xuất hiện."
+      }
+    ],
+    "scored": null
+  },
+  {
     "madeAt": "2027-01-01T23:01:10.124Z",
     "mode": "full",
     "sessionDate": "2027-01-01",

@@ -1,5 +1,11 @@
 [
   {
+    "id": "2027-01-02",
+    "generatedAt": "2027-01-02T12:00:22.724Z",
+    "headline": "Cảnh báo: Khủng hoảng Iran 2027 có thể làm US thị trường chịu áp lực từ dầu và lãi suất",
+    "count": 18
+  },
+  {
     "id": "2027-01-01",
     "generatedAt": "2027-01-01T23:01:10.124Z",
     "headline": "Các nhà giao dịch dự đoán Fed tăng lãi suất 3 lần trước tháng 6",
@@ -172,11 +178,5 @@
     "generatedAt": "2026-12-03T22:00:03.903Z",
     "headline": "Thẩm vấn CEO Nvidia Jensen Huang tại Thượng viện Mỹ",
     "count": 21
-  },
-  {
-    "id": "2026-12-02",
-    "generatedAt": "2026-12-02T18:02:01.510Z",
-    "headline": "Cán bộ lập pháp Mỹ buộc tội Jensen Huang của Nvidia vì 'mù quáng có chủ ý'",
-    "count": 19
   }
 ]
